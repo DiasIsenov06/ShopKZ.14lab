@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-09T13:44:37.575138+00:00",
+  "suite_directory": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T133525Z",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "logical_cpu_count": 16,
+    "physical_cpu_count": 8,
+    "ram_total_gib": 7.420997619628906,
+    "ram_available_gib_before": 0.8320236206054688,
+    "node": "v24.11.0",
+    "npm": "11.6.1",
+    "python": "3.12.14",
+    "python_executable": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Scripts\\python.exe",
+    "locust": "locust 2.47.0 from C:\\Users\\Mecht\\OneDrive\\������� ����\\������� ����\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Lib\\site-packages\\locust (Python 3.12.14)",
+    "mode": "single local Locust process, headless; single Express process; loopback HTTP; same Windows host",
+    "port": 3111,
+    "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\20261109T133525Z\\test.sqlite",
+    "criteria_sha256": "3c46f589ff64823343c4b63f1a8d311e8182077d4332346504c8f8b80ea7cfa0",
+    "source_hashes": {
+      "server.js": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+      "db.js": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+      "utils.js": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+      "package.json": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0"
+    },
+    "suite_id": "20261109T133525Z",
+    "timestamp_utc": "2026-11-09T13:35:31.562750+00:00",
+    "instrumentation": "Server access JSONL per completed HTTP response; server+Locust CPU/RSS and system RAM sampled every1s; raw Locust request JSONL; observer shares host resources",
+    "cpu_source": "Windows registry HARDWARE/DESCRIPTION/System/CentralProcessor/0 ProcessorNameString",
+    "cpu_supplement_probe_utc": "2026-11-09T13:41:55.672679+00:00"
+  },
+  "criteria": {
+    "classification": "Educational assumptions, not customer requirements",
+    "frozen_before_measurements": "2026-11-09",
+    "p95_ms_max": 500,
+    "error_rate_pct_max": 1,
+    "throughput_rps_per_user_min": 0.7,
+    "rationale": "A four-request browse sequence has three 0.3-0.8s action pauses and 1-2s task wait; theoretical uncongested pace is about 1.2 requests/s/VU. 0.7 allows scheduling, mixed cart actions and local variation. 500ms is an educational local HTTP response budget, excluding browser rendering.",
+    "stress_stop": {
+      "window_s": 10,
+      "consecutive_windows": 3,
+      "p95_ms_over": 2000,
+      "error_rate_pct_over": 5,
+      "minimum_requests_in_window": 20,
+      "server_rss_mib_over": 1024,
+      "system_available_ram_mib_under": 1024
+    },
+    "measurement": "Nearest-rank percentiles from individual completed HTTP requests within explicit half-open elapsed-time windows; no averages of percentiles. Throughput=completed requests/window seconds; error rate=failed/completed*100. All HTTP including setup are retained; steady windows normally contain no setup."
+  },
+  "environment_raw": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "",
+    "logical_cpu_count": 16,
+    "physical_cpu_count": 8,
+    "ram_total_gib": 7.420997619628906,
+    "ram_available_gib_before": 0.8320236206054688,
+    "node": "v24.11.0",
+    "npm": "11.6.1",
+    "python": "3.12.14",
+    "python_executable": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Scripts\\python.exe",
+    "locust": "locust 2.47.0 from C:\\Users\\Mecht\\OneDrive\\������� ����\\������� ����\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Lib\\site-packages\\locust (Python 3.12.14)",
+    "mode": "single local Locust process, headless; single Express process; loopback HTTP; same Windows host",
+    "port": 3111,
+    "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\20261109T133525Z\\test.sqlite",
+    "criteria_sha256": "3c46f589ff64823343c4b63f1a8d311e8182077d4332346504c8f8b80ea7cfa0",
+    "source_hashes": {
+      "server.js": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+      "db.js": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+      "utils.js": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+      "package.json": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0"
+    },
+    "suite_id": "20261109T133525Z",
+    "timestamp_utc": "2026-11-09T13:35:31.562750+00:00"
+  },
+  "environment_supplement": {
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "physical_cpu_count": 8,
+    "logical_cpu_count": 16,
+    "ram_total_gib": 7.420997619628906,
+    "ram_available_gib_at_probe": 0.9370880126953125,
+    "probe_utc": "2026-11-09T13:41:55.672679+00:00",
+    "cpu_source": "Windows registry HARDWARE/DESCRIPTION/System/CentralProcessor/0 ProcessorNameString",
+    "instrumentation": "Server access JSONL per completed HTTP response; server+Locust CPU/RSS and system RAM sampled every1s; raw Locust request JSONL; observer shares host resources"
+  },
+  "environment_provenance": {
+    "raw_suite_file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T133525Z\\environment.json",
+    "supplement_file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\environment-supplement.json",
+    "augmented_fields": [
+      "cpu",
+      "instrumentation"
+    ],
+    "note": "Raw suite environment was not modified; supplemental RAM probe is a separate timestamp, never the run RAM baseline."
+  },
+  "runs": [
+    {
+      "id": "smoke",
+      "kind": "smoke",
+      "users": 1,
+      "directory": "runs/20261109T133525Z/smoke",
+      "start_utc": "2026-11-09T13:35:35.230705+00:00",
+      "end_utc": "2026-11-09T13:35:44.274512+00:00",
+      "exit_code": 1,
+      "stop_reason": "resource safety threshold",
+      "total_requests": 11,
+      "total_errors": 0,
+      "phases": [
+        {
+          "name": "all",
+          "users": null,
+          "start_elapsed_s": 0,
+          "end_elapsed_s": 20,
+          "start_utc": "2026-11-09T13:35:37.064464+00:00",
+          "end_utc": "2026-11-09T13:35:57.064464+00:00",
+          "completed": false,
+          "includes_setup": true,
+          "requests": 11,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "mean_ms": 21.765109098685738,
+          "median_ms": 7.253000047057867,
+          "p90_ms": 8.43619997613132,
+          "p95_ms": 175.25390000082552,
+          "p99_ms": 175.25390000082552,
+          "max_ms": 175.25390000082552,
+          "throughput_rps": 0.55,
+          "duration_s": 20,
+          "observed_users_min": 1,
+          "observed_users_max": 1,
+          "business_only": {
+            "requests": 9,
+            "errors": 0,
+            "error_rate_pct": 0.0,
+            "mean_ms": 6.323255559739967,
+            "median_ms": 6.136899930424988,
+            "p90_ms": 8.43619997613132,
+            "p95_ms": 8.43619997613132,
+            "p99_ms": 8.43619997613132,
+            "max_ms": 8.43619997613132,
+            "throughput_rps": 0.45,
+            "duration_s": 20,
+            "observed_users_min": 1,
+            "observed_users_max": 1
+          },
+          "criteria_pass": false
+        }
+      ],
+      "server_cpu_pct_max": 0.0,
+      "server_rss_mib_max": 53.8046875,
+      "resources_samples": 1
+    }
+  ],
+  "load_comparison": [],
+  "stress": [],
+  "spike": [],
+  "endpoints": [
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "DELETE",
+      "name": "02 DELETE /api/cart/:id [setup]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 7.253000047057867,
+      "median_ms": 7.253000047057867,
+      "p90_ms": 7.253000047057867,
+      "p95_ms": 7.253000047057867,
+      "p99_ms": 7.253000047057867,
+      "max_ms": 7.253000047057867,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "DELETE",
+      "name": "22 DELETE /api/cart/:id [remove]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 3.7481000181287527,
+      "median_ms": 3.7481000181287527,
+      "p90_ms": 3.7481000181287527,
+      "p95_ms": 3.7481000181287527,
+      "p99_ms": 3.7481000181287527,
+      "max_ms": 3.7481000181287527,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "GET",
+      "name": "10 GET / [home]",
+      "requests": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 7.154849998187274,
+      "median_ms": 7.154849998187274,
+      "p90_ms": 8.17280006594956,
+      "p95_ms": 8.17280006594956,
+      "p99_ms": 8.17280006594956,
+      "max_ms": 8.17280006594956,
+      "throughput_rps": 0.2851958566846259,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "GET",
+      "name": "11 GET /api/products [catalog]",
+      "requests": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 5.608950043097138,
+      "median_ms": 5.608950043097138,
+      "p90_ms": 7.433500024490058,
+      "p95_ms": 7.433500024490058,
+      "p99_ms": 7.433500024490058,
+      "max_ms": 7.433500024490058,
+      "throughput_rps": 0.2851958566846259,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "GET",
+      "name": "12 GET /api/products?search [search]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 5.971800070255995,
+      "median_ms": 5.971800070255995,
+      "p90_ms": 5.971800070255995,
+      "p95_ms": 5.971800070255995,
+      "p99_ms": 5.971800070255995,
+      "max_ms": 5.971800070255995,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "GET",
+      "name": "13 GET /api/products/:id [detail]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 5.657699890434742,
+      "median_ms": 5.657699890434742,
+      "p90_ms": 5.657699890434742,
+      "p95_ms": 5.657699890434742,
+      "p99_ms": 5.657699890434742,
+      "max_ms": 5.657699890434742,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "GET",
+      "name": "21 GET /api/cart [read]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 8.43619997613132,
+      "median_ms": 8.43619997613132,
+      "p90_ms": 8.43619997613132,
+      "p95_ms": 8.43619997613132,
+      "p99_ms": 8.43619997613132,
+      "max_ms": 8.43619997613132,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "POST",
+      "name": "01 POST /api/login [setup]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 175.25390000082552,
+      "median_ms": 175.25390000082552,
+      "p90_ms": 175.25390000082552,
+      "p95_ms": 175.25390000082552,
+      "p99_ms": 175.25390000082552,
+      "max_ms": 175.25390000082552,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    },
+    {
+      "run_id": "smoke",
+      "scope": "all",
+      "method": "POST",
+      "name": "20 POST /api/cart [add]",
+      "requests": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 7.567900000140071,
+      "median_ms": 7.567900000140071,
+      "p90_ms": 7.567900000140071,
+      "p95_ms": 7.567900000140071,
+      "p99_ms": 7.567900000140071,
+      "max_ms": 7.567900000140071,
+      "throughput_rps": 0.14259792834231294,
+      "duration_s": 7.012724600033835,
+      "observed_users_min": 1,
+      "observed_users_max": 1
+    }
+  ],
+  "charts": [
+    {
+      "id": "resource_timeline",
+      "path": "charts/resource_timeline.png",
+      "source": "psutil process and system samples approximately once per second; CPU is percent of one logical core"
+    }
+  ],
+  "status": {
+    "full_suite_completed": false,
+    "expected_run_ids": [
+      "smoke",
+      "warmup",
+      "baseline",
+      "load10",
+      "load25",
+      "load50",
+      "load100",
+      "stress",
+      "spike"
+    ],
+    "completed_run_ids": [],
+    "missing_run_ids": [
+      "warmup",
+      "baseline",
+      "load10",
+      "load25",
+      "load50",
+      "load100",
+      "stress",
+      "spike"
+    ],
+    "incomplete_run_ids": [
+      "smoke"
+    ],
+    "performance_boundary": {
+      "status": "not_measured",
+      "statement_kz": "Stress сынағы орындалмағандықтан, өнімділік шегі анықталмады.",
+      "highest_observed_users": 1,
+      "highest_completed_stress_target": null
+    },
+    "spike_recovery": {
+      "status": "not_measured",
+      "recovered_by_http_criteria": null,
+      "statement_kz": "Spike кейін қалпына келу толық өлшенген жоқ."
+    },
+    "load100": {
+      "executed": false,
+      "completed": false,
+      "planned_users": 100
+    },
+    "endurance": {
+      "status": "not_run",
+      "planned_users": 25,
+      "planned_seconds": 14400,
+      "statement_kz": "Төрт сағаттық Endurance жоспары дайындалды; орындалу мәртебесі нақты журналдармен бөлек көрсетілді."
+    }
+  },
+  "resource_summary": {
+    "samples": 1,
+    "server_cpu_pct_max": 0.0,
+    "server_rss_mib_max": 53.8046875,
+    "load_cpu_pct_max": 1.6,
+    "load_rss_mib_max": 4.26953125,
+    "available_ram_mib_min": 778.54296875
+  },
+  "source_validation": {
+    "malformed_jsonl": [],
+    "raw_request_counts": {
+      "smoke": 11
+    }
+  },
+  "load_analysis_kz": [
+    "Baseline және тұрақты жүктеме үшін толық өлшеу терезелері алынбады. Бос мәндер сәтті нәтиже ретінде түсіндірілмейді."
+  ],
+  "stress_analysis_kz": [
+    "Stress сынағы орындалмағандықтан, өнімділік шегі анықталмады."
+  ],
+  "spike_analysis_kz": [
+    "Spike кейін қалпына келу толық өлшенген жоқ."
+  ],
+  "bottleneck_analysis_kz": [
+    "Бұл өлшемдер кідіріс, өткізу қабілеті және процесс ресурстарының байланысын көрсетеді. SQL profiler, event-loop delay және бөлек хосттағы қайталама сынақ орындалмағандықтан, SQLite, CPU немесе Node.js дәлелденген тар орын деп жарияланбайды.",
+    "Locust генераторы мен Node сервері бір компьютерде жұмыс істейді және RAM мен CPU үшін бәсекелеседі. Ресурс қауіпсіздігіне байланысты тоқтау қолданбаның өз шегіне тең емес.",
+    "Сервердің ең үлкен бақыланған CPU мәні 0.00% бір логикалық ядроға, RSS 53.80 MiB. Жүйедегі ең аз бос RAM 778.54 MiB."
+  ],
+  "conclusion_kz": "Шектеулі серия толық аяқталмады; есепте нақты орындалған өлшемдер мен орындалмаған жоспарлар ажыратылды. Stress сынағы орындалмағандықтан, өнімділік шегі анықталмады. Spike кейін қалпына келу толық өлшенген жоқ.",
+  "limit_statement_kz": "Stress сынағы орындалмағандықтан, өнімділік шегі анықталмады.",
+  "limitations_kz": [
+    "Сынақ loopback HTTP арқылы бір компьютерде орындалды; желілік кідіріс пен өндірістік инфрақұрылым модельденген жоқ.",
+    "Locust браузердегі HTML/CSS отрисовкасын, JavaScript орындалуын және Core Web Vitals көрсеткіштерін өлшемейді.",
+    "Оқу критерийлері тапсырыс берушінің ресми талаптары емес; олар өлшеулерге дейін бекітілді.",
+    "Каталогтағы шағын бастапқы деректер жиыны және бір серия нәтижелері үлкен өндірістік базаға тікелей көшірілмейді.",
+    "Әр деңгейдегі бір 60 секундтық терезе сенімділік интервалын немесе көпсағаттық тұрақтылықты дәлелдемейді.",
+    "CPU psutil арқылы бір логикалық ядроның пайызы ретінде, RAM RSS арқылы тіркелді; мониторинг пен JSONL жазу да аздаған ресурс жұмсайды.",
+    "Кіру кезіндегі bcrypt тексеруі нақты API-де қалады; setup сұраныстары бастапқы журналдарда сақталып, негізгі тұрақты өлшемдерден уақыт бойынша бөлінеді.",
+    "Төрт сағаттық Endurance орындалған жоқ; тек қайта орындалатын жоспары мен сценарийі дайындалды.",
+    "Орындалмаған немесе толық аяқталмаған профильдер status бөлімінде берілді; олар үшін сәтті нәтиже көрсетілмейді."
+  ],
+  "limitations": [
+    "Сынақ loopback HTTP арқылы бір компьютерде орындалды; желілік кідіріс пен өндірістік инфрақұрылым модельденген жоқ.",
+    "Locust браузердегі HTML/CSS отрисовкасын, JavaScript орындалуын және Core Web Vitals көрсеткіштерін өлшемейді.",
+    "Оқу критерийлері тапсырыс берушінің ресми талаптары емес; олар өлшеулерге дейін бекітілді.",
+    "Каталогтағы шағын бастапқы деректер жиыны және бір серия нәтижелері үлкен өндірістік базаға тікелей көшірілмейді.",
+    "Әр деңгейдегі бір 60 секундтық терезе сенімділік интервалын немесе көпсағаттық тұрақтылықты дәлелдемейді.",
+    "CPU psutil арқылы бір логикалық ядроның пайызы ретінде, RAM RSS арқылы тіркелді; мониторинг пен JSONL жазу да аздаған ресурс жұмсайды.",
+    "Кіру кезіндегі bcrypt тексеруі нақты API-де қалады; setup сұраныстары бастапқы журналдарда сақталып, негізгі тұрақты өлшемдерден уақыт бойынша бөлінеді.",
+    "Төрт сағаттық Endurance орындалған жоқ; тек қайта орындалатын жоспары мен сценарийі дайындалды.",
+    "Орындалмаған немесе толық аяқталмаған профильдер status бөлімінде берілді; олар үшін сәтті нәтиже көрсетілмейді."
+  ],
+  "methodology": "Individual request completion timestamps, half-open phase windows [start,end), nearest-rank percentiles; throughput=completed requests/window seconds; no averaging of percentiles. Timeline uses separate raw non-overlapping 5-second bins."
+}

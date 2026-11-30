@@ -1,0 +1,24 @@
+{
+  "createdAt": "2026-11-09T14:48:50.095Z",
+  "requestedPath": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\valid\\test.sqlite",
+  "actualDatabaseList": [
+    {
+      "seq": 0,
+      "name": "main",
+      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\valid\\test.sqlite"
+    }
+  ],
+  "databasePathVerified": true,
+  "journalMode": "wal",
+  "usersCreated": 200,
+  "products": 12,
+  "product": {
+    "id": "p001",
+    "name": "Беспроводные наушники AirBeat Pro",
+    "price": 24900,
+    "stock": 14
+  },
+  "orders": 0,
+  "fixturePath": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\valid\\fixture.json",
+  "note": "Only the isolated test database was opened; account hashes were prepared before load."
+}

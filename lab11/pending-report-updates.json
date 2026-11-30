@@ -1,0 +1,22 @@
+{
+  "user_preference": "Accumulate remaining assignments; deliver one final Word at the end, no intermediate Word delivery.",
+  "pending_report_sections": [],
+  "source_updates_in_progress": false,
+  "final_docx_pdf_archive_rebuild_pending": false,
+  "evidence": "error-rate-verification.json",
+  "updated_utc": "2026-11-09T14:36:43.348129+00:00",
+  "evidence_files": [
+    "error-rate-verification.json",
+    "throughput-verification.json",
+    "bottleneck-analysis.json",
+    "bottleneck-independent-review.json",
+    "performance-charts-verification.json"
+  ],
+  "completed_report_sections": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

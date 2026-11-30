@@ -1,0 +1,56 @@
+{
+  "started_utc": "2026-11-09T14:48:49.713Z",
+  "runtime": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268",
+  "cases": [
+    {
+      "name": "custom_output_works_with_real_seed",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\valid\\seed-proof.json",
+      "actual_database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\valid\\test.sqlite",
+      "unique_accounts": 200,
+      "products": 12
+    },
+    {
+      "name": "outside_lexical_runtime",
+      "passed": true,
+      "exit_code": 1,
+      "database_created": false,
+      "rejection": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\seed.cjs:24\r\n  throw new Error('Seed evidence must be a named file inside lab11/runtime.');\r\n  ^\r\n\r\nError: Seed evidence must be a named file inside lab11/runtime.\r\n    at Object.<anonymous> (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\seed.cjs:24:9)\r\n    at Module._compile (node:internal/modules/cjs/loader:1760:14)\r\n    at Object..js (node:internal/modules/cjs/loader:1893:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1480:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1299:12)\r\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47\r\n\r\nNode.js v24.11.0"
+    },
+    {
+      "name": "outside_physical_runtime_via_junction",
+      "passed": true,
+      "exit_code": 1,
+      "database_created": false,
+      "rejection": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\seed.cjs:31\r\n  throw new Error('Seed evidence parent resolves outside physical lab11/runtime.');\r\n  ^\r\n\r\nError: Seed evidence parent resolves outside physical lab11/runtime.\r\n    at Object.<anonymous> (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\seed.cjs:31:9)\r\n    at Module._compile (node:internal/modules/cjs/loader:1760:14)\r\n    at Object..js (node:internal/modules/cjs/loader:1893:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1480:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1299:12)\r\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47\r\n\r\nNode.js v24.11.0"
+    },
+    {
+      "name": "symlink_evidence_target",
+      "skipped": true,
+      "reason": "EPERM"
+    }
+  ],
+  "passed": true,
+  "load_test": false,
+  "application_server_started": false,
+  "default_seed_evidence_before": "7b1d6583696380731fa556ee1121d15ca8389a4ea6747fad5869caf9064d9ee9",
+  "default_seed_evidence_after": "7b1d6583696380731fa556ee1121d15ca8389a4ea6747fad5869caf9064d9ee9",
+  "default_seed_evidence_unchanged": true,
+  "user_database_before": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_after": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_unchanged": true,
+  "finished_utc": "2026-11-09T14:48:50.320Z",
+  "passed_cases": 3,
+  "skipped_cases": 1,
+  "stdout_log": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\logs\\safe-seed-20261109T144849706Z-35268-stdout.log",
+  "stderr_log": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\logs\\safe-seed-20261109T144849706Z-35268-stderr.log"
+}

@@ -1,0 +1,29 @@
+{
+  "remaining_owned_pids": [],
+  "actions": [],
+  "owned_processes": {
+    "owner_runner_pid": 20064,
+    "root_pid": 3004,
+    "root_create_time": 1794232854.9442892,
+    "members": [
+      {
+        "pid": 3004,
+        "create_time": 1794232854.9442892,
+        "name": "python.exe",
+        "classification": "launched_root"
+      },
+      {
+        "pid": 32964,
+        "create_time": 1794232854.9586728,
+        "name": "conhost.exe",
+        "classification": "observed_descendant"
+      },
+      {
+        "pid": 22684,
+        "create_time": 1794232854.9854257,
+        "name": "python.exe",
+        "classification": "observed_descendant"
+      }
+    ]
+  }
+}

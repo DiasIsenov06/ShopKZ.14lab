@@ -1,0 +1,45 @@
+{
+  "name": "shopkz",
+  "version": "1.0.0",
+  "description": "Учебный интернет-магазин ShopKZ (Node.js + Express + SQLite) — объект тестирования для практических работ по QA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest --runInBand",
+    "test:unit": "jest tests/unit --runInBand",
+    "test:integration": "jest tests/integration --runInBand",
+    "test:acceptance": "jest tests/acceptance --runInBand",
+    "test:coverage": "jest --coverage --runInBand",
+    "test:system": "node tests/system/system.test.js",
+    "test:e2e": "playwright test tests/e2e",
+    "check": "node --check public/app.js && node --check public/enhancements.js && node --check public/init.js && node --check public/theme.js && node --check server.js && node --check db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^18.0.1",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "jest": {
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/tests/e2e/",
+      "/tests/system/"
+    ],
+    "collectCoverageFrom": [
+      "utils.js",
+      "server.js"
+    ],
+    "coverageDirectory": "coverage"
+  }
+}

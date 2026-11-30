@@ -1,0 +1,7 @@
+{"at":"2026-11-09T14:49:18.079Z","method":"GET","url":"/api/products","status":200,"ms":9.3076}
+{"at":"2026-11-09T14:49:18.185Z","method":"POST","url":"/api/login","status":200,"ms":97.1195}
+{"at":"2026-11-09T14:49:18.254Z","method":"POST","url":"/api/login","status":200,"ms":66.8013}
+{"at":"2026-11-09T14:49:18.260Z","method":"POST","url":"/api/cart","status":200,"ms":4.3854}
+{"at":"2026-11-09T14:49:18.271Z","method":"GET","url":"/api/cart","status":200,"ms":1.7639}
+{"at":"2026-11-09T14:49:18.274Z","method":"DELETE","url":"/api/cart/p001","status":200,"ms":1.7996}
+{"at":"2026-11-09T14:49:18.292Z","method":"GET","url":"/api/products/p001","status":200,"ms":1.6845}

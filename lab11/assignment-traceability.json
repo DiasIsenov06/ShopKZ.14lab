@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-09T14:39:28.001855+00:00",
+  "project_path_basis": "All evidence_files are concrete files relative to the project directory containing package.json.",
+  "methodology_source": "lab11/methodology/practice11.json",
+  "assignments": [
+    {
+      "id": 1,
+      "task_kz": "Performance объектісін таңдаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "2"
+      ],
+      "evidence_files": [
+        "server.js",
+        "db.js"
+      ],
+      "note_kz": "Нысан — lab10 түзетулері сақталған ShopKZ HTTP интерфейсі мен REST API."
+    },
+    {
+      "id": 2,
+      "task_kz": "Performance талаптарын анықтаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "4"
+      ],
+      "evidence_files": [
+        "lab11/criteria.json",
+        "lab11/plans.json"
+      ],
+      "note_kz": "Оқу жорамалдары сынаққа дейін бекітілді: p95 ≤500 мс, Error Rate ≤1%, Throughput ≥0.7 сұраныс/с/VU. Ресми тапсырыс беруші SLA емес."
+    },
+    {
+      "id": 3,
+      "task_kz": "Baseline Response Time өлшеңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T134528Z/baseline/result.json",
+        "lab11/runs/20261109T134528Z/baseline/requests.jsonl"
+      ],
+      "note_kz": "1 VU; жеке [30,90) 60 с терезе. Прогрев пен бастапқы login негізгі baseline өлшеміне кірмейді."
+    },
+    {
+      "id": 4,
+      "task_kz": "Throughput анықтаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7",
+        "7 2"
+      ],
+      "evidence_files": [
+        "lab11/tables.csv",
+        "lab11/throughput-verification.json"
+      ],
+      "note_kz": "Throughput = нақты терезедегі аяқталған сұраныс саны / терезе ұзақтығы; өлшем бірлігі сұраныс/с."
+    },
+    {
+      "id": 5,
+      "task_kz": "10 пайдаланушы жүктемесін тексеріңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T134528Z/load10/result.json",
+        "lab11/runs/20261109T134528Z/load10/requests.jsonl"
+      ],
+      "note_kz": "10 VU, 60 с толық тұрақты терезе; бірдей сценарий, үзілістер және оқшауланған аккаунттар."
+    },
+    {
+      "id": 6,
+      "task_kz": "25 пайдаланушы жүктемесін тексеріңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T134528Z/load25/result.json",
+        "lab11/runs/20261109T134528Z/load25/requests.jsonl"
+      ],
+      "note_kz": "25 VU, 60 с толық тұрақты терезе; бастапқы сұраныс уақыттары сақталған."
+    },
+    {
+      "id": 7,
+      "task_kz": "50 пайдаланушы жүктемесін тексеріңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T134528Z/load50/result.json",
+        "lab11/runs/20261109T134528Z/load50/requests.jsonl"
+      ],
+      "note_kz": "50 VU, 60 с толық тұрақты терезе; HTTP және мағыналық қателер бірге тексерілді."
+    },
+    {
+      "id": 8,
+      "task_kz": "100 пайдаланушы жүктемесін жоспарлаңыз.",
+      "status_kz": "Жоспар дайын және жеке load100 іске қосуы орындалды",
+      "report_sections": [
+        "8"
+      ],
+      "evidence_files": [
+        "lab11/plans.json",
+        "lab11/runs/20261109T134528Z/load100/parameters.json",
+        "lab11/runs/20261109T134528Z/load100/result.json"
+      ],
+      "note_kz": "100 VU тұрақты load жеке орындалды: 7380 сұраныс, p95 11.44 мс, 123.00 сұраныс/с, 0 қате. Stress 100 VU сатысына жеткен жоқ."
+    },
+    {
+      "id": 9,
+      "task_kz": "Load Test орындаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/tables.csv",
+        "lab11/summary.json",
+        "lab11/charts/throughput_vs_users.png"
+      ],
+      "note_kz": "Салыстырмалы load: 10, 25, 50 және қосымша 100 VU; әр негізгі терезе 60 с. Жалпы серияның stress бөлігі толық аяқталмады."
+    },
+    {
+      "id": 10,
+      "task_kz": "Stress Test орындаңыз.",
+      "status_kz": "Іске қосылды; RAM қауіпсіздігі бойынша толық аяқталмай тоқтады",
+      "report_sections": [
+        "9"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T134528Z/stress/result.json",
+        "lab11/runs/20261109T134528Z/stress/resources.jsonl",
+        "lab11/runs/20261109T134528Z/stress/watchdog.jsonl"
+      ],
+      "note_kz": "Ең жоғары бақыланған stress жүктемесі 75 VU; толық тұрақты сатылар 10/25/50 VU. Бос RAM 994 MiB болып, бекітілген 1024 MiB шегінен төмендеді. Қолданбаның істен шығу шегі дәлелденген жоқ."
+    },
+    {
+      "id": 11,
+      "task_kz": "Spike Test жасаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "10"
+      ],
+      "evidence_files": [
+        "lab11/runs/20261109T140051Z/spike/result.json",
+        "lab11/runs/20261109T140051Z/spike/requests.jsonl",
+        "lab11/charts/spike_timeline.png"
+      ],
+      "note_kz": "Spike бөлек жаңа тест БД және сервермен орындалды: 5→100→5 VU. Соңғы [135,165) 30 с аралықта HTTP және бизнес бойынша қалпына келу расталды."
+    },
+    {
+      "id": 12,
+      "task_kz": "Endurance Test жоспарын жасаңыз.",
+      "status_kz": "Жоспар дайын; көпсағаттық сынақ орындалмаған",
+      "report_sections": [
+        "11"
+      ],
+      "evidence_files": [
+        "lab11/plans.json",
+        "lab11/locustfile.py",
+        "lab11/README_RU.md"
+      ],
+      "note_kz": "25 VU және 4 сағатқа қайталанатын endurance жоспары мен сценарийі бар. Қысқа сынақ көпсағаттық endurance нәтижесі ретінде көрсетілмейді."
+    },
+    {
+      "id": 13,
+      "task_kz": "JMeter/Locust сценарийін құрыңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "5"
+      ],
+      "evidence_files": [
+        "lab11/locustfile.py",
+        "lab11/requirements.txt",
+        "lab11/environment.json"
+      ],
+      "note_kz": "Нақты Python Locust 2.47.0 қолданылды; самописный генератор Locust ретінде көрсетілген жоқ."
+    },
+    {
+      "id": 14,
+      "task_kz": "Virtual Users параметрін орнатыңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "5 1",
+        "6"
+      ],
+      "evidence_files": [
+        "lab11/virtual-users-verification.json",
+        "lab11/locustfile.py",
+        "lab11/runs/20261109T134528Z/load100/parameters.json"
+      ],
+      "note_kz": "VU және spawn rate параметрлері нақты командамен расталады. Тұрақты профильдерде -r 5, -t 100s; мақсат пен нақты белсенді VU саны ажыратылады."
+    },
+    {
+      "id": 15,
+      "task_kz": "Response Time тіркеңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7"
+      ],
+      "evidence_files": [
+        "lab11/response-time-verification.json",
+        "lab11/tables.csv",
+        "lab11/charts/p95_vs_users.png"
+      ],
+      "note_kz": "Орташа, медиана, p90/p95/p99 және максимум жеке аяқталған HTTP сұраныстарынан есептелді; әр іске қосудың p95 мәндері орташаланбады."
+    },
+    {
+      "id": 16,
+      "task_kz": "Error Rate есептеңіз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7 1"
+      ],
+      "evidence_files": [
+        "lab11/error-rate-verification.json",
+        "lab11/tables.csv",
+        "lab11/charts/error_rate_vs_users.png"
+      ],
+      "note_kz": "Error Rate = қате аяқталған сұраныс / барлық аяқталған сұраныс ×100%. Нөл қате әр нақты терезенің өз сұраныс санына қатысты; орындалмаған кезең үшін 0% табыс жарияланбайды."
+    },
+    {
+      "id": 17,
+      "task_kz": "Throughput салыстырыңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "7 2"
+      ],
+      "evidence_files": [
+        "lab11/throughput-verification.json",
+        "lab11/tables.csv",
+        "lab11/charts/throughput_vs_users.png"
+      ],
+      "note_kz": "RPS барлық деңгейде бірдей 60 с тұрақты терезелермен салыстырылды. 100 VU RPS / baseline RPS = 99.73; бұл максимал сыйымдылықтың дәлелі емес."
+    },
+    {
+      "id": 18,
+      "task_kz": "Bottleneck анықтаңыз.",
+      "status_kz": "Баяу операция расталды; түпкі себеп толық оқшауланбаған",
+      "report_sections": [
+        "14",
+        "14 1"
+      ],
+      "evidence_files": [
+        "lab11/bottleneck-analysis.json",
+        "lab11/bottleneck-independent-review.json",
+        "lab11/charts/bottleneck_latency.png"
+      ],
+      "note_kz": "95 жаңа login 37 мс ішінде басталып, login p95 5965.42 мс болды. Синхронды bcrypt пен CPU көтерілуі себеп туралы болжамды қолдайды; SQLite не жалпы CPU шегі профильсіз дәлелденген деп жарияланбайды."
+    },
+    {
+      "id": 19,
+      "task_kz": "Performance графигін жасаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "12",
+        "12 1"
+      ],
+      "evidence_files": [
+        "lab11/charts/p95_vs_users.png",
+        "lab11/charts/throughput_vs_users.png",
+        "lab11/charts/error_rate_vs_users.png",
+        "lab11/charts/stress_timeline.png",
+        "lab11/charts/spike_timeline.png",
+        "lab11/charts/resource_timeline.png",
+        "lab11/timeline.csv",
+        "lab11/resources.csv"
+      ],
+      "note_kz": "Алты міндетті график нақты сақталған деректерден жасалды. CPU/RSS уақыттық өлшемдері бар; генератордың бастапқы launcher өлшемі толық Locust процесі ретінде түсіндірілмейді."
+    },
+    {
+      "id": 20,
+      "task_kz": "Қорытынды есеп жасаңыз.",
+      "status_kz": "Орындалды",
+      "report_sections": [
+        "16",
+        "17"
+      ],
+      "evidence_files": [
+        "lab11/ShopKZ_Lab11_Report_KZ.docx",
+        "lab11/report.html",
+        "lab11/ShopKZ_Lab11_Report_KZ.pdf"
+      ],
+      "note_kz": "Қорытынды есеп кестелерді, графиктерді, скриншоттарды, 20 тапсырма мен 20 бақылау сұрағын қамтиды. Нақты орындалу, толық аяқталмаған stress және endurance жоспары бөлек белгіленген."
+    }
+  ]
+}

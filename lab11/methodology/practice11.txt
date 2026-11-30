@@ -1,0 +1,93 @@
+ПРАКТИКАЛЫҚ ЖҰМЫС №11 
+Тақырып: Performance және Load Testing 
+Мақсаты:РО бойынша: бағдарламалық жүйенің өнімділігін, жауап беру уақытын және 
+жүктеме кезіндегі тұрақтылығын бағалау дағдыларын қалыптастыру. 
+Кәсіби құзыреттер бойынша: performance testing құралдарын қолдану, жүктемелік тест 
+нәтижелерін талдау және өнімділік мәселелерін анықтау дағдыларын игеру. 
+
+===== PAGE 51 =====
+Әдістемелік нұсқаулық 
+1. Тест объектісін таңдаңыз. 
+2. Performance талаптарын анықтаңыз. 
+3. Response Time өлшеңіз. 
+4. Throughput анықтаңыз. 
+5. Concurrent Users белгілеңіз. 
+6. Baseline Test орындаңыз. 
+7. Load Test жасаңыз. 
+8. Stress Test жасаңыз. 
+9. Spike Test жасаңыз. 
+10. Endurance Test жоспарлаңыз. 
+11. JMeter/Locust орнатыңыз. 
+12. Test Scenario жасаңыз. 
+13. Virtual Users белгілеңіз. 
+14. Load Profile жасаңыз. 
+15. Тестті іске қосыңыз. 
+16. Нәтижелерді сақтаңыз. 
+17. Bottleneck анықтаңыз. 
+18. Нәтижелерді салыстырыңыз. 
+19. Ұсыныстар жасаңыз. 
+20. Есепті рәсімдеңіз. 
+Жабдықтау 
+Apache JMeter немесе Locust, Python, браузер, Postman, Excel. 
+Тапсырмалар 
+1. Performance объектісін таңдаңыз. 
+2. Performance талаптарын анықтаңыз. 
+3. Baseline Response Time өлшеңіз. 
+4. Throughput анықтаңыз. 
+5. 10 пайдаланушы жүктемесін тексеріңіз. 
+6. 25 пайдаланушы жүктемесін тексеріңіз. 
+7. 50 пайдаланушы жүктемесін тексеріңіз. 
+8. 100 пайдаланушы жүктемесін жоспарлаңыз. 
+9. Load Test орындаңыз. 
+10. Stress Test орындаңыз. 
+11. Spike Test жасаңыз. 
+12. Endurance Test жоспарын жасаңыз. 
+13. JMeter/Locust сценарийін құрыңыз. 
+14. Virtual Users параметрін орнатыңыз. 
+15. Response Time тіркеңіз. 
+16. Error Rate есептеңіз. 
+17. Throughput салыстырыңыз. 
+18. Bottleneck анықтаңыз. 
+19. Performance графигін жасаңыз. 
+20. Қорытынды есеп жасаңыз. 
+Қорытынды 
+
+===== PAGE 52 =====
+Қосымшаның жүктеме кезіндегі өнімділік көрсеткіштерін кесте және график түрінде 
+ұсыныңыз. 
+Бақылау сұрақтары 
+1. Performance Testing дегеніміз не? 
+2. Load Testing дегеніміз не? 
+3. Stress Testing дегеніміз не? 
+4. Spike Testing дегеніміз не? 
+5. Endurance Testing дегеніміз не? 
+6. Response Time дегеніміз не? 
+7. Throughput дегеніміз не? 
+8. Concurrent User дегеніміз не? 
+9. Bottleneck дегеніміз не? 
+10. Error Rate дегеніміз не? 
+11. Baseline дегеніміз не? 
+12. Load Profile дегеніміз не? 
+13. JMeter не үшін қолданылады? 
+14. Locust дегеніміз не? 
+15. Performance Testing не үшін қажет? 
+16. Load және Stress Testing айырмашылығы қандай? 
+17. Performance метрикалары қандай? 
+18. Жүктеме артқанда Response Time неге өседі? 
+19. Performance проблемасын қалай анықтауға болады? 
+20. Performance Testing нәтижесі қалай бағаланады? 
+Бағалау критерийлері 
+Критерий Балл 
+1–5 20 
+6–10 20 
+11–15 20 
+16–20 20 
+Тест нәтижелері 10 
+Есеп 10 
+Барлығы 100 
+Ұсынылатын әдебиеттер 
+1. Apache JMeter Documentation. 
+2. Locust Documentation. 
+3. ISTQB Performance Testing. 
+4. Humble J., Farley D. Continuous Delivery. 
+5. Forsgren N. et al. Accelerate.

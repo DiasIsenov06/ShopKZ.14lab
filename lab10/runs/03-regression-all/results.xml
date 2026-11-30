@@ -1,0 +1,2813 @@
+<testsuites id="" name="" tests="116" failures="0" skipped="0" errors="78" time="201.81568800000002">
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="chromium" tests="17" failures="0" skipped="0" time="0.08" errors="17">
+<testcase name="L10-A01: valid login opens the customer session" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:7:1 › L10-A01: valid login opens the customer session ───────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A02: wrong password shows an error without authentication" classname="auth-search.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:15:1 › L10-A02: wrong password shows an error without authentication 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A03: registration creates a unique customer and survives reload" classname="auth-search.spec.js" time="0.013">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:27:1 › L10-A03: registration creates a unique customer and survives reload 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A04: duplicate registration is rejected" classname="auth-search.spec.js" time="0.006">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:40:1 › L10-A04: duplicate registration is rejected ──────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A05: login required fields block an empty submission" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:50:1 › L10-A05: login required fields block an empty submission ─
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A06: registration requires name, email and password" classname="auth-search.spec.js" time="0.01">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:63:1 › L10-A06: registration requires name, email and password ──
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A07: malformed registration email is rejected by the browser" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:80:1 › L10-A07: malformed registration email is rejected by the browser 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A08: whitespace-only name is rejected by the server" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:90:1 › L10-A08: whitespace-only name is rejected by the server ──
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A09: password below six characters is rejected" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:99:1 › L10-A09: password below six characters is rejected ───────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A10: registration normalizes surrounding spaces and email case" classname="auth-search.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:108:1 › L10-A10: registration normalizes surrounding spaces and email case 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A11: logout removes the session after reload" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:122:1 › L10-A11: logout removes the session after reload ────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S01: existing search ignores case and surrounding spaces" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:137:1 › L10-S01: existing search ignores case and surrounding spaces 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S02: missing search shows a useful empty state" classname="auth-search.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:146:1 › L10-S02: missing search shows a useful empty state ──────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S03: clearing search restores the catalog" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:155:1 › L10-S03: clearing search restores the catalog ───────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S04: markup in search is rendered as text" classname="auth-search.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:167:1 › L10-S04: markup in search is rendered as text ───────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="0.009">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:178:1 › L10-N01: main, catalog, product, cart and return links work 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › auth-search.spec.js:198:1 › L10-N02: browser Back and Forward restore product and cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.005" errors="2">
+<testcase name="E2E-01: independent customer completes checkout and finds the saved order" classname="checkout.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › checkout.spec.js:20:1 › E2E-01: independent customer completes checkout and finds the saved order 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › checkout.spec.js:35:1 › E2E-02: independent customer sees payment decline without losing the cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="storefront.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="chromium" tests="7" failures="0" skipped="0" time="0.025" errors="7">
+<testcase name="L10-R360: responsive search, auth forms, cart and filters at 360px" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:17:3 › L10-R360: responsive search, auth forms, cart and filters at 360px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R390: responsive search, auth forms, cart and filters at 390px" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:17:3 › L10-R390: responsive search, auth forms, cart and filters at 390px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R768: responsive search, auth forms, cart and filters at 768px" classname="storefront.spec.js" time="0.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:17:3 › L10-R768: responsive search, auth forms, cart and filters at 768px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1024: responsive search, auth forms, cart and filters at 1024px" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:17:3 › L10-R1024: responsive search, auth forms, cart and filters at 1024px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1440: responsive search, auth forms, cart and filters at 1440px" classname="storefront.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:17:3 › L10-R1440: responsive search, auth forms, cart and filters at 1440px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="guest theme, wishlist, compare and cart survive reload" classname="storefront.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:73:1 › guest theme, wishlist, compare and cart survive reload ────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-F01: reversed price range is rejected and catalog remains intact" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe" type="Error">
+<![CDATA[  [chromium] › storefront.spec.js:85:1 › L10-F01: reversed price range is rejected and catalog remains intact 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\chromium_headless_shell-1243\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="firefox" tests="17" failures="0" skipped="0" time="0.046" errors="17">
+<testcase name="L10-A01: valid login opens the customer session" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:7:1 › L10-A01: valid login opens the customer session ────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A02: wrong password shows an error without authentication" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:15:1 › L10-A02: wrong password shows an error without authentication 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A03: registration creates a unique customer and survives reload" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:27:1 › L10-A03: registration creates a unique customer and survives reload 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A04: duplicate registration is rejected" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:40:1 › L10-A04: duplicate registration is rejected ───────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A05: login required fields block an empty submission" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:50:1 › L10-A05: login required fields block an empty submission ──
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A06: registration requires name, email and password" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:63:1 › L10-A06: registration requires name, email and password ───
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A07: malformed registration email is rejected by the browser" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:80:1 › L10-A07: malformed registration email is rejected by the browser 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A08: whitespace-only name is rejected by the server" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:90:1 › L10-A08: whitespace-only name is rejected by the server ───
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A09: password below six characters is rejected" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:99:1 › L10-A09: password below six characters is rejected ────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A10: registration normalizes surrounding spaces and email case" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:108:1 › L10-A10: registration normalizes surrounding spaces and email case 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A11: logout removes the session after reload" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:122:1 › L10-A11: logout removes the session after reload ─────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S01: existing search ignores case and surrounding spaces" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:137:1 › L10-S01: existing search ignores case and surrounding spaces 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S02: missing search shows a useful empty state" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:146:1 › L10-S02: missing search shows a useful empty state ───────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S03: clearing search restores the catalog" classname="auth-search.spec.js" time="0.006">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:155:1 › L10-S03: clearing search restores the catalog ────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S04: markup in search is rendered as text" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:167:1 › L10-S04: markup in search is rendered as text ────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="0.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:178:1 › L10-N01: main, catalog, product, cart and return links work 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › auth-search.spec.js:198:1 › L10-N02: browser Back and Forward restore product and cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="firefox" tests="2" failures="0" skipped="0" time="0.006" errors="2">
+<testcase name="E2E-01: independent customer completes checkout and finds the saved order" classname="checkout.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › checkout.spec.js:20:1 › E2E-01: independent customer completes checkout and finds the saved order 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › checkout.spec.js:35:1 › E2E-02: independent customer sees payment decline without losing the cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="storefront.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="firefox" tests="7" failures="0" skipped="0" time="0.05" errors="7">
+<testcase name="L10-R360: responsive search, auth forms, cart and filters at 360px" classname="storefront.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:17:3 › L10-R360: responsive search, auth forms, cart and filters at 360px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R390: responsive search, auth forms, cart and filters at 390px" classname="storefront.spec.js" time="0.006">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:17:3 › L10-R390: responsive search, auth forms, cart and filters at 390px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R768: responsive search, auth forms, cart and filters at 768px" classname="storefront.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:17:3 › L10-R768: responsive search, auth forms, cart and filters at 768px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1024: responsive search, auth forms, cart and filters at 1024px" classname="storefront.spec.js" time="0.019">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:17:3 › L10-R1024: responsive search, auth forms, cart and filters at 1024px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1440: responsive search, auth forms, cart and filters at 1440px" classname="storefront.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:17:3 › L10-R1440: responsive search, auth forms, cart and filters at 1440px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="guest theme, wishlist, compare and cart survive reload" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:73:1 › guest theme, wishlist, compare and cart survive reload ─────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-F01: reversed price range is rejected and catalog remains intact" classname="storefront.spec.js" time="0.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe" type="Error">
+<![CDATA[  [firefox] › storefront.spec.js:85:1 › L10-F01: reversed price range is rejected and catalog remains intact 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\firefox-1543\firefox\firefox.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="webkit" tests="17" failures="0" skipped="0" time="0.048" errors="17">
+<testcase name="L10-A01: valid login opens the customer session" classname="auth-search.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:7:1 › L10-A01: valid login opens the customer session ─────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A02: wrong password shows an error without authentication" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:15:1 › L10-A02: wrong password shows an error without authentication 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A03: registration creates a unique customer and survives reload" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:27:1 › L10-A03: registration creates a unique customer and survives reload 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A04: duplicate registration is rejected" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:40:1 › L10-A04: duplicate registration is rejected ────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A04-duplicate-registration-is-rejected-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A05: login required fields block an empty submission" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:50:1 › L10-A05: login required fields block an empty submission ───
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A06: registration requires name, email and password" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:63:1 › L10-A06: registration requires name, email and password ────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A07: malformed registration email is rejected by the browser" classname="auth-search.spec.js" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:80:1 › L10-A07: malformed registration email is rejected by the browser 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A08: whitespace-only name is rejected by the server" classname="auth-search.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:90:1 › L10-A08: whitespace-only name is rejected by the server ────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A09: password below six characters is rejected" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:99:1 › L10-A09: password below six characters is rejected ─────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A10: registration normalizes surrounding spaces and email case" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:108:1 › L10-A10: registration normalizes surrounding spaces and email case 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-A11: logout removes the session after reload" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:122:1 › L10-A11: logout removes the session after reload ──────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S01: existing search ignores case and surrounding spaces" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:137:1 › L10-S01: existing search ignores case and surrounding spaces 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S02: missing search shows a useful empty state" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:146:1 › L10-S02: missing search shows a useful empty state ────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S03: clearing search restores the catalog" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:155:1 › L10-S03: clearing search restores the catalog ─────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-S04: markup in search is rendered as text" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:167:1 › L10-S04: markup in search is rendered as text ─────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:178:1 › L10-N01: main, catalog, product, cart and return links work 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › auth-search.spec.js:198:1 › L10-N02: browser Back and Forward restore product and cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="webkit" tests="2" failures="0" skipped="0" time="0.004" errors="2">
+<testcase name="E2E-01: independent customer completes checkout and finds the saved order" classname="checkout.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › checkout.spec.js:20:1 › E2E-01: independent customer completes checkout and finds the saved order 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › checkout.spec.js:35:1 › E2E-02: independent customer sees payment decline without losing the cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="storefront.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="webkit" tests="7" failures="0" skipped="0" time="0.023" errors="7">
+<testcase name="L10-R360: responsive search, auth forms, cart and filters at 360px" classname="storefront.spec.js" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:17:3 › L10-R360: responsive search, auth forms, cart and filters at 360px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R390: responsive search, auth forms, cart and filters at 390px" classname="storefront.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:17:3 › L10-R390: responsive search, auth forms, cart and filters at 390px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R768: responsive search, auth forms, cart and filters at 768px" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:17:3 › L10-R768: responsive search, auth forms, cart and filters at 768px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1024: responsive search, auth forms, cart and filters at 1024px" classname="storefront.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:17:3 › L10-R1024: responsive search, auth forms, cart and filters at 1024px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-R1440: responsive search, auth forms, cart and filters at 1440px" classname="storefront.spec.js" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:17:3 › L10-R1440: responsive search, auth forms, cart and filters at 1440px 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="guest theme, wishlist, compare and cart survive reload" classname="storefront.spec.js" time="0.003">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:73:1 › guest theme, wishlist, compare and cart survive reload ──────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-F01: reversed price range is rejected and catalog remains intact" classname="storefront.spec.js" time="0.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe" type="Error">
+<![CDATA[  [webkit] › storefront.spec.js:85:1 › L10-F01: reversed price range is rejected and catalog remains intact 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\browser-cache\webkit-2359\Playwright.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\03-regression-all\test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="validation-api.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="api" tests="12" failures="0" skipped="0" time="1.959" errors="0">
+<testcase name="API-VAL-01: API cart rejects negative quantity without changing the cart" classname="validation-api.spec.js" time="0.239">
+</testcase>
+<testcase name="API-VAL-02: API cart rejects fractional quantity without changing the cart" classname="validation-api.spec.js" time="0.132">
+</testcase>
+<testcase name="API-VAL-03: API cart rejects nonnumeric quantity without changing the cart" classname="validation-api.spec.js" time="0.113">
+</testcase>
+<testcase name="API-VAL-04: API cart rejects null quantity without changing the cart" classname="validation-api.spec.js" time="0.097">
+</testcase>
+<testcase name="API-VAL-05: API cart update rejects fractional quantity and preserves the original item" classname="validation-api.spec.js" time="0.151">
+</testcase>
+<testcase name="API-VAL-06: API rejects a negative-quantity order and cannot increase inventory" classname="validation-api.spec.js" time="0.16">
+</testcase>
+<testcase name="API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock" classname="validation-api.spec.js" time="0.166">
+</testcase>
+<testcase name="API-VAL-08: API checkout rejects impossible and expired card expiry dates" classname="validation-api.spec.js" time="0.155">
+</testcase>
+<testcase name="API-VAL-09: API administrator cannot create a product with negative stock" classname="validation-api.spec.js" time="0.165">
+</testcase>
+<testcase name="API-VAL-10: API administrator rejects a nonnumeric price and preserves the product" classname="validation-api.spec.js" time="0.21">
+</testcase>
+<testcase name="API-VAL-11: API cart preserves default quantity, inventory clamp and zero-removal behavior" classname="validation-api.spec.js" time="0.167">
+</testcase>
+<testcase name="API-VAL-12: API cart rejects zero additions and missing or negative update quantities" classname="validation-api.spec.js" time="0.204">
+</testcase>
+</testsuite>
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="msedge" tests="17" failures="0" skipped="0" time="92.366" errors="0">
+<testcase name="L10-A01: valid login opens the customer session" classname="auth-search.spec.js" time="9.38">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-msedge\attachments\login-success-e0369b475e656fb853af76eb108e227acafdb248.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A02: wrong password shows an error without authentication" classname="auth-search.spec.js" time="7.378">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge\attachments\login-invalid-ce89cd2f2f3de9c659799dcdf372f76fc5db9279.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A03: registration creates a unique customer and survives reload" classname="auth-search.spec.js" time="8.466">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge\attachments\registration-success-16f10f77637754da0e468ea6f869d1469d1edaf1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A04: duplicate registration is rejected" classname="auth-search.spec.js" time="7.698">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-msedge\attachments\registration-duplicate-2df896565355bf156fb675c1d55ac522a15aa2ae.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A05: login required fields block an empty submission" classname="auth-search.spec.js" time="7.669">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge\attachments\validation-login-required-a5e2e7f65d246b5c028d997990b238e32348b369.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A06: registration requires name, email and password" classname="auth-search.spec.js" time="11.133">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge\attachments\validation-registration-required-9df2dfc292a5089735577ca823450342b0ba46b2.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A07: malformed registration email is rejected by the browser" classname="auth-search.spec.js" time="8.378">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge\attachments\validation-email-format-9bb90b5674b7c1d4a5a3f1a873b2e617098fc026.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A08: whitespace-only name is rejected by the server" classname="auth-search.spec.js" time="7.225">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge\attachments\validation-whitespace-name-babd799193f1ccde887be64dd0ae14bb34e763df.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A09: password below six characters is rejected" classname="auth-search.spec.js" time="7.608">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge\attachments\validation-short-password-670f8bcb97576897d6f2ae26b6a5e7cde1020275.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A10: registration normalizes surrounding spaces and email case" classname="auth-search.spec.js" time="6.064">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge\attachments\registration-normalized-8acc3fe8aca1c8dcad6aa839021c86e2caa88cf3.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A11: logout removes the session after reload" classname="auth-search.spec.js" time="1.833">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-msedge\attachments\login-logout-c124aa57ad90bdfcde09a88289a387435218ecc1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S01: existing search ignores case and surrounding spaces" classname="auth-search.spec.js" time="1.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge\attachments\search-existing-bbb6e56201212bf8d716daca499b9d976c7bc8e7.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S02: missing search shows a useful empty state" classname="auth-search.spec.js" time="1.148">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge\attachments\search-missing-ad084972126de505ba0e11a4e690ca40e4f372eb.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S03: clearing search restores the catalog" classname="auth-search.spec.js" time="1.279">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-msedge\attachments\search-cleared-78b01bc65d79d8b8d244ec893e01eee02a78a2ec.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S04: markup in search is rendered as text" classname="auth-search.spec.js" time="1.368">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge\attachments\validation-search-escaping-ebd905dd73ac3cf9e00c5586c594040788740930.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="2.385">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\attachments\navigation-main-0cd0ebb0f379788a2719bad26b99f7cb619dffcb.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="2.286">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\attachments\navigation-history-c3a9fd44edc0845ddeefcf28994ba070f497e188.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="msedge" tests="2" failures="0" skipped="0" time="7.192" errors="0">
+<testcase name="E2E-01: independent customer completes checkout and finds the saved order" classname="checkout.spec.js" time="3.646">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge\attachments\checkout-success-74e9c31d78bda6cb6d1273d08c443931af667ea9.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="3.546">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge\attachments\checkout-declined-b0a8bce0c278ab4bbfb07182ff9fc35146ecbb23.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="storefront.spec.js" timestamp="2026-11-02T13:51:00.822Z" hostname="msedge" tests="7" failures="0" skipped="0" time="22.096" errors="0">
+<testcase name="L10-R360: responsive search, auth forms, cart and filters at 360px" classname="storefront.spec.js" time="4.201">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\attachments\mobile-360-525d6d7ed58dae23508e69291049006f545812b3.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\attachments\responsive-registration-360-2864f4e85222ed9c4be869cceae3fa7bdf7ab261.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R390: responsive search, auth forms, cart and filters at 390px" classname="storefront.spec.js" time="4.045">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\attachments\mobile-390-20e70241171e89c2cc2aa7d27ae09877442e540c.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\attachments\responsive-registration-390-7c9b4e788c27a03a6a24f02f6bc4e37dd4f3656b.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R768: responsive search, auth forms, cart and filters at 768px" classname="storefront.spec.js" time="3.82">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\attachments\mobile-768-2d203d9d02f868bef5810dc1bacbd6577a234f88.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\attachments\responsive-registration-768-d4e8e1d9bb05f17cf1049ad7fa1333002980d882.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R1024: responsive search, auth forms, cart and filters at 1024px" classname="storefront.spec.js" time="4.206">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\attachments\desktop-1024-affffb76048571a435e9c9d76f46ec31269a7a3a.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\attachments\responsive-registration-1024-5a06b35446374516e0c49c60f32cc22d0aa384b3.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R1440: responsive search, auth forms, cart and filters at 1440px" classname="storefront.spec.js" time="2.963">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\attachments\desktop-1440-d8d5b2cb5f3742101887603aa91928e740c3d49e.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\attachments\responsive-registration-1440-911b7d1995d9393cda55aacb93c6ca715ace5a8f.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="guest theme, wishlist, compare and cart survive reload" classname="storefront.spec.js" time="1.673">
+</testcase>
+<testcase name="L10-F01: reversed price range is rejected and catalog remains intact" classname="storefront.spec.js" time="1.188">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge\attachments\validation-price-range-bc82df6b2e45938f8028f96ab0de7b5afc16b762.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

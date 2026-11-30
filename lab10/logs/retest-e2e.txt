@@ -1,0 +1,37 @@
+npm run test:e2e -- --grep API-VAL|L10-N01|L10-N02
+Started: 2026-11-02T13:49:12.233Z
+
+> shopkz@1.0.0 test:e2e
+> playwright test --grep API-VAL|L10-N01|L10-N02
+
+[WebServer] ◇ injected env (0) from .env
+[WebServer] (node:35580) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] ◇ injected env (0) from .env
+[WebServer] (node:23476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 1 worker
+
+(node:30800) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [api] › tests\e2e\validation-api.spec.js:33:3 › API-VAL-01: API cart rejects negative quantity without changing the cart (256ms)
+  ✓   2 [api] › tests\e2e\validation-api.spec.js:33:3 › API-VAL-02: API cart rejects fractional quantity without changing the cart (111ms)
+  ✓   3 [api] › tests\e2e\validation-api.spec.js:33:3 › API-VAL-03: API cart rejects nonnumeric quantity without changing the cart (107ms)
+  ✓   4 [api] › tests\e2e\validation-api.spec.js:33:3 › API-VAL-04: API cart rejects null quantity without changing the cart (107ms)
+  ✓   5 [api] › tests\e2e\validation-api.spec.js:41:1 › API-VAL-05: API cart update rejects fractional quantity and preserves the original item (127ms)
+  ✓   6 [api] › tests\e2e\validation-api.spec.js:49:1 › API-VAL-06: API rejects a negative-quantity order and cannot increase inventory (129ms)
+  ✓   7 [api] › tests\e2e\validation-api.spec.js:61:1 › API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock (167ms)
+  ✓   8 [api] › tests\e2e\validation-api.spec.js:71:1 › API-VAL-08: API checkout rejects impossible and expired card expiry dates (141ms)
+  ✓   9 [api] › tests\e2e\validation-api.spec.js:86:1 › API-VAL-09: API administrator cannot create a product with negative stock (173ms)
+  ✓  10 [api] › tests\e2e\validation-api.spec.js:99:1 › API-VAL-10: API administrator rejects a nonnumeric price and preserves the product (171ms)
+  ✓  11 [api] › tests\e2e\validation-api.spec.js:110:1 › API-VAL-11: API cart preserves default quantity, inventory clamp and zero-removal behavior (115ms)
+  ✓  12 [api] › tests\e2e\validation-api.spec.js:124:1 › API-VAL-12: API cart rejects zero additions and missing or negative update quantities (200ms)
+(node:15744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 [msedge] › tests\e2e\auth-search.spec.js:178:1 › L10-N01: main, catalog, product, cart and return links work (8.1s)
+  ✓  14 [msedge] › tests\e2e\auth-search.spec.js:198:1 › L10-N02: browser Back and Forward restore product and cart (7.5s)
+
+  14 passed (23.6s)
+
+{"label":"retest-e2e","command":"npm run test:e2e -- --grep API-VAL|L10-N01|L10-N02","startedAt":"2026-11-02T13:49:12.233Z","finishedAt":"2026-11-02T13:49:38.016Z","durationMs":25770,"exitCode":0,"log":"logs/retest-e2e.txt"}

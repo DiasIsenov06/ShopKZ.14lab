@@ -1,0 +1,39 @@
+{
+  "unchanged": true,
+  "comparison": "SHA-256 and byte length compared with snapshot after stopping original server, before test execution",
+  "before": [
+    {
+      "name": "shopkz.db",
+      "size": 4096,
+      "sha256": "DA63A52BDF62B3FC863995D79F497584BE3BA97C1DE4C55D1D301AFBAFAB6CFC"
+    },
+    {
+      "name": "shopkz.db-shm",
+      "size": 32768,
+      "sha256": "7AF6CEEDF9718A1E5D99C2C73884F9717D30D970D6379607ECCDB2DD93045352"
+    },
+    {
+      "name": "shopkz.db-wal",
+      "size": 304912,
+      "sha256": "27B719DB2C63609D5D39A61C3699174F6948943A9715B65B20A2E89A4BABCC19"
+    }
+  ],
+  "after": [
+    {
+      "name": "shopkz.db",
+      "size": 4096,
+      "sha256": "DA63A52BDF62B3FC863995D79F497584BE3BA97C1DE4C55D1D301AFBAFAB6CFC"
+    },
+    {
+      "name": "shopkz.db-shm",
+      "size": 32768,
+      "sha256": "7AF6CEEDF9718A1E5D99C2C73884F9717D30D970D6379607ECCDB2DD93045352"
+    },
+    {
+      "name": "shopkz.db-wal",
+      "size": 304912,
+      "sha256": "27B719DB2C63609D5D39A61C3699174F6948943A9715B65B20A2E89A4BABCC19"
+    }
+  ],
+  "testDatabasePattern": "lab10/runs/<run-id>/databases/<project>.db"
+}

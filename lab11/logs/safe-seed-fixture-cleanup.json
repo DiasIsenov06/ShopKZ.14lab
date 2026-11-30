@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-09T16:42:02.553Z",
+  "runtime": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268",
+  "actions": [
+    {
+      "name": "outside-junction",
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\safe-seed-check-20261109T144849706Z-35268\\outside-junction",
+      "removed_link_only": true,
+      "recursive": false
+    },
+    {
+      "name": "output-symlink.json",
+      "absent": true
+    }
+  ],
+  "all_previous_log_entries_preserved": true,
+  "original_seed_verification_unchanged": true,
+  "passed": true
+}

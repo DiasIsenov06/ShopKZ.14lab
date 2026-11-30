@@ -1,0 +1,98 @@
+{
+  "checked_utc": "2026-11-09T14:12:50.066218+00:00",
+  "task": 14,
+  "method": "Read saved real Locust request JSONL; count distinct account emails on successful login and observed VU within [30,90). No load rerun.",
+  "profiles": [
+    {
+      "profile": "baseline",
+      "configured_users": 1,
+      "spawn_rate_per_second": 5,
+      "configured_total_seconds": 100,
+      "steady_window_seconds": [
+        30,
+        90
+      ],
+      "observed_steady_users": [
+        1
+      ],
+      "unique_login_accounts": 1,
+      "login_requests": 1,
+      "unique_account_per_vu_verified": true,
+      "steady_target_verified": true,
+      "parameters_source": "runs\\20261109T134528Z\\baseline\\parameters.json"
+    },
+    {
+      "profile": "load10",
+      "configured_users": 10,
+      "spawn_rate_per_second": 5,
+      "configured_total_seconds": 100,
+      "steady_window_seconds": [
+        30,
+        90
+      ],
+      "observed_steady_users": [
+        10
+      ],
+      "unique_login_accounts": 10,
+      "login_requests": 10,
+      "unique_account_per_vu_verified": true,
+      "steady_target_verified": true,
+      "parameters_source": "runs\\20261109T134528Z\\load10\\parameters.json"
+    },
+    {
+      "profile": "load25",
+      "configured_users": 25,
+      "spawn_rate_per_second": 5,
+      "configured_total_seconds": 100,
+      "steady_window_seconds": [
+        30,
+        90
+      ],
+      "observed_steady_users": [
+        25
+      ],
+      "unique_login_accounts": 25,
+      "login_requests": 25,
+      "unique_account_per_vu_verified": true,
+      "steady_target_verified": true,
+      "parameters_source": "runs\\20261109T134528Z\\load25\\parameters.json"
+    },
+    {
+      "profile": "load50",
+      "configured_users": 50,
+      "spawn_rate_per_second": 5,
+      "configured_total_seconds": 100,
+      "steady_window_seconds": [
+        30,
+        90
+      ],
+      "observed_steady_users": [
+        50
+      ],
+      "unique_login_accounts": 50,
+      "login_requests": 50,
+      "unique_account_per_vu_verified": true,
+      "steady_target_verified": true,
+      "parameters_source": "runs\\20261109T134528Z\\load50\\parameters.json"
+    },
+    {
+      "profile": "load100",
+      "configured_users": 100,
+      "spawn_rate_per_second": 5,
+      "configured_total_seconds": 100,
+      "steady_window_seconds": [
+        30,
+        90
+      ],
+      "observed_steady_users": [
+        100
+      ],
+      "unique_login_accounts": 100,
+      "login_requests": 100,
+      "unique_account_per_vu_verified": true,
+      "steady_target_verified": true,
+      "parameters_source": "runs\\20261109T134528Z\\load100\\parameters.json"
+    }
+  ],
+  "all_passed": true
+}

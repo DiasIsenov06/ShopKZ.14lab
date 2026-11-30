@@ -1,0 +1,24 @@
+{
+  "runner": 20064,
+  "server": 31820,
+  "started_utc": "2026-11-09T14:00:54.418931+00:00",
+  "server_owned_tree": {
+    "owner_runner_pid": 20064,
+    "root_pid": 31820,
+    "root_create_time": 1794232854.4031253,
+    "members": [
+      {
+        "pid": 31820,
+        "create_time": 1794232854.4031253,
+        "name": "node.exe",
+        "classification": "launched_root"
+      },
+      {
+        "pid": 30524,
+        "create_time": 1794232854.4102309,
+        "name": "conhost.exe",
+        "classification": "observed_descendant"
+      }
+    ]
+  }
+}

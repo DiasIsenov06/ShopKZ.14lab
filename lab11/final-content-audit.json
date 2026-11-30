@@ -1,0 +1,42 @@
+{
+  "verified_utc": "2026-11-09T14:43:41.446140+00:00",
+  "phase": "final35page_rebuild_with_concrete_traceability",
+  "visual_pages_personally_opened_original_resolution": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "visual_pass": true,
+  "checks": {
+    "exact_twenty_task_rows": true,
+    "twenty_control_questions": true,
+    "all_43_concrete_evidence_files_exist": true,
+    "all_43_paths_in_word": true,
+    "load_table_matches_summary": true,
+    "latency_distribution_matches_summary": true,
+    "stress_only_completed_three_stages": true,
+    "spike_table_matches_summary": true,
+    "correct_throughput_ratios": true,
+    "ratios_in_report": true,
+    "no_replacement_character": true,
+    "all_figures_exist": true
+  },
+  "passed": true,
+  "figure_count": 13,
+  "exact_tasks": 20,
+  "control_questions": 20,
+  "critical_limits": "Stress reached75VU but only10/25/50 steady stages completed; RAM994MiB triggered stop. Endurance4h is plan only. Login95-request p955965.42ms is separate from overall spike p993568.24ms; underlying cause is not isolated.",
+  "artifact_sha256": {
+    "report-content.json": "5b8085abc9b86a23e0c7bcaaaed758e2f08178652ca4d56a3de8778a47656ad8",
+    "report.html": "75cff8c8aec1c06e1602ebd319c5115081081616b8b1db262c7de68a92ff72b1",
+    "ShopKZ_Lab11_Report_KZ.docx": "dcadbc50599f574a4f6fcc5f83795fd4c5e14a3507018d746ca191b477916b6d",
+    "ShopKZ_Lab11_Report_KZ.pdf": "17560643a99ab4441d22eddd069a899e9464b68eb63d0355a9d2bfd8e5a49682"
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "page": 1,
+    "characters": 239,
+    "first_text": "1\n ПРАКТИКАЛЫҚ ЖҰМЫС 11\n ShopKZ өнімділігін және жүктемесін\n сынау\n Pe"
+  },
+  {
+    "page": 2,
+    "characters": 1774,
+    "first_text": "2\n1 Тақырып және мақсат\nПрактикалық жұмыс 11. Performance және Load Te"
+  },
+  {
+    "page": 3,
+    "characters": 2639,
+    "first_text": "3\nСервер мен Locust бір компьютерде орындалады. Генератор, мониторинг "
+  },
+  {
+    "page": 4,
+    "characters": 2490,
+    "first_text": "4\n3 кесте Алдын ала бекітілген оқу критерийлері\nКритерий\nШек немесе ер"
+  },
+  {
+    "page": 5,
+    "characters": 2016,
+    "first_text": "5\n4 кесте Нақты маршруттар және мағыналық тексеру\nАғын\nHTTP әрекеті\nТе"
+  },
+  {
+    "page": 6,
+    "characters": 3045,
+    "first_text": "6\nКестедегі көтерілу уақыты VU санын өсу жылдамдығына бөлу арқылы шама"
+  },
+  {
+    "page": 7,
+    "characters": 2217,
+    "first_text": "7\nаяқталмаған қадамдар төмендегі мәртебелермен ажыратылады. Әр профиль"
+  },
+  {
+    "page": 8,
+    "characters": 1987,
+    "first_text": "8\nҚосымша кесте Тұрақты профильдердің жоспарлы уақыт параметрлері\nVU\nӨ"
+  },
+  {
+    "page": 9,
+    "characters": 1901,
+    "first_text": "9\nтерезесі [30,90) болды. Бастапқы requests.jsonl және Locust CSV файл"
+  },
+  {
+    "page": 10,
+    "characters": 2924,
+    "first_text": "10\n7 1 16 тапсырма Error Rate есептеу\nМен Error Rate көрсеткішін қате "
+  },
+  {
+    "page": 11,
+    "characters": 2070,
+    "first_text": "11\n10 VU кезінде 737 сұраныс өлшенді: p95 6.15 мс, Throughput 12.28 сұ"
+  },
+  {
+    "page": 12,
+    "characters": 2449,
+    "first_text": "12\n9 Stress сынағы\nМен stress профилінде LAB11_PROFILE=stress параметр"
+  },
+  {
+    "page": 13,
+    "characters": 2083,
+    "first_text": "13\nСұраныстарды уақыт белгісіне қарай before spike recovery аралықтары"
+  },
+  {
+    "page": 14,
+    "characters": 2198,
+    "first_text": "14\nМен секіру аралығында p95 18.47 мс болғанымен, p99 3 568.24 мс және"
+  },
+  {
+    "page": 15,
+    "characters": 1760,
+    "first_text": "15\nТоқтату: сервер жоғалса; қолжетімді RAM 1 GiB-тан азайса; сервер RS"
+  },
+  {
+    "page": 16,
+    "characters": 349,
+    "first_text": "16\nкөрсетеді; нүктелердің арасындағы сызық өлшенбеген деңгейге кепілді"
+  },
+  {
+    "page": 17,
+    "characters": 344,
+    "first_text": "17\nНөл пайыз — тек өлшенген сұраныстар жиынында семантикалық және HTTP"
+  },
+  {
+    "page": 18,
+    "characters": 237,
+    "first_text": "18\n5 сурет Spike кезінде жүктеме мен жауап уақытының өзгеруі\nЖүктемені"
+  },
+  {
+    "page": 19,
+    "characters": 873,
+    "first_text": "19\nҚосымша кесте Әр толық іске қосу кезіндегі ресурстардың шеткі мәнде"
+  },
+  {
+    "page": 20,
+    "characters": 290,
+    "first_text": "20\n6 сурет Сервер CPU RSS және қолжетімді RAM уақыт бойынша\nCPU бір ло"
+  },
+  {
+    "page": 21,
+    "characters": 224,
+    "first_text": "21\n7 сурет Нақты алдын ала RAM бақылауы. 1024 MiB — өзгермеген қауіпсі"
+  },
+  {
+    "page": 22,
+    "characters": 1227,
+    "first_text": "22\n8 сурет Жаппай кіру аралығындағы кідіріс және баяу сұраныстардың құ"
+  },
+  {
+    "page": 23,
+    "characters": 128,
+    "first_text": "23\n9 сурет ShopKZ дүкенінің жеке тест данасы 127.0.0.1:3112 портында а"
+  },
+  {
+    "page": 24,
+    "characters": 190,
+    "first_text": "24\n10 сурет Locust 2.47.0 құралының load50 нақты іске қосылуы үшін жас"
+  },
+  {
+    "page": 25,
+    "characters": 226,
+    "first_text": "25\n11 сурет Locust 2.47.0 құралының load100 нақты іске қосылуынан алын"
+  },
+  {
+    "page": 26,
+    "characters": 224,
+    "first_text": "26\n12 сурет Locust 2.47.0 құралының spike нақты іске қосылуынан алынға"
+  },
+  {
+    "page": 27,
+    "characters": 1331,
+    "first_text": "27\n13 сурет Locust 2.47.0 құралының smoke нақты іске қосылуы үшін жаса"
+  },
+  {
+    "page": 28,
+    "characters": 2709,
+    "first_text": "28\n14 1 18 тапсырма Bottleneck талдауы\nМен сақталған spike сұраныстары"
+  },
+  {
+    "page": 29,
+    "characters": 2894,
+    "first_text": "29\nКөпсағаттық endurance жоспарын жеке уақытта орындап, RSS трендін жә"
+  },
+  {
+    "page": 30,
+    "characters": 1633,
+    "first_text": "30\nқосымша тексеруді қажет етеді.\n16 20 тапсырма Қорытынды есеп\nМен Sh"
+  },
+  {
+    "page": 31,
+    "characters": 1941,
+    "first_text": "31\n12 кесте 20 тапсырманың мәртебесі есеп бөлімі және нақты файлдары\n№"
+  },
+  {
+    "page": 32,
+    "characters": 1771,
+    "first_text": "32\n№\nӘдістемедегі тапсырма\nМәртебе\nЕсеп бөлімі\nНақты файлдар\n14\nVirtua"
+  },
+  {
+    "page": 33,
+    "characters": 2077,
+    "first_text": "33\n3 Stress Testing дегеніміз не\nStress Testing — жүктемені біртіндеп "
+  },
+  {
+    "page": 34,
+    "characters": 2146,
+    "first_text": "34\n13 JMeter не үшін қолданылады\nApache JMeter — HTTP және басқа прото"
+  },
+  {
+    "page": 35,
+    "characters": 1551,
+    "first_text": "35\n2. ShopKZ_Modern server.js db.js utils.js және package.json. Нақты "
+  }
+]

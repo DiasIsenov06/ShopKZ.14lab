@@ -1,0 +1,10 @@
+{
+  "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "physical_cpu_count": 8,
+  "logical_cpu_count": 16,
+  "ram_total_gib": 7.420997619628906,
+  "ram_available_gib_at_probe": 0.9370880126953125,
+  "probe_utc": "2026-11-09T13:41:55.672679+00:00",
+  "cpu_source": "Windows registry HARDWARE/DESCRIPTION/System/CentralProcessor/0 ProcessorNameString",
+  "instrumentation": "Server access JSONL per completed HTTP response; server+Locust CPU/RSS and system RAM sampled every1s; raw Locust request JSONL; observer shares host resources"
+}

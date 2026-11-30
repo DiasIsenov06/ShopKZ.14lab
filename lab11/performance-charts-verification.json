@@ -1,0 +1,279 @@
+{
+  "task": 19,
+  "verified_utc": "2026-11-09T14:28:27.130633+00:00",
+  "new_load_runs": false,
+  "application_code_changed": false,
+  "measured_summary_unchanged": true,
+  "all_six_required_charts_present": true,
+  "chart_count": 8,
+  "images": [
+    {
+      "id": "p95_vs_users",
+      "path": "charts/p95_vs_users.png",
+      "sha256": "35ff4f891fa40031265d53f19ffa5ed6ead1a714ad4703d05800390c0c3331ea",
+      "width_px": 1440,
+      "height_px": 792,
+      "png_decode": "passed"
+    },
+    {
+      "id": "throughput_vs_users",
+      "path": "charts/throughput_vs_users.png",
+      "sha256": "796415ff98595e7eea59ab19b522d46b229c9a551270cf82d68ff1a31ad79462",
+      "width_px": 1440,
+      "height_px": 792,
+      "png_decode": "passed"
+    },
+    {
+      "id": "error_rate_vs_users",
+      "path": "charts/error_rate_vs_users.png",
+      "sha256": "2beb052ef874852f6bdde2421beb35e2579b33d1ff3d8256ca6ed8eff7863ee4",
+      "width_px": 1440,
+      "height_px": 792,
+      "png_decode": "passed"
+    },
+    {
+      "id": "stress_timeline",
+      "path": "charts/stress_timeline.png",
+      "sha256": "6f95cd50beb54fd5b756f7c53becab75775628f608d9aca14a5f4b64939404bf",
+      "width_px": 1620,
+      "height_px": 1368,
+      "png_decode": "passed"
+    },
+    {
+      "id": "spike_timeline",
+      "path": "charts/spike_timeline.png",
+      "sha256": "858d6c796a2e44c8d4ac99554ad03b5faa7d6730516e58f736ecd8b93fe2c25c",
+      "width_px": 1620,
+      "height_px": 1368,
+      "png_decode": "passed"
+    },
+    {
+      "id": "resource_timeline",
+      "path": "charts/resource_timeline.png",
+      "sha256": "e46723dea914df2c91927dfab3e5f534d8436751aa4c1f2b57f2f6150694ce51",
+      "width_px": 1800,
+      "height_px": 1440,
+      "png_decode": "passed"
+    },
+    {
+      "id": "ram_preflight",
+      "path": "charts/ram_preflight.png",
+      "sha256": "d1f53a167c7d47adee876254d7e31da02c9600c1f0cc3cc42002b429ec1da1e8",
+      "width_px": 1620,
+      "height_px": 864,
+      "png_decode": "passed"
+    },
+    {
+      "id": "bottleneck_latency",
+      "path": "charts/bottleneck_latency.png",
+      "sha256": "4ae30a4886c7d97757ec8686c641af1b9a91e756fca6b9d2d073df201d599f66",
+      "width_px": 1800,
+      "height_px": 1440,
+      "png_decode": "passed"
+    }
+  ],
+  "sources": [
+    {
+      "path": "summary.json",
+      "sha256": "e0ab1c3da2ff7256dd6c1cef3b788f7df437cd18243577fb0d815539e67d0eb6"
+    },
+    {
+      "path": "bottleneck-analysis.json",
+      "sha256": "bf53a74705422b695057cd28fb0436dfb25f33c7fade6eb94d21ceb4805f8fda"
+    },
+    {
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\baseline\\result.json",
+      "sha256": "27aa91e2c1a586e87873685a733883363a5d06e81341666e283fb43725ad7a41"
+    },
+    {
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load10\\result.json",
+      "sha256": "074afc0e6fcbee632fcbdff71997ec8c11a5b037fafde2e7b2406261302b071f"
+    },
+    {
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load25\\result.json",
+      "sha256": "812328f86b8a62a1a6a883e89bf15d034149122de1ef488f3ce83736f2afd48f"
+    },
+    {
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load50\\result.json",
+      "sha256": "f5dbf95274b00c3dd88026a3ba36a4845fff41407ae31faca09116df1e8abe35"
+    },
+    {
+      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load100\\result.json",
+      "sha256": "2b2c3689b410d57caedab627655b140574796ccdd109d4bfd1dba82921fe2aaf"
+    },
+    {
+      "path": "runs/20261109T140051Z/spike/requests.jsonl",
+      "resolved_path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T140051Z\\spike\\requests.jsonl",
+      "sha256": "e8568554392926253f95a949ae4c43af727dee3cf01dc17fd7c09b697f20fd3f"
+    },
+    {
+      "path": "runs/20261109T140051Z/spike/resources.jsonl",
+      "resolved_path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T140051Z\\spike\\resources.jsonl",
+      "sha256": "253e7946f26e5c25d8e0b5c1441026ddf9ebd54602867627d78c2ce4e91b9316"
+    },
+    {
+      "path": "runs/20261109T140051Z/server-access.jsonl",
+      "resolved_path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T140051Z\\server-access.jsonl",
+      "sha256": "7d838e76abdf76a9b1797e44e598d8dea7c75da8120b32dbb5b61c0c95203fc3"
+    },
+    {
+      "path": "server.js",
+      "resolved_path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js",
+      "sha256": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7"
+    }
+  ],
+  "exact_load_data": [
+    {
+      "id": "baseline",
+      "users": 1,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "requests": 74,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 3.9098405379902674,
+      "median_ms": 3.759849991183728,
+      "p90_ms": 5.163899972103536,
+      "p95_ms": 5.6461000349372625,
+      "p99_ms": 8.02170007955283,
+      "max_ms": 8.02170007955283,
+      "throughput_rps": 1.2333333333333334
+    },
+    {
+      "id": "load10",
+      "users": 10,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "requests": 737,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 3.811241788132523,
+      "median_ms": 3.4620999358594418,
+      "p90_ms": 5.345200072042644,
+      "p95_ms": 6.152900052256882,
+      "p99_ms": 8.657099911943078,
+      "max_ms": 11.754499981179833,
+      "throughput_rps": 12.283333333333333
+    },
+    {
+      "id": "load25",
+      "users": 25,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "requests": 1843,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 3.9168823649626723,
+      "median_ms": 3.5777000011876225,
+      "p90_ms": 5.500599974766374,
+      "p95_ms": 6.438000011257827,
+      "p99_ms": 9.137700079008937,
+      "max_ms": 17.26969995070249,
+      "throughput_rps": 30.716666666666665
+    },
+    {
+      "id": "load50",
+      "users": 50,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "requests": 3700,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 4.680408838872068,
+      "median_ms": 3.9827499422244728,
+      "p90_ms": 6.86849991325289,
+      "p95_ms": 8.431300055235624,
+      "p99_ms": 13.425200013443828,
+      "max_ms": 121.59720005001873,
+      "throughput_rps": 61.666666666666664
+    },
+    {
+      "id": "load100",
+      "users": 100,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "requests": 7380,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 5.689891462222493,
+      "median_ms": 4.467050021048635,
+      "p90_ms": 8.74129997100681,
+      "p95_ms": 11.438300018198788,
+      "p99_ms": 26.64840000215918,
+      "max_ms": 116.48810002952814,
+      "throughput_rps": 123.0
+    }
+  ],
+  "load_validation": "Matches original completed steady result.json values; throughput checked as requests/60 seconds. No percentiles were pooled or averaged.",
+  "diagnostic_data": {
+    "windows": [
+      {
+        "name": "before",
+        "start_elapsed_s": 15,
+        "end_elapsed_s": 45,
+        "requests": 189,
+        "p95_ms": 7.412600098177791
+      },
+      {
+        "name": "initial_burst",
+        "start_elapsed_s": 45,
+        "end_elapsed_s": 55,
+        "requests": 678,
+        "p95_ms": 4453.024999937043
+      },
+      {
+        "name": "later_high_load",
+        "start_elapsed_s": 60,
+        "end_elapsed_s": 100,
+        "requests": 4943,
+        "p95_ms": 10.160099947825074
+      },
+      {
+        "name": "final_recovery",
+        "start_elapsed_s": 135,
+        "end_elapsed_s": 165,
+        "requests": 183,
+        "p95_ms": 6.80660002399236
+      }
+    ],
+    "over_500ms_interval_seconds": [
+      45,
+      105
+    ],
+    "over_500ms_counts": {
+      "login": 94,
+      "setup_delete": 71,
+      "business": 5
+    },
+    "login_endpoint": {
+      "requests": 95,
+      "p95_ms": 5965.424200054258,
+      "interval_seconds": [
+        45,
+        105
+      ]
+    }
+  },
+  "boundary": {
+    "status": "resource_limited",
+    "statement_kz": "Stress сынағын компьютердің ресурс қауіпсіздігі шегі тоқтатты; бұл ShopKZ істен шыққанын дәлелдемейді. Stress кезінде нақты ең жоғары жүктеме 75 VU болды; толық аяқталған ең жоғары тұрақты саты 50 VU. Аяқталмаған сатылардың жоспарлы 60 секундқа бөлінген көрсеткіштері тұрақты өлшем ретінде қолданылмайды.",
+    "highest_observed_users": 75,
+    "highest_observed_users_all_profiles": 100,
+    "highest_observed_stress_users": 75,
+    "highest_completed_stress_target": 50
+  },
+  "visual_review": {
+    "completed": true,
+    "reviewed_chart_ids": [
+      "p95_vs_users",
+      "throughput_vs_users",
+      "error_rate_vs_users",
+      "stress_timeline",
+      "spike_timeline",
+      "resource_timeline",
+      "ram_preflight",
+      "bottleneck_latency"
+    ],
+    "note": "All eight PNGs were visually inspected. Kazakh labels, plot boundaries and caption spacing are readable; original measured values remain unchanged."
+  }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "status":  "failed",
+    "source":  "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\ShopKZ_Lab11_Report_KZ.docx",
+    "output":  "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\ShopKZ_Lab11_Report_KZ.pdf",
+    "method":  "Fresh hidden Microsoft Word COM instance",
+    "started_at_utc":  "2026-11-09T14:06:52.1217844Z",
+    "error":  "Не удалось получить фабрику класса COM для компонента с CLSID {000209FF-0000-0000-C000-000000000046} из-за следующей ошибки: 80070520 A specified logon session does not exist. It may already have been terminated. (Исключение из HRESULT: 0x80070520).",
+    "finished_at_utc":  "2026-11-09T14:06:52.2669041Z"
+}

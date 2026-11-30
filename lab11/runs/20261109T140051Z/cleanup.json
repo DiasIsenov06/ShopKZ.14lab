@@ -1,0 +1,31 @@
+{
+  "server_pid": 31820,
+  "server_exit_code": 0,
+  "finished_utc": "2026-11-09T14:03:43.778136+00:00",
+  "only_owned_processes_terminated": true,
+  "server_process_cleanup": {
+    "remaining_owned_pids": [],
+    "actions": [
+      "owned root stdin graceful stop"
+    ],
+    "owned_processes": {
+      "owner_runner_pid": 20064,
+      "root_pid": 31820,
+      "root_create_time": 1794232854.4031253,
+      "members": [
+        {
+          "pid": 31820,
+          "create_time": 1794232854.4031253,
+          "name": "node.exe",
+          "classification": "launched_root"
+        },
+        {
+          "pid": 30524,
+          "create_time": 1794232854.4102309,
+          "name": "conhost.exe",
+          "classification": "observed_descendant"
+        }
+      ]
+    }
+  }
+}

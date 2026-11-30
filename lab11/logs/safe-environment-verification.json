@@ -1,0 +1,21 @@
+{
+  "verified_utc": "2026-11-09T16:42:57.769617+00:00",
+  "environment_status": "verified_and_stopped",
+  "functional_checks_passed": 13,
+  "functional_checks_total": 13,
+  "actual_database_path_verified": true,
+  "user_database_unchanged": true,
+  "previous_performance_evidence_preserved": true,
+  "remaining_owned_pids": [],
+  "test_port_is_free_after_stop": true,
+  "report_files_unchanged": {
+    "ShopKZ_Lab11_Report_KZ.docx": true,
+    "ShopKZ_Lab11_Report_KZ.pdf": true,
+    "report.html": true,
+    "DEFENSE_RU.md": true
+  },
+  "safe_seed_guard_passed": true,
+  "safe_seed_guard_skipped_cases": 1,
+  "new_load_test": false,
+  "passed": true
+}

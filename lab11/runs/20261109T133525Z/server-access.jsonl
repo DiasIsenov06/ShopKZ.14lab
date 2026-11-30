@@ -1,0 +1,11 @@
+{"at":"2026-11-09T13:35:37.251Z","method":"POST","url":"/api/login","status":200,"ms":152.2602}
+{"at":"2026-11-09T13:35:37.258Z","method":"DELETE","url":"/api/cart/p001","status":200,"ms":4.6232}
+{"at":"2026-11-09T13:35:37.267Z","method":"GET","url":"/","status":200,"ms":5.1538}
+{"at":"2026-11-09T13:35:37.766Z","method":"GET","url":"/api/products","status":200,"ms":4.8537}
+{"at":"2026-11-09T13:35:38.580Z","method":"GET","url":"/api/products?search=AirBeat","status":200,"ms":4.0376}
+{"at":"2026-11-09T13:35:39.082Z","method":"GET","url":"/api/products/p001","status":200,"ms":2.9999}
+{"at":"2026-11-09T13:35:41.016Z","method":"POST","url":"/api/cart","status":200,"ms":5.4477}
+{"at":"2026-11-09T13:35:41.427Z","method":"GET","url":"/api/cart","status":200,"ms":4.8799}
+{"at":"2026-11-09T13:35:42.224Z","method":"DELETE","url":"/api/cart/p001","status":200,"ms":1.9957}
+{"at":"2026-11-09T13:35:43.453Z","method":"GET","url":"/","status":200,"ms":3.7885}
+{"at":"2026-11-09T13:35:44.076Z","method":"GET","url":"/api/products","status":200,"ms":2.2209}

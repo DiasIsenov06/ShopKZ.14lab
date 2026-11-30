@@ -1,0 +1,8 @@
+npm run check
+Started: 2026-11-02T13:50:50.895Z
+
+> shopkz@1.0.0 check
+> node --check public/app.js && node --check public/enhancements.js && node --check public/init.js && node --check public/theme.js && node --check server.js && node --check db.js
+
+
+{"label":"regression-check","command":"npm run check","startedAt":"2026-11-02T13:50:50.895Z","finishedAt":"2026-11-02T13:50:51.876Z","durationMs":979,"exitCode":0,"log":"logs/regression-check.txt"}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "purpose": "Pre-run educational criteria and reproducible test plans",
+  "criteria_status_kz": "Ресми тапсырыс беруші талаптары табылмағандықтан, төмендегі шектер оқу болжамы ретінде сынақтарға дейін бекітіледі. Нәтижелерге бейімдеп өзгертуге болмайды.",
+  "acceptance": {
+    "p95_ms_max": 500,
+    "error_rate_percent_max": 1,
+    "throughput_rps_per_user_min": 0.7,
+    "throughput_rps_min": {"1": 0.7, "10": 7, "25": 17.5, "50": 35, "100": 70},
+    "rationale_kz": "Жергілікті оқу дүкеніндегі қысқа HTTP операцияларына p95 500 мс шегі пайдаланушы әрекетінің жылдам жауабын тексеру үшін таңдалды. Қате үлесінің 1% шегі тек бақылау мақсатына арналған; бизнес-операциялардың мағыналық қателері де қате саналады. Әр циклдегі 4 шамалас сұраныс, әрекеттер арасындағы 0.3–0.8 с және циклдер арасындағы 1–2 с үзіліс үшін 0.7 сұраныс/с/пайдаланушы төменгі күтуі сақтықпен алынды. Бұл толық браузер бетін жүктеу жылдамдығына қойылған талап емес."
+  },
+  "safety_stop": {
+    "window_seconds": 10,
+    "consecutive_windows": 3,
+    "latency_p95_ms_gt": 2000,
+    "error_rate_percent_gt": 5,
+    "available_ram_bytes_lt": 1073741824,
+    "server_rss_bytes_gt": 1073741824,
+    "resource_stop_immediate": true,
+    "scope_kz": "Стресс кезінде кез келген үш қатар тұрған 10 секундтық терезеде p95 2000 мс-тан немесе Error Rate 5%-дан асса, жүктеме тоқтатылады. Бос RAM 1 GiB-тан азайса немесе сервер RSS 1 GiB-тан асса, бірден тоқтатылады. Тек осы сынақ жасаған процестер аяқталады."
+  },
+  "fixed_profiles": {
+    "smoke": {"users": 1, "spawn_rate_users_per_second": 5, "run_seconds": 20, "measurement_start_seconds": 0, "measurement_end_seconds": 20, "measurement_seconds": 20, "includes_setup": true, "purpose_kz": "Маршруттар, JSON тексерулері және оқшау аккаунттардың жұмысын тексеру"},
+    "warmup": {"users": 1, "spawn_rate_users_per_second": 5, "run_seconds": 20, "measurement_start_seconds": 0, "measurement_end_seconds": 20, "measurement_seconds": 20, "includes_setup": true, "purpose_kz": "Кодты, БД кэшін және сессияларды өлшеуге дейін қыздыру"},
+    "baseline": {"users": 1, "spawn_rate_users_per_second": 5, "run_seconds": 100, "measurement_start_seconds": 30, "measurement_end_seconds": 90, "measurement_seconds": 60},
+    "load10": {"users": 10, "spawn_rate_users_per_second": 5, "run_seconds": 100, "measurement_start_seconds": 30, "measurement_end_seconds": 90, "measurement_seconds": 60},
+    "load25": {"users": 25, "spawn_rate_users_per_second": 5, "run_seconds": 100, "measurement_start_seconds": 30, "measurement_end_seconds": 90, "measurement_seconds": 60},
+    "load50": {"users": 50, "spawn_rate_users_per_second": 5, "run_seconds": 100, "measurement_start_seconds": 30, "measurement_end_seconds": 90, "measurement_seconds": 60},
+    "load100": {"users": 100, "spawn_rate_users_per_second": 5, "run_seconds": 100, "measurement_start_seconds": 30, "measurement_end_seconds": 90, "measurement_seconds": 60, "execution_condition_kz": "Бос RAM кемінде 1 GiB және алдыңғы сатылар қауіпсіздік шектерін бұзбаса іске қосылады. Факт пен жоспар есепте бөлек белгіленеді."}
+  },
+  "stress": {
+    "target_users": [10, 25, 50, 75, 100],
+    "spawn_rate_users_per_second": 5,
+    "stage_seconds": 75,
+    "measurement_start_seconds_within_stage": 15,
+    "measurement_end_seconds_within_stage": 75,
+    "steady_seconds_per_stage": 60,
+    "max_planned_seconds": 375,
+    "interpretation_kz": "Шекке жету кепілденбейді. 100 пайдаланушыға дейін қауіпсіздік шегі бұзылмаса, тексерілген диапазонда істен шығу нүктесі табылған жоқ деп жазылады."
+  },
+  "spike": {
+    "target_users": [5, 100, 5],
+    "phase_seconds": [45, 60, 60],
+    "spawn_rate_users_per_second": [5, 100, 100],
+    "measurement_windows_seconds": {"before": [15, 45], "spike": [45, 105], "recovery": [110, 165]},
+    "max_planned_seconds": 165,
+    "final_recovery_window_seconds": [135, 165],
+    "recovery_evaluation_kz": "Қалпына келуді бағалау жоспары: соңғы 30 секундтағы [135,165) жеке аралықта p95 ≤500 мс және Error Rate ≤1% болғанын, HTTP health пен бизнес-сценарийдің қайта сәтті орындалуын тексеру. Бұл аралық толық орындалмаса немесе дерек жеткіліксіз болса, қалпына келу дәлелденді деп жазылмайды. Секіру алдындағы [15,45), секіру кезіндегі [45,105) және кейінгі [110,165) көрсеткіштер бөлек есептеледі."
+  },
+  "endurance": {
+    "status": "plan_only",
+    "users": 25,
+    "spawn_rate_users_per_second": 5,
+    "run_seconds": 14400,
+    "measurement_start_seconds": 20,
+    "measurement_end_seconds": 14400,
+    "measurement_seconds": 14380,
+    "sampling_seconds": 1,
+    "metrics": ["requests", "active_users", "mean_ms", "median_ms", "p90_ms", "p95_ms", "p99_ms", "max_ms", "throughput_rps", "error_rate_percent", "server_cpu_percent", "server_rss_bytes", "available_ram_bytes"],
+    "analysis_window_seconds": 300,
+    "acceptance_kz": "Әр 5 минуттық терезеде p95 ≤500 мс, Error Rate ≤1%, Throughput ≥17.5 сұраныс/с. Алғашқы және соңғы тұрақты 10 минуттағы RSS медианасын салыстыру; 20%-дан артық үздіксіз өсу қосымша тексеруді қажет етеді. Бұл жады ағып кетуінің өздігінен дәлелі емес.",
+    "stop_conditions": "safety_stop",
+    "data_management_kz": "Оқшау тест БД және алдын ала жасалған аккаунттар; негізгі сценарийде тапсырыс жасалмайды. Сынақ бойы сервер мен генератор журналдары және JSONL/CSV сақталады.",
+    "status_note_kz": "Жоспарды құру орындалды. Жалпы жоспарлы ұзақтығы — 4 сағат; негізгі аралық [20,14400), яғни 14380 секунд. 4 сағаттық сынақ нақты іске қосылған деп есептелмейді."
+  },
+  "measurement_method": {
+    "time_basis": "monotonic elapsed seconds and UTC wall clock timestamps",
+    "fixed_phase_interval": "[measurement_start, measurement_end)",
+    "request_selection": "Use request completion timestamp within the explicit measurement interval; exclude ramp-up, warmup, and teardown from steady statistics.",
+    "percentile_method": "Calculate directly from raw response times in each selected interval; never average percentiles from separate runs.",
+    "throughput_method": "completed requests in interval divided by exact interval duration in seconds",
+    "error_rate_method": "failed semantic or HTTP requests divided by all completed requests times 100",
+    "limitations_kz": "Генератор мен сервер бір компьютерде жұмыс істейді; жергілікті HTTP желісі және шағын оқу БД өндірістік ортаға балама емес. Locust браузердің сурет салуын немесе интерфейстің визуалды жылдамдығын өлшемейді."
+  }
+}

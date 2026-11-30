@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-11-09T14:31:49.432725+00:00",
+  "application_sources_unchanged": {
+    "server.js": true,
+    "db.js": true,
+    "utils.js": true,
+    "package.json": true
+  },
+  "user_database_unchanged": true,
+  "criteria_unchanged": true,
+  "original_request_logs_unchanged": true,
+  "original_request_log_count": 10,
+  "selected_recorded_requests": 41966,
+  "selected_recorded_errors": 0,
+  "new_load_runs_since_final_measurements": false
+}

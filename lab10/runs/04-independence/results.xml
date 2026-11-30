@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="25.725138">
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:55:27.639Z" hostname="msedge" tests="1" failures="0" skipped="0" time="9.732" errors="0">
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="9.732">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge\attachments\checkout-declined-64843086d55f165f57b6dedeac903376e77ad7c4.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:55:27.639Z" hostname="msedge" tests="1" failures="0" skipped="0" time="9.508" errors="0">
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="9.508">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge-repeat1\attachments\checkout-declined-c9d05416d26c2b7bae44e819cbe3a3a52cff532a.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

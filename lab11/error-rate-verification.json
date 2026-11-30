@@ -1,0 +1,162 @@
+{
+  "task": 16,
+  "verified_utc": "2026-11-09T14:19:51.574955+00:00",
+  "formula": "Error Rate (%) = failed completed requests / all completed requests * 100",
+  "failure_definition": "Locust events.request exception, including HTTP/network failures and catch_response semantic/business validation failures. HTTP200 alone does not establish success.",
+  "profiles": [
+    {
+      "profile": "baseline",
+      "users": 1,
+      "requests": 74,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "formula": "0 / 74 * 100",
+      "window_seconds": [
+        30,
+        90
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/baseline/requests.jsonl",
+      "failure_messages": {}
+    },
+    {
+      "profile": "load10",
+      "users": 10,
+      "requests": 737,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "formula": "0 / 737 * 100",
+      "window_seconds": [
+        30,
+        90
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load10/requests.jsonl",
+      "failure_messages": {}
+    },
+    {
+      "profile": "load25",
+      "users": 25,
+      "requests": 1843,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "formula": "0 / 1843 * 100",
+      "window_seconds": [
+        30,
+        90
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load25/requests.jsonl",
+      "failure_messages": {}
+    },
+    {
+      "profile": "load50",
+      "users": 50,
+      "requests": 3700,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "formula": "0 / 3700 * 100",
+      "window_seconds": [
+        30,
+        90
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load50/requests.jsonl",
+      "failure_messages": {}
+    },
+    {
+      "profile": "load100",
+      "users": 100,
+      "requests": 7380,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "formula": "0 / 7380 * 100",
+      "window_seconds": [
+        30,
+        90
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load100/requests.jsonl",
+      "failure_messages": {}
+    }
+  ],
+  "all_runs": [
+    {
+      "profile": "smoke",
+      "requests": 25,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "warmup",
+      "requests": 28,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "baseline",
+      "requests": 128,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "load10",
+      "requests": 1254,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "load25",
+      "requests": 3049,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "load50",
+      "requests": 5993,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "load100",
+      "requests": 11263,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "stress",
+      "requests": 12472,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": "resource safety threshold",
+      "scope": "all completed recorded requests"
+    },
+    {
+      "profile": "spike",
+      "requests": 7754,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "stop_reason": null,
+      "scope": "all completed recorded requests"
+    }
+  ],
+  "total_recorded_requests": 41966,
+  "total_recorded_errors": 0,
+  "resource_stop_is_not_http_failure": true,
+  "all_passed": true,
+  "new_load_runs": false
+}

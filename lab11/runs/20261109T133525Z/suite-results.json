@@ -1,0 +1,103 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "",
+    "logical_cpu_count": 16,
+    "physical_cpu_count": 8,
+    "ram_total_gib": 7.420997619628906,
+    "ram_available_gib_before": 0.8320236206054688,
+    "node": "v24.11.0",
+    "npm": "11.6.1",
+    "python": "3.12.14",
+    "python_executable": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Scripts\\python.exe",
+    "locust": "locust 2.47.0 from C:\\Users\\Mecht\\OneDrive\\������� ����\\������� ����\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Lib\\site-packages\\locust (Python 3.12.14)",
+    "mode": "single local Locust process, headless; single Express process; loopback HTTP; same Windows host",
+    "port": 3111,
+    "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\20261109T133525Z\\test.sqlite",
+    "criteria_sha256": "3c46f589ff64823343c4b63f1a8d311e8182077d4332346504c8f8b80ea7cfa0",
+    "source_hashes": {
+      "server.js": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+      "db.js": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+      "utils.js": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+      "package.json": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0"
+    },
+    "suite_id": "20261109T133525Z",
+    "timestamp_utc": "2026-11-09T13:35:31.562750+00:00"
+  },
+  "criteria": {
+    "classification": "Educational assumptions, not customer requirements",
+    "frozen_before_measurements": "2026-11-09",
+    "p95_ms_max": 500,
+    "error_rate_pct_max": 1,
+    "throughput_rps_per_user_min": 0.7,
+    "rationale": "A four-request browse sequence has three 0.3-0.8s action pauses and 1-2s task wait; theoretical uncongested pace is about 1.2 requests/s/VU. 0.7 allows scheduling, mixed cart actions and local variation. 500ms is an educational local HTTP response budget, excluding browser rendering.",
+    "stress_stop": {
+      "window_s": 10,
+      "consecutive_windows": 3,
+      "p95_ms_over": 2000,
+      "error_rate_pct_over": 5,
+      "minimum_requests_in_window": 20,
+      "server_rss_mib_over": 1024,
+      "system_available_ram_mib_under": 1024
+    },
+    "measurement": "Nearest-rank percentiles from individual completed HTTP requests within explicit half-open elapsed-time windows; no averages of percentiles. Throughput=completed requests/window seconds; error rate=failed/completed*100. All HTTP including setup are retained; steady windows normally contain no setup."
+  },
+  "runs": [
+    {
+      "id": "smoke",
+      "kind": "smoke",
+      "users": 1,
+      "directory": "runs/20261109T133525Z/smoke",
+      "start_utc": "2026-11-09T13:35:35.230705+00:00",
+      "end_utc": "2026-11-09T13:35:44.274512+00:00",
+      "exit_code": 1,
+      "stop_reason": "resource safety threshold",
+      "total_requests": 11,
+      "total_errors": 0,
+      "phases": [
+        {
+          "name": "all",
+          "users": null,
+          "start_elapsed_s": 0,
+          "end_elapsed_s": 20,
+          "start_utc": "2026-11-09T13:35:37.064464+00:00",
+          "end_utc": "2026-11-09T13:35:57.064464+00:00",
+          "completed": false,
+          "includes_setup": true,
+          "requests": 11,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "mean_ms": 21.765109098685738,
+          "median_ms": 7.253000047057867,
+          "p90_ms": 8.43619997613132,
+          "p95_ms": 175.25390000082552,
+          "p99_ms": 175.25390000082552,
+          "max_ms": 175.25390000082552,
+          "throughput_rps": 0.55,
+          "duration_s": 20,
+          "observed_users_min": 1,
+          "observed_users_max": 1,
+          "business_only": {
+            "requests": 9,
+            "errors": 0,
+            "error_rate_pct": 0.0,
+            "mean_ms": 6.323255559739967,
+            "median_ms": 6.136899930424988,
+            "p90_ms": 8.43619997613132,
+            "p95_ms": 8.43619997613132,
+            "p99_ms": 8.43619997613132,
+            "max_ms": 8.43619997613132,
+            "throughput_rps": 0.45,
+            "duration_s": 20,
+            "observed_users_min": 1,
+            "observed_users_max": 1
+          },
+          "criteria_pass": false
+        }
+      ],
+      "server_cpu_pct_max": 0.0,
+      "server_rss_mib_max": 53.8046875,
+      "resources_samples": 1
+    }
+  ]
+}

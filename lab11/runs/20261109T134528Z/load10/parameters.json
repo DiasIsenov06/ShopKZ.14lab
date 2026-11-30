@@ -1,0 +1,41 @@
+{
+  "id": "load10",
+  "command": [
+    "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Scripts\\python.exe",
+    "-m",
+    "locust",
+    "-f",
+    "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\locustfile.py",
+    "--host",
+    "http://127.0.0.1:3111",
+    "--headless",
+    "--csv",
+    "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load10\\locust",
+    "--csv-full-history",
+    "--html",
+    "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\load10\\locust.html",
+    "--stop-timeout",
+    "5",
+    "--only-summary",
+    "-u",
+    "10",
+    "-r",
+    "5",
+    "-t",
+    "100s"
+  ],
+  "duration_s": 100,
+  "users": 10,
+  "profile": "",
+  "measurement_windows": [
+    [
+      "steady",
+      30,
+      90,
+      10
+    ]
+  ],
+  "criteria_sha256": "3c46f589ff64823343c4b63f1a8d311e8182077d4332346504c8f8b80ea7cfa0",
+  "request_recording": "actual Locust events.request listener; response_time is HTTP elapsed, semantic failures are counted",
+  "created_utc": "2026-11-09T13:47:57.845134+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-11-09T14:09:55.460107+00:00",
+  "user_database_unchanged": true,
+  "hashes": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "screenshot_server_pid": 32424,
+  "screenshot_server_pid_exists": false,
+  "loopback_test_listeners": []
+}

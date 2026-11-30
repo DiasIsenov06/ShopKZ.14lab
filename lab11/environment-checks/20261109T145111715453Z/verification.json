@@ -1,0 +1,122 @@
+{
+  "kind": "isolated_environment_preparation",
+  "load_test": false,
+  "started_utc": "2026-11-09T14:51:11.833052+00:00",
+  "host": "127.0.0.1",
+  "port": 3111,
+  "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\environment-20261109T145111715453Z\\test.sqlite",
+  "fixture": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\environment-20261109T145111715453Z\\fixture.json",
+  "logs": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\environment-checks\\20261109T145111715453Z",
+  "stop_request": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\environment-checks\\20261109T145111715453Z\\stop.request",
+  "checks": [
+    {
+      "name": "SQLite seed opened the explicitly selected isolated database",
+      "passed": true
+    },
+    {
+      "name": "200 distinct disposable accounts were prepared before any HTTP requests",
+      "passed": true
+    },
+    {
+      "name": "The ready listener belongs to our own loopback-only server",
+      "passed": true
+    },
+    {
+      "name": "Actual running server SQLite path matches the isolated database",
+      "passed": true
+    },
+    {
+      "name": "Real catalog is available and contains the seeded product",
+      "passed": true
+    },
+    {
+      "name": "Disposable customer login succeeds with a separate cookie session",
+      "passed": true
+    },
+    {
+      "name": "Disposable customer login succeeds with a separate cookie session",
+      "passed": true
+    },
+    {
+      "name": "Account A cart receives its own item",
+      "passed": true
+    },
+    {
+      "name": "Account B cart remains independent and empty",
+      "passed": true
+    },
+    {
+      "name": "The added item is removed from account A cart",
+      "passed": true
+    },
+    {
+      "name": "Product stock is unchanged",
+      "passed": true
+    },
+    {
+      "name": "Previous performance evidence and global environment metadata are preserved",
+      "passed": true
+    },
+    {
+      "name": "User shopkz.db and journals are unchanged",
+      "passed": true
+    }
+  ],
+  "user_database_before": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "status": "verified_and_stopped",
+  "accounts": 200,
+  "products": 12,
+  "orders_before": 0,
+  "server_ready": {
+    "event": "ready",
+    "pid": 32552,
+    "host": "127.0.0.1",
+    "port": 3111,
+    "databaseList": [
+      {
+        "seq": 0,
+        "name": "main",
+        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\environment-20261109T145111715453Z\\test.sqlite"
+      }
+    ],
+    "users": 202,
+    "products": 12
+  },
+  "process_cleanup": {
+    "remaining_owned_pids": [],
+    "actions": [
+      "owned root stdin graceful stop"
+    ],
+    "owned_processes": {
+      "owner_runner_pid": 12492,
+      "root_pid": 32552,
+      "root_create_time": 1794235872.7284546,
+      "members": [
+        {
+          "pid": 32552,
+          "create_time": 1794235872.7284546,
+          "name": "node.exe",
+          "classification": "launched_root"
+        },
+        {
+          "pid": 39016,
+          "create_time": 1794235872.739477,
+          "name": "conhost.exe",
+          "classification": "observed_descendant"
+        }
+      ]
+    }
+  },
+  "user_database_after": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_unchanged": true,
+  "previous_evidence_preserved": true,
+  "finished_utc": "2026-11-09T14:51:32.160783+00:00"
+}

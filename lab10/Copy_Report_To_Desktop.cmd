@@ -1,0 +1,4 @@
+@echo off
+set "SHOPKZ_REPORT_SOURCE=%~dp0ShopKZ_Lab10_KZ_All_Screenshots.docx"
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $reportSource=$env:SHOPKZ_REPORT_SOURCE; $desktopFolder=[Environment]::GetFolderPath('Desktop'); if ([string]::IsNullOrWhiteSpace($desktopFolder)) { throw 'Windows did not return the Desktop folder.' }; $reportDestination=Join-Path $desktopFolder 'ShopKZ_Lab10_KZ_All_Screenshots.docx'; if (Test-Path -LiteralPath $reportDestination) { throw 'A file with this name already exists on the Desktop; it was not overwritten.' }; Copy-Item -LiteralPath $reportSource -Destination $reportDestination; if ((Get-FileHash -LiteralPath $reportSource).Hash -ne (Get-FileHash -LiteralPath $reportDestination).Hash) { throw 'Copy verification failed.' }; Write-Host 'Report copied successfully:'; Write-Host $reportDestination"
+pause

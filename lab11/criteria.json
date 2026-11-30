@@ -1,0 +1,18 @@
+{
+  "classification": "Educational assumptions, not customer requirements",
+  "frozen_before_measurements": "2026-11-09",
+  "p95_ms_max": 500,
+  "error_rate_pct_max": 1,
+  "throughput_rps_per_user_min": 0.7,
+  "rationale": "A four-request browse sequence has three 0.3-0.8s action pauses and 1-2s task wait; theoretical uncongested pace is about 1.2 requests/s/VU. 0.7 allows scheduling, mixed cart actions and local variation. 500ms is an educational local HTTP response budget, excluding browser rendering.",
+  "stress_stop": {
+    "window_s": 10,
+    "consecutive_windows": 3,
+    "p95_ms_over": 2000,
+    "error_rate_pct_over": 5,
+    "minimum_requests_in_window": 20,
+    "server_rss_mib_over": 1024,
+    "system_available_ram_mib_under": 1024
+  },
+  "measurement": "Nearest-rank percentiles from individual completed HTTP requests within explicit half-open elapsed-time windows; no averages of percentiles. Throughput=completed requests/window seconds; error rate=failed/completed*100. All HTTP including setup are retained; steady windows normally contain no setup."
+}

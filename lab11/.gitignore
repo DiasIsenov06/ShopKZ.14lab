@@ -1,0 +1,7 @@
+.venv/
+.venv-report/
+__pycache__/
+*.pyc
+runtime/**/*.sqlite*
+runtime/**/*.db*
+runtime/**/fixture.json

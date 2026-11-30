@@ -1,0 +1,112 @@
+{
+  "task": 17,
+  "verified_utc": "2026-11-09T14:20:41.006461+00:00",
+  "formula": "Throughput (requests/s) = completed requests in the selected interval / 60 seconds",
+  "profiles": [
+    {
+      "profile": "baseline",
+      "users": 1,
+      "completed_requests": 74,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "duration_seconds": 60,
+      "throughput_rps": 1.2333333333333334,
+      "rps_per_user": 1.2333333333333334,
+      "errors": 0,
+      "observed_users": [
+        1
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/baseline/requests.jsonl",
+      "ratio_to_baseline": 1.0,
+      "increase_rps_vs_previous_level": null
+    },
+    {
+      "profile": "load10",
+      "users": 10,
+      "completed_requests": 737,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "duration_seconds": 60,
+      "throughput_rps": 12.283333333333333,
+      "rps_per_user": 1.2283333333333333,
+      "errors": 0,
+      "observed_users": [
+        10
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load10/requests.jsonl",
+      "ratio_to_baseline": 9.95945945945946,
+      "increase_rps_vs_previous_level": 11.05
+    },
+    {
+      "profile": "load25",
+      "users": 25,
+      "completed_requests": 1843,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "duration_seconds": 60,
+      "throughput_rps": 30.716666666666665,
+      "rps_per_user": 1.2286666666666666,
+      "errors": 0,
+      "observed_users": [
+        25
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load25/requests.jsonl",
+      "ratio_to_baseline": 24.905405405405403,
+      "increase_rps_vs_previous_level": 18.43333333333333
+    },
+    {
+      "profile": "load50",
+      "users": 50,
+      "completed_requests": 3700,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "duration_seconds": 60,
+      "throughput_rps": 61.666666666666664,
+      "rps_per_user": 1.2333333333333334,
+      "errors": 0,
+      "observed_users": [
+        50
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load50/requests.jsonl",
+      "ratio_to_baseline": 49.99999999999999,
+      "increase_rps_vs_previous_level": 30.95
+    },
+    {
+      "profile": "load100",
+      "users": 100,
+      "completed_requests": 7380,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "duration_seconds": 60,
+      "throughput_rps": 123.0,
+      "rps_per_user": 1.23,
+      "errors": 0,
+      "observed_users": [
+        100
+      ],
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load100/requests.jsonl",
+      "ratio_to_baseline": 99.72972972972973,
+      "increase_rps_vs_previous_level": 61.333333333333336
+    }
+  ],
+  "ratio_100_to_10": 10.013568521031207,
+  "ratio_100_to_baseline": 99.72972972972973,
+  "all_passed": true,
+  "new_load_runs": false,
+  "interpretation": "Near-proportional throughput growth under this closed HTTP workload with think time; does not establish absolute capacity or production scalability. Use actual raw intervals, not whole-run Locust aggregates."
+}

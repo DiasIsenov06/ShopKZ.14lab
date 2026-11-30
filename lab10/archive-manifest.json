@@ -1,0 +1,3658 @@
+{
+  "root": "ShopKZ_Lab10",
+  "exclusions": [
+    ".agents",
+    ".aws",
+    ".codex",
+    ".git",
+    "__pycache__",
+    "browser-cache",
+    "coverage",
+    "node_modules",
+    "npm-cache",
+    "offline-restore",
+    "pdf-qa",
+    "pip-cache",
+    "python-packages",
+    "tmp",
+    "verification"
+  ],
+  "note": "Manifest lists content hashes excluding its own hash.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 842,
+      "sha256": "3a57b79519e241697e3ebf2e6d31cff5c9e64b0bbfbdbc1318b230618eacb34b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 296,
+      "sha256": "294e97cb5f1f6e23357d50b443b845f3a02984930afeed58d26c2b4872b29860"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10305,
+      "sha256": "e46940bbbe5faee9a7423d998b0cc022fe790604e4c274c500c26245a7541bf6"
+    },
+    {
+      "path": "README_ORIGINAL.md",
+      "bytes": 10808,
+      "sha256": "4f5b9de7ffae08a50d890f1658512b50af52206550e102a06450446092077799"
+    },
+    {
+      "path": "db.js",
+      "bytes": 7242,
+      "sha256": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 189608,
+      "sha256": "195b3809925d9fb2e6c0b10827225cc109faaf8ddc858c0f6fecddcc49cf84a9"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1623,
+      "sha256": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0"
+    },
+    {
+      "path": "playwright.config.js",
+      "bytes": 2790,
+      "sha256": "ca1d272f14021bfe9b20c3dc500c50bfbbdc410d74c702dbab6e7f7ec8f6cdba"
+    },
+    {
+      "path": "server.js",
+      "bytes": 22248,
+      "sha256": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7"
+    },
+    {
+      "path": "utils.js",
+      "bytes": 2116,
+      "sha256": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6"
+    },
+    {
+      "path": ".vscode/extensions.json",
+      "bytes": 201,
+      "sha256": "acc7260c8345fd3d18f28e710cb73df99511ae01c65283fca62048b3c5631077"
+    },
+    {
+      "path": ".vscode/launch.json",
+      "bytes": 1337,
+      "sha256": "3d57b991d712fdd3a96aa3eab5068bda929386b065a685eda9646794b539b8f5"
+    },
+    {
+      "path": "lab10/DEFENSE_RU.txt",
+      "bytes": 8500,
+      "sha256": "e8b0189a11395b8b8844eb960a94825343705a8be93baa358b5297ab01c4bd68"
+    },
+    {
+      "path": "lab10/README.md",
+      "bytes": 10048,
+      "sha256": "41b1e72c20b87b658fc14adc9c28a068d7a47401a99f498e194b724f26218ff6"
+    },
+    {
+      "path": "lab10/changed-files.txt",
+      "bytes": 913,
+      "sha256": "4cb031dbdf71dd584ce3300d217bbe26fbe84b389237e37e91b65bcc5bd1ea71"
+    },
+    {
+      "path": "lab10/content.json",
+      "bytes": 57513,
+      "sha256": "a56a4ff98a47b9d4f7f6b781c997843cd4ae7ad01f58113843d9e4c87c794b74"
+    },
+    {
+      "path": "lab10/html-verification.json",
+      "bytes": 294,
+      "sha256": "e065048aa761c56c8b10fd23f7d5f82ce134c1a465ed635e6415c4f52ae606ff"
+    },
+    {
+      "path": "lab10/methodical-practice10.txt",
+      "bytes": 6017,
+      "sha256": "a3be2f5dcc6a9783e1101687bde9fe406fe7d750bc6c70813dff28bc478e4e2c"
+    },
+    {
+      "path": "lab10/methodical-source.json",
+      "bytes": 185,
+      "sha256": "f5e3b4ec5ade69f1f25a513fe994c964476bdd7072a9d9d305197a9738c55365"
+    },
+    {
+      "path": "lab10/methodical-text.txt",
+      "bytes": 197034,
+      "sha256": "94af58c26966b91997061eff00e9e3405559fac176272c5881b029afd0986ecf"
+    },
+    {
+      "path": "lab10/pdf-verification.json",
+      "bytes": 368,
+      "sha256": "97365a0479ec065b1ecaf80302796e1bc93976e4666c46f42cef70dd214797d2"
+    },
+    {
+      "path": "lab10/report.html",
+      "bytes": 150875,
+      "sha256": "453836b3097e990e0d7a13f66a6171ba6e7c43b546ec6240e4d2a452f4ea0261"
+    },
+    {
+      "path": "lab10/report.pdf",
+      "bytes": 933341,
+      "sha256": "c874fad697daaaef0316f7945552a277d7cd822e3d5fef118f39c953f1cb1b7f"
+    },
+    {
+      "path": "lab10/results-summary.json",
+      "bytes": 53199,
+      "sha256": "06550de1c1f50aa21d7fa080d6fa0002ed7a244ff7dc117e29c0585e7eefa1cf"
+    },
+    {
+      "path": "lab10/source-changes.patch",
+      "bytes": 32521,
+      "sha256": "3c25c79e2544d821585e98b9df4f11843ced5c1a14429f576c09db374445a4b9"
+    },
+    {
+      "path": "lab10/test-cases.csv",
+      "bytes": 21862,
+      "sha256": "ccdb810cdd12713f98b54ea1a4d29907755d3046dd15c74318a5ec44e06c2973"
+    },
+    {
+      "path": "lab10/test-cases.json",
+      "bytes": 27846,
+      "sha256": "d0f3cbe6e71ede3fac543b8a577a8208ea53d90943512fd382c57e12dc9c427f"
+    },
+    {
+      "path": "lab10/test-fixes.json",
+      "bytes": 1309,
+      "sha256": "3f9b079ce0405349cb818a3ea22b1dbc2e7c7054b87baa1294ebf09e38bb1d25"
+    },
+    {
+      "path": "lab10/test-results.json",
+      "bytes": 275659,
+      "sha256": "94e714eddf08cd30f4062ecb84025dc51dcbf636c9a1eef08c13aa51e70aecd4"
+    },
+    {
+      "path": "lab10/logs/baseline-check.txt",
+      "bytes": 446,
+      "sha256": "cc1ffcfb9db59d69c4ab11669b3c3ee0b11a983b8a33957e94fab50a84c1869e"
+    },
+    {
+      "path": "lab10/logs/baseline-jest-jest.json",
+      "bytes": 25799,
+      "sha256": "17f308b1d296049cd5d5f790719dc723e36438ee8661f3368759597dcfd4ddb4"
+    },
+    {
+      "path": "lab10/logs/baseline-jest.txt",
+      "bytes": 4779,
+      "sha256": "86cea8a879e745a82796113ccb0cd80c59665fd7507d433f0843d7b9d22077d9"
+    },
+    {
+      "path": "lab10/logs/baseline-system-system.json",
+      "bytes": 1407,
+      "sha256": "ed855fb4f3a3eee4f7db7e06f018f96126339161ae3a56662780127a4daea528"
+    },
+    {
+      "path": "lab10/logs/baseline-system.txt",
+      "bytes": 1308,
+      "sha256": "8e9c45415c9771113621f74771fb747bfd1e900538248a8b909f2fcbb1024ef9"
+    },
+    {
+      "path": "lab10/logs/before-e2e.txt",
+      "bytes": 55287,
+      "sha256": "d9e1a225cc4b52550b313d2f948893caccc2defb224843b14a886e0f9fe39c21"
+    },
+    {
+      "path": "lab10/logs/browser-environment.json",
+      "bytes": 282,
+      "sha256": "c9723df21a8fb1efdb99b5b3f8bec52a058c2c20019770842409e26fd19580c4"
+    },
+    {
+      "path": "lab10/logs/browser-install-firefox-webkit.txt",
+      "bytes": 13956,
+      "sha256": "0078a99029e4edb9a40d05cc9afce9ddfee6b2e477836b0e13cb1eaf88ca1f1c"
+    },
+    {
+      "path": "lab10/logs/browser-install-webkit.txt",
+      "bytes": 15316,
+      "sha256": "b49afd1f7ad5ee233420c5d9f10c7697e52886337b44b64c5b4c8382b5454b94"
+    },
+    {
+      "path": "lab10/logs/browser-install.txt",
+      "bytes": 11342,
+      "sha256": "3cc6d2b1f1d8f154f9628d6d6f91b033731819face23136956f0b4a0bb51fc79"
+    },
+    {
+      "path": "lab10/logs/commands.json",
+      "bytes": 2882,
+      "sha256": "dec25a1fdb65f048d5cd1fa8ae8fd3b682c1c766cd62506c35c84b294bdc1ac8"
+    },
+    {
+      "path": "lab10/logs/independence-e2e.txt",
+      "bytes": 1284,
+      "sha256": "549ac21abca4d154882c6226ed5d0c35b33db66a5f7f5e2029a89ca2f8a162dc"
+    },
+    {
+      "path": "lab10/logs/npm-ci-retry.txt",
+      "bytes": 1440,
+      "sha256": "4dded8052edaf84a73e16c6116857994cb73b679194f5d9539b71bb62bc19580"
+    },
+    {
+      "path": "lab10/logs/npm-ci.txt",
+      "bytes": 3508,
+      "sha256": "eea950f44c1bbb21514011fa6ff583e0be018165dddfa0fbf7aeb83b6506820e"
+    },
+    {
+      "path": "lab10/logs/npm-ls-stderr.txt",
+      "bytes": 406,
+      "sha256": "59a2f4079ca813b521f395874e68ab5de3cb4fc3c571c695d1f48ffdf9fbdd88"
+    },
+    {
+      "path": "lab10/logs/npm-ls.json",
+      "bytes": 148444,
+      "sha256": "ccd62ba2160ceebb67f935c4349c84befa929b668fcedd04cac06d8a5abe9b25"
+    },
+    {
+      "path": "lab10/logs/offline-dependencies.json",
+      "bytes": 267,
+      "sha256": "09067c92c23841a326ce23f4032fd6e75b52e0cd4cf322a4717e77a8b44c4866"
+    },
+    {
+      "path": "lab10/logs/pdf-tools-install-retry.txt",
+      "bytes": 984,
+      "sha256": "47c92c5eaf63525128af51ecdb872dd4414188bad1868dc28cdfa47e748b9959"
+    },
+    {
+      "path": "lab10/logs/pdf-tools-install.txt",
+      "bytes": 6080,
+      "sha256": "4a3b8c1369abb7e5c9f2136a292fe918be39003b970cb480472bb3474908e886"
+    },
+    {
+      "path": "lab10/logs/regression-check.txt",
+      "bytes": 449,
+      "sha256": "53ef246e3b466bb7dac0074fd4032b7dcaf1e3a1d81c3870edaaaf679e342dc9"
+    },
+    {
+      "path": "lab10/logs/regression-e2e.txt",
+      "bytes": 203978,
+      "sha256": "c804b3386029e027b4013b646075549f7bd14162debfd9a481fb7de3ab85c237"
+    },
+    {
+      "path": "lab10/logs/regression-jest-jest.json",
+      "bytes": 25787,
+      "sha256": "32f760789b87809c59e70dfafbbe85d481dbaa44bdebb6be6e9c46196855e887"
+    },
+    {
+      "path": "lab10/logs/regression-jest.txt",
+      "bytes": 4594,
+      "sha256": "0a7da89817a5f3606bf07bc06a3e6916461c22541f6cbc19dd29d9840a6e87a8"
+    },
+    {
+      "path": "lab10/logs/regression-system-system.json",
+      "bytes": 1407,
+      "sha256": "ed855fb4f3a3eee4f7db7e06f018f96126339161ae3a56662780127a4daea528"
+    },
+    {
+      "path": "lab10/logs/regression-system.txt",
+      "bytes": 1312,
+      "sha256": "8e921c9e102ba26c31751cc33712511ecc384d892eba19fa328e7b676f356ac3"
+    },
+    {
+      "path": "lab10/logs/retest-e2e.txt",
+      "bytes": 3286,
+      "sha256": "b61118815cd7f3f24f8c2337813e00f2da21e7d39561dd31119fa5a163e9d532"
+    },
+    {
+      "path": "lab10/logs/user-db-preservation.json",
+      "bytes": 1167,
+      "sha256": "48fe4a1d02fe6f721dd9d3f80ae354ded612a372edb2226bb406d8999782b359"
+    },
+    {
+      "path": "lab10/runs/01-before/results.json",
+      "bytes": 146063,
+      "sha256": "84aa96b204c011dc12c47dccb9f77472941f414d8e395d503b02ee51b020adcf"
+    },
+    {
+      "path": "lab10/runs/01-before/results.xml",
+      "bytes": 60936,
+      "sha256": "3b0c6fda96ea57394a45a5cd93f935687d91b87cfc58863ff530c680186f1edf"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/index.html",
+      "bytes": 596967,
+      "sha256": "0a700109105ce048fa080ec7978c36239b5a25914f6597103c84152adc20ae54"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/062db4adb83a7e2818a3391676fe334c9e64adb0.zip",
+      "bytes": 11942,
+      "sha256": "3982110880357a5629e9f0e8191d926d2afaef665bae17c03fa27c0b2189a481"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/06e2ea25c03b7b6d67837e6e479a5ad23512c235.png",
+      "bytes": 337635,
+      "sha256": "120c65112d7d3df95cb9278f2a04a08f645555164a624df191ae9aa60a41728f"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/08bba1fa53e4121f140a1b4eeb76aca7a31839a5.png",
+      "bytes": 52884,
+      "sha256": "fa772c615b6d082e5545ff03aa891687957d0e86dc4426083596efd48cc07f3a"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/08bf5ff6d9cee78ac165a8de905b698ad2ac384a.md",
+      "bytes": 7918,
+      "sha256": "39405663b24159c731681ba22aaf49409120eb57cb8ed5e1caf106daa49a5e44"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/17cbf982283e98242bd2f9ee99e9fbc1d0c9dc7d.md",
+      "bytes": 9486,
+      "sha256": "f2df314f493b9e7366e80a4fe8a6e4264b5ce921a942afeb3fb5ffe5c65ec02a"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/1db3658ea80628f801397245cd5552d7664f7aab.zip",
+      "bytes": 13074,
+      "sha256": "6e7b69fb3bbbf55715d6ceb9bd2976016df3a1c23723625f83bb7a5e3d496b5b"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/232647bdf0f5524aea41230eabe100579c532916.zip",
+      "bytes": 19107,
+      "sha256": "7b0c5d1a5f7bac54fe22ce4ef374f8e618172d65e8352a88cf7da85898a9bfbe"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/2891c4f629707828963e03df3c19131cdaf3374d.zip",
+      "bytes": 681001,
+      "sha256": "777a94c8f1813cafb5fd1e6a74854489cf0fff827bc7b1ab89758fc6a04f64ab"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/2b00dec14bb9b6ae00320514fd4ac8871bfc9b59.zip",
+      "bytes": 289680,
+      "sha256": "f4942bf479baa7178284710ee71793eb1d1859d548429cb86916919ebdb3ad82"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/2b0a05b8740d80bcff23f90ea6894802d001943c.md",
+      "bytes": 7847,
+      "sha256": "a2187e27c63706909152538afc1534b3c2c89d2d13749789595cb863ffe7dc54"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/33a3852d401b126216ec7192329f113b33562cbd.png",
+      "bytes": 52004,
+      "sha256": "82762256c788a37bd574cb27ba8d332aeb2476d2bfc17de1ea88c2a67156579d"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/346a25aaa85f0ae048ba5d0228b382fb087adf14.zip",
+      "bytes": 13142,
+      "sha256": "ea5dc1a67174a77d83ec8b0de29c854cb0a31a6573bb2e6010c57a83f0840a4c"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/36c1140dbb5bf44ba1d845b0015eaaefcfe06ca1.md",
+      "bytes": 7715,
+      "sha256": "242bf698e6929272726fb2dfaab8f5bc684b7e1b152987acef38b1427515e328"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/446c0eb82628b52c6eea4adccb39954a291305a1.png",
+      "bytes": 212135,
+      "sha256": "0031ac5f711b8f27f4ab4d251ce327afbf89f104c34f3c1b3ad97083123a14c7"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/45f8f3bad29d53ac4e00cb3a48aacba93f8efd50.png",
+      "bytes": 67988,
+      "sha256": "db0ed3b2b29ef515551b002544a9cdece4f9b7305630eac22d7e83d7fbe6399f"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/474f5d5cdb4fcf17568b456aec2c0d1d125b6b2b.zip",
+      "bytes": 16931,
+      "sha256": "c829bef866878826f2fa7ab5416f4d327b3239ba528e3dac910b656abaa81dc8"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/47699f0122814e18b143884929b15aeb108664ca.md",
+      "bytes": 9170,
+      "sha256": "a431846bb6e13dc489c525e6b5a9b80604a9c0fb210020fd687a5236b649f9a3"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/489d2e39896d850fd9772d654e5be9e77ab863cc.zip",
+      "bytes": 11930,
+      "sha256": "38dba7c8797e4041aec6b89e5cdec0187fdde03516c2eb4c4d53e7e212dae834"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/4c6a345618fc584ce4ff7a1676dd88b0ce52420d.zip",
+      "bytes": 12870,
+      "sha256": "9e166d08d57ef2763d584e8fba2dd6b9e40f89a2668cb0d4cad67dc88aafc5d1"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/57c3e100c170b8746af27d3a7ba3d2a6a8f53ed6.md",
+      "bytes": 9303,
+      "sha256": "f5508e006eeb20c3f3cdb58773dac3b7a37134cee140a1ab5c7562b526421942"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/59cbc6d299dbb01b59de80c566fb2899609649a1.png",
+      "bytes": 48785,
+      "sha256": "745630139c872756717728831f1177dfce6740197b1aee3cde227cabce4ba619"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/6165e7f8e4216a99cf3aee722a55ad0da445d7b3.md",
+      "bytes": 8226,
+      "sha256": "768b46c5c73aecd138785488cfec2beb0acb90e97c9a871bdd7c4712168c34bc"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/641482e830e79ef7d5dcf9cf05fe9904fbbba543.png",
+      "bytes": 49818,
+      "sha256": "879fe87ecb11ff390a0827dc551e9b085354fa746861e8a6258025516bde086e"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/6685b0c0ae888f8f8681877c8e9c2552f5d45f7a.png",
+      "bytes": 56636,
+      "sha256": "47ed06dca65e80688e1e97f0d2ace2c5f145340cf7cd12dd245e87faf050d9e4"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/675438432b5207723c96560d84a7ca14e681ab90.png",
+      "bytes": 328152,
+      "sha256": "cf66695a54972950820a5a262fe56af39a65c9be2708991326024b1b739fe034"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/695482df35a831c0df3995ff7a56f960cbf6ee6e.png",
+      "bytes": 5851,
+      "sha256": "99db2a93b06fa1bf617f5c495e02dcf6c0b76961108491217e2cf4fed8699d35"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/6ae01b1b81b422773aecebac03682bf38212defb.png",
+      "bytes": 53633,
+      "sha256": "4bc2e8151a36c45d0f726770a97ed0e7335976aa6e25d91190712fd8249c0a8a"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/760f60a45db68a22d04589840bcbb5f12676b0bb.png",
+      "bytes": 333219,
+      "sha256": "f5921cc5c3b92d33552a178666e45f4c626e7b76818785d65960fa096760ca9b"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/7987121e9b43cfef3ab68647f47dd182ddc95fbe.zip",
+      "bytes": 15068,
+      "sha256": "64adf810d4ab3e98a438616e2bb011fa50e826da2f6eadc571f46642dca02b22"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/7f9dc5333032d7c93e5c28ddd58c399dbe57906d.md",
+      "bytes": 27951,
+      "sha256": "d75cab8e7ef2d7c5eb9f303b05d5755be0c791a481494fee2ee7a91a779be3cb"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/87850a9958f5cd1ab37f27c565442d943e9e9889.zip",
+      "bytes": 16048,
+      "sha256": "36d44a3922a351d3a2faa19ef1821dfee9540fca0543cd6352a847fa80d21cff"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/888120a8ac5e6eeca7cf136f6c90786f1374cc3f.png",
+      "bytes": 51689,
+      "sha256": "4d773b018d2d630f6cc052ceed87b78fe550af1384821520fe37a8fe9d0c705b"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/8a9a72bd652956cc5dad1e2206c20dfb8b043a15.md",
+      "bytes": 10350,
+      "sha256": "93ed051a851bac62977c9b4ae07aa05d26cf4c3aaa26ce8e748ffe3898eac884"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/8d78d63dfd86a5f5c8a87a88ad2f0c6ca427255e.md",
+      "bytes": 7480,
+      "sha256": "acaddf398c6364a793914bccedc7b22af0578771766236063014607346e5a413"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/9555c23d613d15ab71fb72cad945db08bf17e8e2.png",
+      "bytes": 329405,
+      "sha256": "b185e01de39ac80713333d00e5185690ca1af65e1e7f74acecf5c17245eee251"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/99695333e4c4abb993f45a14b9c52d2b5a1a524c.md",
+      "bytes": 7928,
+      "sha256": "6909de8fcd73cc5b20d3b09c813f7fb7313d326dd62fffe6f4dfd0b1e4c9c7ff"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/9c4b255528e6bbc89206b482943cb302a29437e2.png",
+      "bytes": 90963,
+      "sha256": "d0e404385ade4776fa54a8fe787cdeacf34d50ad4b5b1b7144ca2705b910ed3b"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/b90fa579ff8fb37a6c126fe400f0b8459f841db2.png",
+      "bytes": 255311,
+      "sha256": "d356822b0bfafdd47e1096039b3ae79d4109b5e7d4b07b4ca6de23ccb591372c"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/bcefd0ff8598ffb8e3cdc3207cd501510b935dd8.png",
+      "bytes": 332894,
+      "sha256": "0bf5fdff045a48eb542e7c2b845af6dcac60524f1780d1a32bbda4491f6323bf"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/c2c53f205344db1c0d697a464f124f9f3378699c.png",
+      "bytes": 47706,
+      "sha256": "142ce6c305eab15b1bb500a69de948d48e656cc56117e6db3424de624147c92d"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/c6b95a3be3b9b2229a42cf174f43867ae8d1cdd4.png",
+      "bytes": 47303,
+      "sha256": "4d125f523c9a602bf7078128cb10b7a174c6feef13f27ef1a8e23af7c34b0a21"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/cfcb309f55a3ca9e653728beaf9c7f5bc446d7ab.png",
+      "bytes": 296851,
+      "sha256": "a6035ecf058900a5eb1587d3d2d3962f682e3e348e1c6f659a9a90e82b408ca3"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/d0934cc43dd814b4f67242d556b7c5ed70f12e17.png",
+      "bytes": 207621,
+      "sha256": "46d32bfb36a028e1ef90b69540969ceddc99da1bb267841553c74b0c64bcf043"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/d5153f94dd88aafd56ce810bed638d9bfe268174.png",
+      "bytes": 51717,
+      "sha256": "c61505a2453caccf4863099f618871ea43eb9d1babfc2e808f8fefe3d53ffd4a"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/d62c13d6227eb8a3c9a858842f8fa06825c8ff4e.png",
+      "bytes": 56065,
+      "sha256": "0e350aad53eac1c831066501c3230edf773520146fb89f787bb2906789321c42"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/d78c0a0ccda92a76f11dbdf9002e5568d601b965.png",
+      "bytes": 74846,
+      "sha256": "d48ef3494985b89b68fd2a844ad736c12e31b93950d855572a8b2590bbe78cf2"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/da57cc46e5ceaacbae2f83c201d15af2a70375bd.md",
+      "bytes": 7924,
+      "sha256": "f8b199ab9c25e758f1c7e6b05f0d384bb3b1bcd049754fd70d728bf09c1c817d"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/e003ce3c841c8ed0884fcccbe17a706a407148b9.png",
+      "bytes": 329715,
+      "sha256": "1d79b18326cf4156346d6e87888644826878302b2ec935ab762952bd727742cd"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/e0de6c1ab9e5bcb8a5e12e37ac32bed7c1053136.png",
+      "bytes": 57401,
+      "sha256": "82b61c8a8b5754b137083ccddefe923f27b0f86f7446b42cd195fd079e6f5835"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/e929bdc36e769160634d713a79b0fe1ef928e5b8.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/f1b0382abbd9735da6a3f3d9f6d8f3a63275e5dc.zip",
+      "bytes": 11934,
+      "sha256": "8fe17efeb5a6f074fef970431c1a7b524e9e650e376cd1a7e55b33ce828dac71"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/f50e53dbc932e3dcfb877527b0a5cd416e3f2f0f.png",
+      "bytes": 66752,
+      "sha256": "a6273a291476b011541d9605e9a52c809f04fb4058d1b5e31b40d72914c757c0"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/data/fa4717ba2c5075c03244e1f2286eb5e4afe990a0.png",
+      "bytes": 67344,
+      "sha256": "5f99ac18a8603b885b1f0d2b34ccd7689e038b8c6927fd5fa57b5809e9995dd5"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/codeMirrorModule.-QdMvsKi.css",
+      "bytes": 6251,
+      "sha256": "20be824a82832b62cc04642d31da3c609fd280b23f1cdcb1e622c4f40aac5ab8"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/codicon.DCmgc-ay.ttf",
+      "bytes": 80340,
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/defaultSettingsView.Bqk9acqE.css",
+      "bytes": 107049,
+      "sha256": "cd1d3c277d4962246ed92d7d42734c5ffed6bac5c499232693f9c8331b71801f"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/index.B4cLoZK3.js",
+      "bytes": 6628,
+      "sha256": "7b96efd541639738a8d46e4b6ba9780ffaf57a5c104db66764e0cec46d9f64e8"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/index.B_TqY17P.css",
+      "bytes": 2055,
+      "sha256": "08a212fcacae1866f44f065654afcc4c7d03409c68c74b3315c5bda17a0ca003"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/index.html",
+      "bytes": 2363,
+      "sha256": "139ac80123fb450cfc0631296e9f01463313ca2fec961b3a247ec6c9528447a2"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/manifest.webmanifest",
+      "bytes": 429,
+      "sha256": "d8540500603a32a39fe7e5a0375dc0f9ebafd11118e06a846db7efc608223ab9"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/playwright-logo.svg",
+      "bytes": 5033,
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/snapshot.B_Jk1wbt.js",
+      "bytes": 650,
+      "sha256": "d4d09e05451d107d8e1a6bbd041405fe518b9fd2833890e4ebaaad83b7f554f5"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/snapshot.html",
+      "bytes": 389,
+      "sha256": "c608c8899c95c5a74d3f556e20146c3d852b9df85ae2854c659a7cc773c9b727"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/sw.bundle.js",
+      "bytes": 95459,
+      "sha256": "37b230329280e28e32b03df20738d2ed3bfd0ea45b408a69213158bb8400adb3"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/uiMode.CU5KtEkS.js",
+      "bytes": 38057,
+      "sha256": "0c0dc5e0c822c27e60420a5c1659683fda89398f1561e43608f9d829eafdc197"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/uiMode.CyMfwkXJ.css",
+      "bytes": 54590,
+      "sha256": "fb403cf0b07007bc1d771e29737f7408924da300e2fab8b289a3ef2e8fc08d7b"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/uiMode.html",
+      "bytes": 727,
+      "sha256": "c6e92923ea7f2b617db3a2128ac8889c6c1461a77764651588e0111b729c3a3d"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/xtermModule.kHJ-D0s7.css",
+      "bytes": 2853,
+      "sha256": "0dd60056134e6a2994a86b59a1e9789b9f04e92924da109aef8c923acaf08ce5"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/assets/codeMirrorModule-BbkfBe3n.js",
+      "bytes": 307393,
+      "sha256": "274b964242426bf4e1c662a84f6345d8a99f67821caa508fb12c52e2d1dfd48c"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/assets/defaultSettingsView-Ds6CBOo0.js",
+      "bytes": 654294,
+      "sha256": "0b48f13034cfa075338cc0839f212297d22cadab9219d9699d161d2b18c79019"
+    },
+    {
+      "path": "lab10/runs/01-before/html-report/trace/assets/urlMatch-L3liM589.js",
+      "bytes": 2510,
+      "sha256": "1bc6321e32d11c31a452bc75896f0b344e6153321854d9f1658818be7f845c16"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/.last-run.json",
+      "bytes": 635,
+      "sha256": "c2432bc22e2027b1613e89895018894aeb3b5b2e80c2005ac70fbcb34e54c594"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-msedge/login-success.png",
+      "bytes": 332894,
+      "sha256": "0bf5fdff045a48eb542e7c2b845af6dcac60524f1780d1a32bbda4491f6323bf"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-msedge/attachments/login-success-a369ea15f2d7cf73abd54291ba7af1324840f516.png",
+      "bytes": 332894,
+      "sha256": "0bf5fdff045a48eb542e7c2b845af6dcac60524f1780d1a32bbda4491f6323bf"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge/login-invalid.png",
+      "bytes": 48785,
+      "sha256": "745630139c872756717728831f1177dfce6740197b1aee3cde227cabce4ba619"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge/attachments/login-invalid-6f1f93ca8b29c6c2edecfc935d4a4822a46ec356.png",
+      "bytes": 48785,
+      "sha256": "745630139c872756717728831f1177dfce6740197b1aee3cde227cabce4ba619"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge/registration-success.png",
+      "bytes": 329405,
+      "sha256": "b185e01de39ac80713333d00e5185690ca1af65e1e7f74acecf5c17245eee251"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge/attachments/registration-success-f7e84df616581c1c316b81861100db637e7fb266.png",
+      "bytes": 329405,
+      "sha256": "b185e01de39ac80713333d00e5185690ca1af65e1e7f74acecf5c17245eee251"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-msedge/registration-duplicate.png",
+      "bytes": 52004,
+      "sha256": "82762256c788a37bd574cb27ba8d332aeb2476d2bfc17de1ea88c2a67156579d"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-msedge/attachments/registration-duplicate-a65360d3d2fbbbc215273befefb1aef7f8db0e23.png",
+      "bytes": 52004,
+      "sha256": "82762256c788a37bd574cb27ba8d332aeb2476d2bfc17de1ea88c2a67156579d"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge/validation-login-required.png",
+      "bytes": 53633,
+      "sha256": "4bc2e8151a36c45d0f726770a97ed0e7335976aa6e25d91190712fd8249c0a8a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge/attachments/validation-login-required-c6360763276ff70c20f76a9c2350c3baf5cbdf36.png",
+      "bytes": 53633,
+      "sha256": "4bc2e8151a36c45d0f726770a97ed0e7335976aa6e25d91190712fd8249c0a8a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge/validation-registration-required.png",
+      "bytes": 57401,
+      "sha256": "82b61c8a8b5754b137083ccddefe923f27b0f86f7446b42cd195fd079e6f5835"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge/attachments/validation-registration-required-47b765eee1ab7739f1f14c3ca78fc4fbf00acdda.png",
+      "bytes": 57401,
+      "sha256": "82b61c8a8b5754b137083ccddefe923f27b0f86f7446b42cd195fd079e6f5835"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge/validation-email-format.png",
+      "bytes": 52884,
+      "sha256": "fa772c615b6d082e5545ff03aa891687957d0e86dc4426083596efd48cc07f3a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge/attachments/validation-email-format-875c2de91c73889eab9d5bcc38509920533dc972.png",
+      "bytes": 52884,
+      "sha256": "fa772c615b6d082e5545ff03aa891687957d0e86dc4426083596efd48cc07f3a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge/validation-whitespace-name.png",
+      "bytes": 49818,
+      "sha256": "879fe87ecb11ff390a0827dc551e9b085354fa746861e8a6258025516bde086e"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge/attachments/validation-whitespace-name-e2eed981a0226354c601793e1e7e40be691b7e40.png",
+      "bytes": 49818,
+      "sha256": "879fe87ecb11ff390a0827dc551e9b085354fa746861e8a6258025516bde086e"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge/validation-short-password.png",
+      "bytes": 51717,
+      "sha256": "c61505a2453caccf4863099f618871ea43eb9d1babfc2e808f8fefe3d53ffd4a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge/attachments/validation-short-password-66f696a0ccbc839ffadad3cdcd1570e3c435c5f5.png",
+      "bytes": 51717,
+      "sha256": "c61505a2453caccf4863099f618871ea43eb9d1babfc2e808f8fefe3d53ffd4a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge/registration-normalized.png",
+      "bytes": 337635,
+      "sha256": "120c65112d7d3df95cb9278f2a04a08f645555164a624df191ae9aa60a41728f"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge/attachments/registration-normalized-3eb1cb07ca40134964a34aa0efec1640e3191c55.png",
+      "bytes": 337635,
+      "sha256": "120c65112d7d3df95cb9278f2a04a08f645555164a624df191ae9aa60a41728f"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-msedge/login-logout.png",
+      "bytes": 328152,
+      "sha256": "cf66695a54972950820a5a262fe56af39a65c9be2708991326024b1b739fe034"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-msedge/attachments/login-logout-607f5407db8aefa64acd680f56f8513d281739ae.png",
+      "bytes": 328152,
+      "sha256": "cf66695a54972950820a5a262fe56af39a65c9be2708991326024b1b739fe034"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/error-context.md",
+      "bytes": 27951,
+      "sha256": "d75cab8e7ef2d7c5eb9f303b05d5755be0c791a481494fee2ee7a91a779be3cb"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/test-failed-1.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/trace.zip",
+      "bytes": 681001,
+      "sha256": "777a94c8f1813cafb5fd1e6a74854489cf0fff827bc7b1ab89758fc6a04f64ab"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/error-context.md",
+      "bytes": 7847,
+      "sha256": "a2187e27c63706909152538afc1534b3c2c89d2d13749789595cb863ffe7dc54"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/test-failed-1.png",
+      "bytes": 5851,
+      "sha256": "99db2a93b06fa1bf617f5c495e02dcf6c0b76961108491217e2cf4fed8699d35"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/trace.zip",
+      "bytes": 289680,
+      "sha256": "f4942bf479baa7178284710ee71793eb1d1859d548429cb86916919ebdb3ad82"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge/search-existing.png",
+      "bytes": 74846,
+      "sha256": "d48ef3494985b89b68fd2a844ad736c12e31b93950d855572a8b2590bbe78cf2"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge/attachments/search-existing-b508f33f6c765891c4983d68a4f04965b7b56ac0.png",
+      "bytes": 74846,
+      "sha256": "d48ef3494985b89b68fd2a844ad736c12e31b93950d855572a8b2590bbe78cf2"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge/search-missing.png",
+      "bytes": 66752,
+      "sha256": "a6273a291476b011541d9605e9a52c809f04fb4058d1b5e31b40d72914c757c0"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge/attachments/search-missing-51124b29806c831d95650b58863957b139fcb4df.png",
+      "bytes": 66752,
+      "sha256": "a6273a291476b011541d9605e9a52c809f04fb4058d1b5e31b40d72914c757c0"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-msedge/search-cleared.png",
+      "bytes": 329715,
+      "sha256": "1d79b18326cf4156346d6e87888644826878302b2ec935ab762952bd727742cd"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-msedge/attachments/search-cleared-694a3ee04bb475b4d46348a42900ee668595b178.png",
+      "bytes": 329715,
+      "sha256": "1d79b18326cf4156346d6e87888644826878302b2ec935ab762952bd727742cd"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge/validation-search-escaping.png",
+      "bytes": 67344,
+      "sha256": "5f99ac18a8603b885b1f0d2b34ccd7689e038b8c6927fd5fa57b5809e9995dd5"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge/attachments/validation-search-escaping-047f76acd51936a7717609d93611ab7c7175fe57.png",
+      "bytes": 67344,
+      "sha256": "5f99ac18a8603b885b1f0d2b34ccd7689e038b8c6927fd5fa57b5809e9995dd5"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge/checkout-success.png",
+      "bytes": 67988,
+      "sha256": "db0ed3b2b29ef515551b002544a9cdece4f9b7305630eac22d7e83d7fbe6399f"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge/attachments/checkout-success-2c1b1427ec2d9d5b58cf48e47267184d10d0a612.png",
+      "bytes": 67988,
+      "sha256": "db0ed3b2b29ef515551b002544a9cdece4f9b7305630eac22d7e83d7fbe6399f"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/checkout-declined.png",
+      "bytes": 90963,
+      "sha256": "d0e404385ade4776fa54a8fe787cdeacf34d50ad4b5b1b7144ca2705b910ed3b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/attachments/checkout-declined-6efc030a64725b814684a009b306345843b8a2da.png",
+      "bytes": 90963,
+      "sha256": "d0e404385ade4776fa54a8fe787cdeacf34d50ad4b5b1b7144ca2705b910ed3b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge/validation-price-range.png",
+      "bytes": 333219,
+      "sha256": "f5921cc5c3b92d33552a178666e45f4c626e7b76818785d65960fa096760ca9b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge/attachments/validation-price-range-38a54866081ce45aad5582179702e3ce0c5133f3.png",
+      "bytes": 333219,
+      "sha256": "f5921cc5c3b92d33552a178666e45f4c626e7b76818785d65960fa096760ca9b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/desktop-1024.png",
+      "bytes": 296851,
+      "sha256": "a6035ecf058900a5eb1587d3d2d3962f682e3e348e1c6f659a9a90e82b408ca3"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/responsive-registration-1024.png",
+      "bytes": 56065,
+      "sha256": "0e350aad53eac1c831066501c3230edf773520146fb89f787bb2906789321c42"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/attachments/desktop-1024-350562fcdb5cc3dc4d0ae8524328231999d62644.png",
+      "bytes": 296851,
+      "sha256": "a6035ecf058900a5eb1587d3d2d3962f682e3e348e1c6f659a9a90e82b408ca3"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/attachments/responsive-registration-1024-fd770db7d6136b137a316a71a009e7f455f21bc9.png",
+      "bytes": 56065,
+      "sha256": "0e350aad53eac1c831066501c3230edf773520146fb89f787bb2906789321c42"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/desktop-1440.png",
+      "bytes": 328152,
+      "sha256": "cf66695a54972950820a5a262fe56af39a65c9be2708991326024b1b739fe034"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/responsive-registration-1440.png",
+      "bytes": 56636,
+      "sha256": "47ed06dca65e80688e1e97f0d2ace2c5f145340cf7cd12dd245e87faf050d9e4"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/desktop-1440-14277d9e7dbfcf4d05ecd2508c391299d041176f.png",
+      "bytes": 328152,
+      "sha256": "cf66695a54972950820a5a262fe56af39a65c9be2708991326024b1b739fe034"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/responsive-registration-1440-92c334eb71ce3e386a392caaa3fc8bc1517fd850.png",
+      "bytes": 56636,
+      "sha256": "47ed06dca65e80688e1e97f0d2ace2c5f145340cf7cd12dd245e87faf050d9e4"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/mobile-360.png",
+      "bytes": 207621,
+      "sha256": "46d32bfb36a028e1ef90b69540969ceddc99da1bb267841553c74b0c64bcf043"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/responsive-registration-360.png",
+      "bytes": 47303,
+      "sha256": "4d125f523c9a602bf7078128cb10b7a174c6feef13f27ef1a8e23af7c34b0a21"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/mobile-360-a181455d76a18a5402926ed7c58b6b47bee1fa6c.png",
+      "bytes": 207621,
+      "sha256": "46d32bfb36a028e1ef90b69540969ceddc99da1bb267841553c74b0c64bcf043"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/responsive-registration-360-07f546079ee094fd838c1c53c0348f94bf75802e.png",
+      "bytes": 47303,
+      "sha256": "4d125f523c9a602bf7078128cb10b7a174c6feef13f27ef1a8e23af7c34b0a21"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/mobile-390.png",
+      "bytes": 212135,
+      "sha256": "0031ac5f711b8f27f4ab4d251ce327afbf89f104c34f3c1b3ad97083123a14c7"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/responsive-registration-390.png",
+      "bytes": 47706,
+      "sha256": "142ce6c305eab15b1bb500a69de948d48e656cc56117e6db3424de624147c92d"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/attachments/mobile-390-10fa9b03172fd255db57a18c507b31f57be70a2d.png",
+      "bytes": 212135,
+      "sha256": "0031ac5f711b8f27f4ab4d251ce327afbf89f104c34f3c1b3ad97083123a14c7"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/attachments/responsive-registration-390-67c4cbdcfbc26c82bbdf71ad9241e6e1686b0c03.png",
+      "bytes": 47706,
+      "sha256": "142ce6c305eab15b1bb500a69de948d48e656cc56117e6db3424de624147c92d"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/mobile-768.png",
+      "bytes": 255311,
+      "sha256": "d356822b0bfafdd47e1096039b3ae79d4109b5e7d4b07b4ca6de23ccb591372c"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/responsive-registration-768.png",
+      "bytes": 51689,
+      "sha256": "4d773b018d2d630f6cc052ceed87b78fe550af1384821520fe37a8fe9d0c705b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/attachments/mobile-768-428017c46960cbe9eb637a613ea2f8ae85b5dc3d.png",
+      "bytes": 255311,
+      "sha256": "d356822b0bfafdd47e1096039b3ae79d4109b5e7d4b07b4ca6de23ccb591372c"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/attachments/responsive-registration-768-272712e5251bf49b24595559fd4d3f37349c2eed.png",
+      "bytes": 51689,
+      "sha256": "4d773b018d2d630f6cc052ceed87b78fe550af1384821520fe37a8fe9d0c705b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-01--29543-y-without-changing-the-cart-api/error-context.md",
+      "bytes": 7924,
+      "sha256": "f8b199ab9c25e758f1c7e6b05f0d384bb3b1bcd049754fd70d728bf09c1c817d"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-01--29543-y-without-changing-the-cart-api/trace.zip",
+      "bytes": 11930,
+      "sha256": "38dba7c8797e4041aec6b89e5cdec0187fdde03516c2eb4c4d53e7e212dae834"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api/error-context.md",
+      "bytes": 7928,
+      "sha256": "6909de8fcd73cc5b20d3b09c813f7fb7313d326dd62fffe6f4dfd0b1e4c9c7ff"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api/trace.zip",
+      "bytes": 11934,
+      "sha256": "8fe17efeb5a6f074fef970431c1a7b524e9e650e376cd1a7e55b33ce828dac71"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api/error-context.md",
+      "bytes": 9486,
+      "sha256": "f2df314f493b9e7366e80a4fe8a6e4264b5ce921a942afeb3fb5ffe5c65ec02a"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api/trace.zip",
+      "bytes": 13074,
+      "sha256": "6e7b69fb3bbbf55715d6ceb9bd2976016df3a1c23723625f83bb7a5e3d496b5b"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api/error-context.md",
+      "bytes": 7918,
+      "sha256": "39405663b24159c731681ba22aaf49409120eb57cb8ed5e1caf106daa49a5e44"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api/trace.zip",
+      "bytes": 11942,
+      "sha256": "3982110880357a5629e9f0e8191d926d2afaef665bae17c03fa27c0b2189a481"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-05--55023-preserves-the-original-item-api/error-context.md",
+      "bytes": 7715,
+      "sha256": "242bf698e6929272726fb2dfaab8f5bc684b7e1b152987acef38b1427515e328"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-05--55023-preserves-the-original-item-api/trace.zip",
+      "bytes": 12870,
+      "sha256": "9e166d08d57ef2763d584e8fba2dd6b9e40f89a2668cb0d4cad67dc88aafc5d1"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api/error-context.md",
+      "bytes": 9303,
+      "sha256": "f5508e006eeb20c3f3cdb58773dac3b7a37134cee140a1ab5c7562b526421942"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api/trace.zip",
+      "bytes": 16931,
+      "sha256": "c829bef866878826f2fa7ab5416f4d327b3239ba528e3dac910b656abaa81dc8"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api/error-context.md",
+      "bytes": 8226,
+      "sha256": "768b46c5c73aecd138785488cfec2beb0acb90e97c9a871bdd7c4712168c34bc"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api/trace.zip",
+      "bytes": 16048,
+      "sha256": "36d44a3922a351d3a2faa19ef1821dfee9540fca0543cd6352a847fa80d21cff"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api/error-context.md",
+      "bytes": 10350,
+      "sha256": "93ed051a851bac62977c9b4ae07aa05d26cf4c3aaa26ce8e748ffe3898eac884"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api/trace.zip",
+      "bytes": 19107,
+      "sha256": "7b0c5d1a5f7bac54fe22ce4ef374f8e618172d65e8352a88cf7da85898a9bfbe"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-09--3b14b-product-with-negative-stock-api/error-context.md",
+      "bytes": 7480,
+      "sha256": "acaddf398c6364a793914bccedc7b22af0578771766236063014607346e5a413"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-09--3b14b-product-with-negative-stock-api/trace.zip",
+      "bytes": 13142,
+      "sha256": "ea5dc1a67174a77d83ec8b0de29c854cb0a31a6573bb2e6010c57a83f0840a4c"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-10--34419-e-and-preserves-the-product-api/error-context.md",
+      "bytes": 9170,
+      "sha256": "a431846bb6e13dc489c525e6b5a9b80604a9c0fb210020fd687a5236b649f9a3"
+    },
+    {
+      "path": "lab10/runs/01-before/test-results/validation-api-API-VAL-10--34419-e-and-preserves-the-product-api/trace.zip",
+      "bytes": 15068,
+      "sha256": "64adf810d4ab3e98a438616e2bb011fa50e826da2f6eadc571f46642dca02b22"
+    },
+    {
+      "path": "lab10/runs/02-retest/results.json",
+      "bytes": 19924,
+      "sha256": "7092105609a7e0f2464ef2f6b81a2cc1f81ac1ccfb56092759c9f63b7bef1ce9"
+    },
+    {
+      "path": "lab10/runs/02-retest/results.xml",
+      "bytes": 3027,
+      "sha256": "8ab24d5ffb320fbd471556b049a989ed4eb2e2f35059582e81d08f347f45e9bb"
+    },
+    {
+      "path": "lab10/runs/02-retest/databases/api-server.json",
+      "bytes": 217,
+      "sha256": "7c3b1c3807ac0f26a8d29dc407cb2a1741a5cd416682f2bf19a0012c49c6145a"
+    },
+    {
+      "path": "lab10/runs/02-retest/databases/msedge-server.json",
+      "bytes": 220,
+      "sha256": "a3b6213cc952cc180142292474ba072b050c76307475754e4f863b84c2026a0e"
+    },
+    {
+      "path": "lab10/runs/02-retest/html-report/index.html",
+      "bytes": 530859,
+      "sha256": "b75d29fc5fe82b65bf992f95c5dc77af8d06c590e5ef113df9a1318a2f08f1c2"
+    },
+    {
+      "path": "lab10/runs/02-retest/html-report/data/d1a4f9d4ee98cae61b039ed490e9f5e105e32e0a.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/02-retest/html-report/data/d1b85f7c4236c02804797dd9e2869d9ea2435e48.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/02-retest/test-results/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "lab10/runs/02-retest/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/navigation-main.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/02-retest/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/attachments/navigation-main-f5f5d28c3c2b3d0f423e48ecde72675035a14c2e.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/02-retest/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/navigation-history.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/02-retest/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/attachments/navigation-history-6b667d44e03ced069ab8bb9cc5717719cac648a5.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/results.json",
+      "bytes": 469163,
+      "sha256": "5fcb4585691694f1f0d50ee6e070c47fc0902752558b85dcc09e6bb7e6b42489"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/results.xml",
+      "bytes": 232679,
+      "sha256": "f2a5670a198fcfaf090aa0c6881c127cc58fa1fd77e4db4ede7cfc0e5491f202"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/databases/api-server.json",
+      "bytes": 233,
+      "sha256": "69923589f630ded86cc7d49682ac178ee6ecf47318e80d55ad9c710fbccc500b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/databases/chromium-server.json",
+      "bytes": 237,
+      "sha256": "ab0ae2a6d73bd7fa7d6fc609afec167620f84d43f58798b77a69b70153c1dddb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/databases/firefox-server.json",
+      "bytes": 237,
+      "sha256": "73b1d9066dc41eff75c72452127e3683da0cbab2b66a164677ab875fb2c0a839"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/databases/msedge-server.json",
+      "bytes": 236,
+      "sha256": "38ce30aec2e16a9344ae8404f4a002662ba0440f6d4482de6bdfd74a7d5ef463"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/databases/webkit-server.json",
+      "bytes": 234,
+      "sha256": "87866a7c6b78ab07b3d86820bf6375205a5e561bf17ba011cd4a62a77cfb4060"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/index.html",
+      "bytes": 615991,
+      "sha256": "3dc5dc248fc26ed072b552c153c2c9653964d1c4e1f4e1e6f0e5ce370182d90d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/01c0c1d38f177cf4ec84626705345d426ca9ee74.zip",
+      "bytes": 2376,
+      "sha256": "9fbe435dce1b708a40aa37a502e4223699f622cd7d105e82e5336ed7bb1299aa"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/023323e885bd9ad904b1f95b0e10d5e2f8d0622b.png",
+      "bytes": 58534,
+      "sha256": "d48c07ad0213de0ebc112391c11d293e8fe817dc5c013eb278d3ef8b464be581"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0367bd1836e5c3a2cd03738fbef6f9dccb86b6a7.zip",
+      "bytes": 2393,
+      "sha256": "5c2d87dda6b303f1b12e3d5085cbbbb85f754dea63aa534968d3544f5fc6b29b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/03a9a778fb486461d82b5b0f3777e21d113686e7.png",
+      "bytes": 55289,
+      "sha256": "8422397cb80b12bac02532c0d1d792e44efe8455e3baca956a871f6d6bc050ca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/051608c1a7a9c2f07d202ca651ec1a2892577fc6.md",
+      "bytes": 1341,
+      "sha256": "56ae4c634845301a16381d984d6a5033c9f1a5ea2d80158f1fed9553ffff2868"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/070c8f9d9cca0ea4cd3a81ce97ee9cca2d99d8d4.md",
+      "bytes": 1376,
+      "sha256": "eff1e9c9b11119a35b37b026ba68966657744fd7823fea774adb0663a34389f7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/074fdbdc576740447436d1ef7fd67f55c3334e0e.zip",
+      "bytes": 2393,
+      "sha256": "fde01203eab243ed12acf76fcbfc0e48cbec202154d0a4ddb4d7410bdc31afa6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/076376a2db82420cfe2a311f68fbcf6be3143979.zip",
+      "bytes": 2411,
+      "sha256": "76cd67e140bcd2bf11f0180147582ed115521142582970895beda829efd98bcb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/09ea6d8e1adf5f0c3311664b60e96b3394046eaf.md",
+      "bytes": 1344,
+      "sha256": "8aa4be6805924724f7f2bb1d8b53c33b485551cee652a0840aee7adaf16d7bd4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0c39061ee64c14b6ef212a1dbadb1dc62402189e.md",
+      "bytes": 1334,
+      "sha256": "61848742b856d65b5aba330be58963a61894300f0ea896ef60fb0b7394ff3181"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0c77556979ee61330e9eeedd1a9068c5d9e9bf20.md",
+      "bytes": 1391,
+      "sha256": "5cff0010a9612461acc25f6a272850154c28317c6219ecee8370b2947c1cc94f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0d61e30b58ab21081edc2a129ab37cf9d3bc6411.md",
+      "bytes": 1385,
+      "sha256": "8e8186f81136eefb5831a7b0e1e821f6f907ba4613972fad1c7643284e81199a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0e6d3bb590ddd35fe4389c2bcf3bc2877940488a.zip",
+      "bytes": 2414,
+      "sha256": "df24a759ec0e6193ab869e46a0019be1af09f4f2137d790129497aae20905d20"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0ebc7ee1216c0865481a0635bc74cd22b8642556.zip",
+      "bytes": 2386,
+      "sha256": "35c4a9abc3e4ad702695d31466f10f115571703161e703ff8ec6e13120d33668"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0ed7bf4a0b81d0cf6c095244809edd609ac9c06e.md",
+      "bytes": 1390,
+      "sha256": "87ac91680b1e820c98029fe3578ab900c39cecc92533debedbe7bb78e2c5ed7f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/0f8866295390fee7cc822ad9013053d5dc581cbe.md",
+      "bytes": 1346,
+      "sha256": "540732d0d8fe15cb22d1a4a4269e984d0ae51a1bffcd97b598326565b198f289"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/11ad5e5f27476dc5baf4d57468cc06a3cc2e6552.md",
+      "bytes": 1323,
+      "sha256": "73b6fdd302befad7410823ccf946905f4e5540caf550d6538027cc893d773573"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1237a855dc4fe09fdf2605b2786477946dc08890.png",
+      "bytes": 41715,
+      "sha256": "913e016c3b738b7b5577085da001aa3c6f6bc0102416a322866da9afa40bef33"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/126ce1308f91cfb1afb6b31d0cb94c02e141bdb4.zip",
+      "bytes": 2375,
+      "sha256": "47f1118ef93ffb5f563d3945a9d7221c20c369aa2dc7f657dd8ab643489e8b86"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/139b9bf2215fc1f4bf64c2b1bd874fc053f5f625.zip",
+      "bytes": 2416,
+      "sha256": "5c0b8e9817c6637875bd87b6f3366a7cdc95ac91946c863c14824a9e45f94a81"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/140d945682be772f862a872d4b280ad6dbb06e08.md",
+      "bytes": 1394,
+      "sha256": "7d454b716eecdae4d7c5b43a6bbcd934ee1dd8b1c56cf50741af924271b7549d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1491a818e69f6899d71ab7857df82bc27ae0d61c.md",
+      "bytes": 1397,
+      "sha256": "d9435af058ccf6e2e1cfc08eb5e8684275288a2a69a2e2b5c5e9eb97eaad492e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/15077bad1fb395aa7ac9bccbfc345948413f3fbc.zip",
+      "bytes": 2372,
+      "sha256": "1fd2d32f4fc9a3119a0422ed765ef995ebce72a1bda10de2e5ae485a7a138035"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1671da0ab9dc294625e2889848e52697065832fc.zip",
+      "bytes": 2378,
+      "sha256": "c0b9b927574b86608bfbf6c272b3e7b30ed6ec5dbf664779e44618c09830886a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/16cc04de7cdd3c3e9202475f61d3c87cec0350e7.zip",
+      "bytes": 2382,
+      "sha256": "7a6f304a170cc22990c3acc8c98fcb05e7bb492efc563fc0cfbdd54b395b577a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1754362990c05e517a7dcf48ffbd06a357ee056d.zip",
+      "bytes": 2390,
+      "sha256": "ed5bb83f74313c6bd2cdcdac1d2e4e5aeb68db86840eca55ba24b84a617f775d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1801fcdd4ce60106ceda4d373bd9e70270252df5.md",
+      "bytes": 1329,
+      "sha256": "6c1ac3c53829533a9cfb34ebc60f6623a9821fb28273f0ff1dd29f4b1dd23a28"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/18e5a320ee45107e1ed8805480d9e1018d00ff73.md",
+      "bytes": 1341,
+      "sha256": "ef04a974db0147e33a6c860f65c26137e241386f4c0076c2b0ad5aa04acdb3ff"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/197bc69eb78f618b4878f9a15c1e9edf303f617a.png",
+      "bytes": 107345,
+      "sha256": "89cc9fc8a1a98b3aefe415e2feda5070a5e8e2c18d69dccb0abc1f821e79de61"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/19a2f437fbdab4f745adaba3b49ee888c2da4a90.md",
+      "bytes": 1317,
+      "sha256": "82f59b6a65821d67b38fcbd11daf966c175ca2325978456a4f74226cb25e9711"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1b77504611f6ffc2dd129a59dbcee727997d66bd.png",
+      "bytes": 43191,
+      "sha256": "7c61881f7af1d2e7c12018a442446275c65a2e0d82519edcd9c90bee7fd2e54f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1bb984a3a10f704073a903b9777445687c30e60c.md",
+      "bytes": 1396,
+      "sha256": "5daa263a6b0e4c9b9aa5268ff4f1245ac40b6944d484c29b62b55023f01d3d46"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/1cb69faba6f42512abbce2ed60b1c2978e6b412f.zip",
+      "bytes": 2420,
+      "sha256": "667abde85e42976302462f017b5a9707e627e3d2083c3aa3df84fb23fb3f5a5f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/2176cd36310260204866bf774fda0279f0de07cc.zip",
+      "bytes": 2391,
+      "sha256": "fb7f4f9468b3162e70de47025ca5e88d4db41bc07539e0131731916f6f39daef"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/21c857e8e03cc362afa348eba178d05fbdae436d.zip",
+      "bytes": 2435,
+      "sha256": "9e4b69c42850aaec402bde9fe6d1a0e7ea548b85a46408a1e9b4023f16babcbe"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/23e702a7e899fd6bb081fed4e868ca65baaed3d5.zip",
+      "bytes": 2368,
+      "sha256": "222e1b399e4cf474f6c6599b1763160ab5fa5d87b2922e548fbfcd0643962c12"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/249b27772d188a053673086d7e814960935946a8.zip",
+      "bytes": 2432,
+      "sha256": "ec61d6849cf5d1264ae51cecb76f1be40235625646a60c21548cbdbe93227f6a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/2592a2f1ab8b7e7c78fbd4a8769c469ce59c7be4.md",
+      "bytes": 1326,
+      "sha256": "ab960dca1475edd4c4162f348a6549762cb6f2c7a17dcf464cdcf0e1a43b9971"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/2670d42683ec1a3ba609a303abeb9944ffa713a3.zip",
+      "bytes": 2376,
+      "sha256": "24275bd08ab53b8ffb041526cd08c2c38df1bd9a56153adf2a5f8fa0ba65eab8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/26f19ac672c98de5ec41b29f4eb8d652877f8ab5.md",
+      "bytes": 1386,
+      "sha256": "a688a7ce46142a69f1bb8f5ba8bce7a9c512bea116f870065743db9ffd592e6b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/275e2e39e16d4821cc537d6c9c20202ff95fd7c1.png",
+      "bytes": 37679,
+      "sha256": "3278d647d3094a40f8788db888fae751c518adb389e3bd5f1961a2a69cedb21f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/2a74a51ed8d9a44e714e40bcea76756d9e11c23f.zip",
+      "bytes": 2389,
+      "sha256": "aaba64d429e521a7eff7cafcb97d2fc3237abdc41811c516488f5abeec3f454c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/2f71598e8356f4108481f85814cf3c2566993e84.md",
+      "bytes": 1332,
+      "sha256": "10a3d95df8c16341ce9103ff37de6e729eb37f6a72c8ec21b9bead9f728eb167"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3053dbb0d9a6cc6b6e5627b610bd3645c9816faf.zip",
+      "bytes": 2381,
+      "sha256": "720ef05ce438b52bef4a7e10d92c38288e83d139cfb8fe5ea38a42a81832343f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/30c6fed216dcb098435f47b7a51ccd87c1664822.zip",
+      "bytes": 2420,
+      "sha256": "08d576d470cb93e871786bf7df349743416c9e02c07d66d315cf79b8e7724175"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/331672e9f74f97c00fef017eb30fa50fc8d82fcd.md",
+      "bytes": 1380,
+      "sha256": "c4d4f0d21e4ea83245a79c966c809574f8c398877e8826079901ded071c60e9c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/35ee797c152ec57a558b132ee9c8da98e85b4345.png",
+      "bytes": 37945,
+      "sha256": "6c11386031684c8a7708a16251dcc8f84b5ef2cb7bf48f06acaecde1d71c3570"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3a5b286ffb8e722ea07e1fbae63376929ba6cc71.zip",
+      "bytes": 2385,
+      "sha256": "58576df0ea448ba283c030ac3340771fd46185db4105ea5a17958c8120661ba3"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3a901062763c0fb2a7d3b3629f6eba66a3923df4.md",
+      "bytes": 1347,
+      "sha256": "f9af9a7eefa7c033ccdf782961dfb3ec37bc75202291cd120b9ece6247d3c8c4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3c77dab4a1fd98e1b987ad7a4568d560cd5fe3c0.md",
+      "bytes": 1341,
+      "sha256": "c5910caf228803ba4b0e884166768b5eee7eda548ff67975d95e5cfd1e58f30f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3d4abd0fb3faa7918e3b1459ea3a1a42cb9944b7.md",
+      "bytes": 1338,
+      "sha256": "ae9bc119ce8567616c1b4ca9f6b4bb6ed5e40fe677649201e8926e27429cff44"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/3e18cce02f0e88bd80794a79c67dae2d2260aaf2.zip",
+      "bytes": 2368,
+      "sha256": "daec9bee043995ba67bfafafedd423269eaaac0f65a41ee820719eb49683cb94"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/426bcced33a8339572f8bee50dd6df34de4cdae3.md",
+      "bytes": 1320,
+      "sha256": "9a5047c12b4c81f492d71a036367fc22ed37e6383d3e05071287cfd64b6882c9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/451f650c571ccffc056c20a2187bf8ed89ba3a35.md",
+      "bytes": 1347,
+      "sha256": "3b45dc4110b6ed9074d67647d1f3603b431e5d213e1a49f25575fbe375df7119"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/452bea2e1e1168c79a1051682ed8dea1df97d0cc.zip",
+      "bytes": 2377,
+      "sha256": "2f755f567dc899a22bc4565615b64250c88c53c95cf2d05f33801776ce0ea199"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/459b9bdf2be08bfccee7dafbeb5da1d9f48a0a0c.zip",
+      "bytes": 2373,
+      "sha256": "b03eff0de5425ace527ef46143957cde1dbf8bcb97cef13372b55409a2e6c58a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/460ef4c09b985fa2af79c29a5fbea2da63c7b082.png",
+      "bytes": 63375,
+      "sha256": "c75a278a1aa87b63a0ee6ea10b95b2d375baee6039111378c0a17c141b3c6b0e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/46affa1d53f50e14ee4aa12cff10aad316c3e4b1.png",
+      "bytes": 103460,
+      "sha256": "0c90b22e928841d25153d0fcede8fffb09337d7836709f263b6d834e3acb3fad"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/47e7b16cc8182040d2c7896913e7a05ab7d7e4cd.md",
+      "bytes": 1344,
+      "sha256": "e3a77707863dd1b073cf8c3e1401f87024947fb8414d60fc82494cc0b40dd65f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/497876b455fef7b97575d7bef1b2bb4040facfa0.png",
+      "bytes": 75278,
+      "sha256": "d36ca5e74fd0bbb592f558f41620d9640ce17f5309e0a917de2135cd32c0d654"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4a788278af1b2a72a1f6f235bb0d87de4d3f81ab.md",
+      "bytes": 1341,
+      "sha256": "258468b13c3b6943659b411109cceb1b2bfdfc5b8317f71a1177ee7e0556042d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4ad3674b8de7e91ca22a23f2e41e7cba35e94660.zip",
+      "bytes": 2424,
+      "sha256": "a05f508078764d69603463fd0892196b553e52f11f838d949002a0efca1f57a0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4baa6866bcba7ec205a3c4dd125d7d441e9c3197.md",
+      "bytes": 1329,
+      "sha256": "f435ebef87c87de3d15f7780e979f90ee2682e827b6650f38d80c45fb9431d6f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4bd572ba2ed54a864b9034b90f26de397a91e96e.md",
+      "bytes": 1376,
+      "sha256": "f73a09138a1cf199c00f427ea0b55fd1e17ae2441fb651ed32122eee8c79f221"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4e4c04f56598b98405bb164ca287de1204dbf6b8.md",
+      "bytes": 1347,
+      "sha256": "35e99b51a00462a6cb6052eaa9d1f4ae908f2ba4f87ab72416f8e6820e7173a7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4e63bab566d9dcef4d27a37512f9a7c902f24899.md",
+      "bytes": 1335,
+      "sha256": "eba44a0c86b6f388933a6bef3a20f704c3d9beda2b8ae0c892619034239bf6b5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/4f8e2e75f596f813cb70634600776c10bac1e0d8.zip",
+      "bytes": 2418,
+      "sha256": "02ebd7f68683a651b75a1b5af961f48e210fd21020c97dcb37144a05846695d6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/51f5cd81b6853e7d0693435d065088eeb5bf360f.zip",
+      "bytes": 2368,
+      "sha256": "9cffbd891f82959777634bcc6603cc612b912b4a2aff1b3f6774955de0859acc"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/53f32b6b21b1d43f3e379f1586acc899ed7dfd8b.md",
+      "bytes": 1338,
+      "sha256": "ac5f961abc932288992b4b135afa3afcd31ef170847849cb392f78f88f416730"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/54083a2cde414ec60de3c6b487401aef49c430ba.md",
+      "bytes": 1385,
+      "sha256": "92a8d88607af0be3ceb4403ea6bc114d0550b1c367730e35bffb258b5d6b173b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5a74b5561f3bca3beeaa5fb9ef236079c5795d59.zip",
+      "bytes": 2384,
+      "sha256": "9a812bd6a571cb1cd146f1e5a1ab0363109f5261059085101a1e2672a4c777ea"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5ba48973e914ac1d56269fbbf2d2e9fd9189f97e.png",
+      "bytes": 67170,
+      "sha256": "db0e4ed87d5e3792195fe479198de2ed9a3ab00c8dbbb3021336dc35e4287fae"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5c200c018a71cf269dd5528ba3221f768238bb83.zip",
+      "bytes": 2377,
+      "sha256": "5389cdb64dcca9801df8ae035e0ded5d81f6bffb79a43f4bdd7fcabdaefc530c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5d110742a06eac01c8dd7bec6f6540e000aacc14.md",
+      "bytes": 1391,
+      "sha256": "c0acc7b9770199e59735fed31d94a9df96d8926a34749b36cef0cf11f4776414"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5dc51e0927ad0e79586e98766278bf30ee7f2135.png",
+      "bytes": 34168,
+      "sha256": "4b2ca863fdc492f3203cd419da4cf9a2546ed2721e9c6ac92604a3701032008f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5df1eecca104c66cedbe193bf9a42584cc75ddc3.md",
+      "bytes": 1326,
+      "sha256": "5cf32f8e50222e889c84e6a213e793b3655a9261086723dea5b70247701d5b72"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5e85158a3fb247b22d187edd38b606751e51ae90.zip",
+      "bytes": 2375,
+      "sha256": "d8cbbe5b973242b6c58f124b00263a5fc578f6dc6e9305fb9bc831acaceae1c2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/5f01d8565b47191846e9d527b07f73850b08f4f2.zip",
+      "bytes": 2370,
+      "sha256": "cc706f93bc31280518ce4c925993010d76a20355e4de3a9af3d33d9333ffc8cd"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/63a1f2561cf4b67a016b85d0e323e08926358dab.md",
+      "bytes": 1320,
+      "sha256": "c3cd2882a2ebce695f06a78e5fad6ab2bbc680c565ef3fdf1e288a16cacde06d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/63df27c97e8fa70b6372880211b0b78e112263b1.md",
+      "bytes": 1330,
+      "sha256": "ddfd54a938e7a6054c7cfc521cdbec9a5a01dd19c178d0cea512af464926313d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/66301335a879f926d48fb6404158df4b9c312096.md",
+      "bytes": 1340,
+      "sha256": "ae3f9046698d83daa2b62839b968834997846041fba7e42426eacbcc5b4dc971"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/664032698c15847ba6e94dea6d3ba8c891403133.png",
+      "bytes": 37647,
+      "sha256": "31b16c0729d10dc019decf8cb4a7bf4cf829055ef24b25f496737eaf1d7ef950"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/67ed7c58355229a5d019aa8709ea45817de2bb32.png",
+      "bytes": 140476,
+      "sha256": "2461f44adeb45ec9e638261415ff25c2f36e5c860dc24a3fb7fc69cacc0ad446"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6810addf170993651b4074bf6dcc53bb9a36e9c1.zip",
+      "bytes": 2395,
+      "sha256": "aaedd264421b2d8daf38d2739e07a64edcb3a1fa691ccf04cf3646d2277361c6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6beeefc6d8aac0b1a79e9dbcac7c640366d003cb.zip",
+      "bytes": 2388,
+      "sha256": "13d78167a91749dd43aacd0aefb5ccc1a5947338941d23ced9f7953ae155c3ec"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6c38009a5623007e93de9024ae98f376b6587e99.zip",
+      "bytes": 2386,
+      "sha256": "85b53fe4eec52886adfc680b24b5f0a9d71ce011c1bf3b459e54a13814075a68"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6cf6f7a258789e2654182a2efdba9c92e479ce05.zip",
+      "bytes": 2424,
+      "sha256": "7616c111ee6bf61401cde5229238ca01eb33193ba01acd188f14cc97132fd9cf"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6d5f787abadf80497a54e58d186139bc645c120f.png",
+      "bytes": 137119,
+      "sha256": "fbfab8d1a70f4967b02ea517242e05d5e9b1e99a8e4c35a0521be898cb2bc3da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6d648b8dcab3a3b964c35414b4121f55c6735456.md",
+      "bytes": 1382,
+      "sha256": "1c5ad4200242112deba596d31e06e472bd879cbc3d4f63cd8ff5e4405b364673"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6dd85cd933c1ac6dd4a4fdd88b27ec9828a14805.png",
+      "bytes": 110857,
+      "sha256": "a97262bf54e0bce9c0d4dd8009fafd9ed08de043ede63f2c9975b2cd6f2b8d7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6e02ade8094fe4b438b1c2a29fd950cfdfbf6bc9.zip",
+      "bytes": 2386,
+      "sha256": "44ea7b2d3f738e164902c202b40b1aea89636c1e2f5e1edfed8a4bb944648c04"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/6f24ee4177d0b82dc166118c54081d99d64c1d1b.zip",
+      "bytes": 2396,
+      "sha256": "5ec99b6ecef49330e9e33ef076b3212c4ee054980be767ac019c42db0bd30781"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/7104a946eca5c50d1d80eeaaa3a2e3049bdbe7be.png",
+      "bytes": 55932,
+      "sha256": "c74831014c78accc73fb4bc7be6fd1d9555c6b6b78a5c2ff994b327428371fda"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/71d5fcca939a2903d88f8cd804fbe64e0616f7dc.zip",
+      "bytes": 2428,
+      "sha256": "5f6b8024d6c4f2a9c1f94ddba84c8322e7628b6bd84e4fe45ad6384e912a0942"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/74e93291565055a8bcda0f063e198b0ab89f464f.md",
+      "bytes": 1373,
+      "sha256": "f5169488698d43db2b9e2c31abb40efe89caa35578a94d1f7df5850068e03891"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/76befd18fe84bf13962a271ae1d92ff3473c2122.md",
+      "bytes": 1326,
+      "sha256": "46b47741de9cd2c7fb5df8d084b0aebc0598b9296d875b369e8d252d46eb1756"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/77ff70a32672b9d9105ca4b2092d14a77908af9c.md",
+      "bytes": 1340,
+      "sha256": "b3734d42bafae3d55552a555874f554158d86979728063796438f38d39be44c5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/791c695a170004186510b2216c3ab9bb35d637b6.md",
+      "bytes": 1335,
+      "sha256": "2c21c382c63794f8e459069c88be2a2c22d75a85a03637b2b888d4a137beec21"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/79238f42edd2d1b10cbd075856c98b6ac0e82ad0.md",
+      "bytes": 1397,
+      "sha256": "4c8aaaab899cea1e066b6043b312d9e97d03e607f23b5cee78db171df1962b71"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/79999076fbe971595cb54b92b4eaddc64973c152.png",
+      "bytes": 41947,
+      "sha256": "f5f2fff6293e3ec0157e21cef3bd2f3b276e849688482611595fb06c7cadb363"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/7c5af6749b5250329c3dd3b8cd601dde6a7385b4.zip",
+      "bytes": 2382,
+      "sha256": "3b047e54d35c3f18bf8a0fde0f518ae2dffc022159d1e236c8e50b154f23ed90"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/7d01eb8791b98cc6dc061ad7c840f096448d6fb8.zip",
+      "bytes": 2380,
+      "sha256": "c4d9e46353a99c361e6b70676fcf7718f2576f7e0171e966efc11c1653484013"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/80128e1f54405d61c3cb42e52b2431eaac8aa6ba.zip",
+      "bytes": 2376,
+      "sha256": "491e6c8bc77ce8c8553715c7bb33db17a3ce9e124b3664d6b93cd71e6ca8333c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/85d294b6f136e7d7a17c3159e710de60a456d2f7.md",
+      "bytes": 1341,
+      "sha256": "cc68e105d076b11361a1127493c7bb50aab132c1db34a9af81bd2c6075f48963"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/85e3481e812916c4eabef21754f949c2ce7bfc76.md",
+      "bytes": 1335,
+      "sha256": "bce81bb48f083af80559c5e55900f79e55462a5557f198f3b79c14db8db15eb8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/8d5d982d3755916a00eef17bda9855e3bbce4869.zip",
+      "bytes": 2373,
+      "sha256": "f8b021dfcfa397bd10fab9692b0a73a00c499e1e7b8702c6eaf0aad46ee43572"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/8ec22bd6640152635d841da52013f6ef2448a9dd.zip",
+      "bytes": 2433,
+      "sha256": "9d97c8ab810b4389cc530280777e2adce402cf37624b992995a54b14cae6c982"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/8fb912c98bf0a00c6b4d370d241c91a8efb58299.png",
+      "bytes": 35538,
+      "sha256": "74a7e5272da2bd9313c00cb93987872f5349dbbc7dcfc0c03ceee82456180b16"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/92904c16addd7c7c0131b38d9bac38804853a374.md",
+      "bytes": 1336,
+      "sha256": "384ffbd32949406e2c6342fdd3271994ef9f07ed2ee6e28f4f541b1ad149906d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/96c9ce76e21abd3468aef5ce6ba1da52d0913c6a.zip",
+      "bytes": 2374,
+      "sha256": "0337aaf796cdfab05cad743a78cee719a9c209002d170d9653c81f32e1f97501"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/973eb9a703943afb26b963ec313ddea63c657566.md",
+      "bytes": 1394,
+      "sha256": "7a111818f3fae49539ca73fbe6e10118b09410b803d3712a01cc274469bd8829"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/97a09af7329aa640a4b6c0dd9871061ad6056a9f.md",
+      "bytes": 1346,
+      "sha256": "b6ecdb2c9b112d61b53f17a0ac75b8c2cb754b859f9521c8ea199b85e978b98c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/97c3541dd85fd0b61c616e44e531faaefa998509.zip",
+      "bytes": 2394,
+      "sha256": "5dd84cf482fac46ff45385cb44e8cb67e8740d399792598a71d7ce5ebcd3951e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/984568cf12cc34ad649d3df5896046b9d9a45271.md",
+      "bytes": 1396,
+      "sha256": "70abdc72850d8a1eb141ec8809bfdb943cb773f52ac01e276b646d1ed440765b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/9987846cd634c6a7bad56d528efc578e28bc3dd2.png",
+      "bytes": 145187,
+      "sha256": "5819ab364287103bccf46beb6a21106efcbac3109570008d41715f329c4d1036"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/9cfca00cebbcdf06120ae1aba32f6688324bb119.png",
+      "bytes": 66001,
+      "sha256": "03e375711d37da0ccb16445d91b2699741fb464d5973254ce3a3d9c985a202da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/9fa0d702a90ae075359f0f067127f13bab5eff67.md",
+      "bytes": 1325,
+      "sha256": "592126cd3db2cd7448009087f8e55076a41fe89b88320bf2d7c40882a6bcae69"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a26d3e6dc4285d81116a14ac82fc6650082fa7b2.md",
+      "bytes": 1346,
+      "sha256": "13fa22fdc47e0a1f067893ad22ae09f931b7e701bc018d8e924975cc493b875e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a2c89c50fb0ccc1efba0b01706a68d3ba116792e.md",
+      "bytes": 1341,
+      "sha256": "3a2b8bf9069fc7fc76218326e69b2f211f0fda20d47343399c9d9969da6be780"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a339e3c6e680ec8a3033860d07a0c2c726b3d32e.zip",
+      "bytes": 2432,
+      "sha256": "1ba2b2270f626bac31af8d2d721adf7bf9211d96232fe64f8c2e0af0a3abc87a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a3aa215ab2261c7168d29730c388a1c6dfb881ea.zip",
+      "bytes": 2412,
+      "sha256": "8524afd89222a0904d9e87fa2fd1aa296f6be13dee90d12bb34380646a2c68ca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a3ba10aee1e92e0ca363d3a3fd80033d38e2540a.png",
+      "bytes": 33663,
+      "sha256": "ccc183fec57b5566df7d61e5232b43caac7cc4637f0664f6d55ee334087761d6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a4911ce506fc406ce1cad6dd011803c4fdbb5ddf.png",
+      "bytes": 41361,
+      "sha256": "25be57e3399e9b934dc8f4c034dd5efefcd3330d1450a0d50aa9f171b1b4e9ec"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/a7f03ca014cf873e80c09c468d0683e2fa0d1c76.zip",
+      "bytes": 2398,
+      "sha256": "32d6cb3fd601c35698285a5e1598f3ba3ff5099b07ffe4669afbd6f5eefd0c18"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/aa1035cd67212ced7d477c438988e4397c1f4b11.md",
+      "bytes": 1339,
+      "sha256": "eab28b5d150613f6f7cce87040fee134248694cd137e1210f3cb114e1a22a3e7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ab0d768969f8745ee33102e7d3a461259898280c.md",
+      "bytes": 1329,
+      "sha256": "158ea01a6d2cfa29cba0f58f3586b9d883f7e5d72da5d84a7adc2cd5da4531e0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b0cb6dbaaaec5b05337b07630a0636b20951cea2.png",
+      "bytes": 37399,
+      "sha256": "43b0195bb8de045c86397b143d8d1d3a28d424045efaf8f662999e687b3435f2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b4e040690c57f6bde18da197d07b6b08939d2749.md",
+      "bytes": 1333,
+      "sha256": "2bf67d7be2d528054e703b4716f49cacb13881c88ee66245f03c9b9a29416bd8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b51a32e0afd64f218dc7d74ddf4c596e8265a447.zip",
+      "bytes": 2383,
+      "sha256": "4df086674b5b1862015c3507387d61e46023b77ea7c10603ee6cb08564a2a4a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b567da6b3a60ada804a212c780b3ff6b3a455fdc.md",
+      "bytes": 1381,
+      "sha256": "3d2b039207a862fac7d507ecdb3266961e96baeda93656f0f4ade00cf8845df9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b65d7f9347da61097be22814ecfff53f0de6a7ce.zip",
+      "bytes": 2384,
+      "sha256": "2faa9f91da31732ee94c72d2b3a0a103ed9250b31bac22921e730228b874705c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b6f4756f024171a387dabe2c910ff0643f077c09.zip",
+      "bytes": 2381,
+      "sha256": "e48ec47793eac7b362d858e6e9a4fc896fe67c7707ff2400702af8048efb2e7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b86dcfbd8b11ee7682ade4aa665096e9821d1f7f.zip",
+      "bytes": 2384,
+      "sha256": "2fc33ae8f866a6150d9b4a71b601f09e98a0a1f26a57e64b2ebb88b4ee6745cc"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b86f84d9aef17c865425771d648b69a95d12a28f.zip",
+      "bytes": 2372,
+      "sha256": "1904fa32e07cc3d2ff991b381f04f1b5b9cb0241add018a2ae125e39039e9fb5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/b923f63a4f27b681f7136d1c442e924ece0d913c.md",
+      "bytes": 1340,
+      "sha256": "2d350078454c397c0075b0bf3be4f111f2484c5cc0953ef08eec1666d64be7d7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/bb9ef54024a2b9ad9cf3909f45dcabc3a7476351.png",
+      "bytes": 120178,
+      "sha256": "8efd6a39fbb63cac63ff6f236f24671782dd9423df39510e07b6e668be3c3cca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/c17e8c941927f020c70586bc2f1b46689eb0a367.md",
+      "bytes": 1389,
+      "sha256": "f4631bc8d1e654884559f395d339d8c35594798ee7d78356df8dcb2a30d9e0f8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/c18821124b1211f8ad9dc3bb5b659fd4e72c73a6.zip",
+      "bytes": 2396,
+      "sha256": "ad669b60997694daa7c4493be9459868ae39769d3e7bc7de08706b94fef5c26a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/c2664087dda4d9546c27bc3c4e63a04078aab288.md",
+      "bytes": 1331,
+      "sha256": "78a0af7607947821c354ea716d9a136757c6b1e08910addf69fddf4c9f683289"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/c2f65fea6b013eac5b82b8328f19562a35e741ad.md",
+      "bytes": 1344,
+      "sha256": "637a02b55c7271ad94aa2f7b25e5ef9a3e07cdd0be7b0659ab705c031c02fcb6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/c79d4070e6fd686ca2080568cf6400faea085a81.zip",
+      "bytes": 2410,
+      "sha256": "05d09cf1bb2d3ccbe5bafeee3a11917f6a34285c863b8f68fd22ff3cae951160"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ca198749c6c3e180493a1e7f348bfca4b4370ca5.md",
+      "bytes": 1397,
+      "sha256": "ccec1ecf0f4212912526e53363b4d72e27d6f4f32f1e0edd9e896a95b5072d4f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/caec0397f68a7c5b2b411d59dbafcedfd322ce8b.zip",
+      "bytes": 2372,
+      "sha256": "f95960340a318f9278bf679c0f9a504a37d4352d47e626568e3990aa788bd068"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/cb0f3bef4acb96182507d789e84315ea9da51b75.zip",
+      "bytes": 2375,
+      "sha256": "0b5ba695adae762d58e35eeffe22741e4b60f4bbf3cd81536f96af524fe18714"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/cb754b9aab887e7f4d3cb3e491f1d2d5a6248f62.md",
+      "bytes": 1320,
+      "sha256": "17d6cf1c8edaa0d5764600c38f58b2d0f67baf07b2aae731a35d05e88f76fd1f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d1a4f9d4ee98cae61b039ed490e9f5e105e32e0a.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d1b85f7c4236c02804797dd9e2869d9ea2435e48.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d2399f68595143d706db9e76f5f79a39f9f73778.zip",
+      "bytes": 2425,
+      "sha256": "79e3039eb464e97ceba96de89f41df965d4ace923e5aa12da76e13406271d553"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d3fac22a5ad3758a58492e178ccbdbadd91873e2.md",
+      "bytes": 1330,
+      "sha256": "8dda979685c2a8cd05f41d4cf6d9a45cce907623eed6c1f0fcb314982505aff5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d4b32c7c2abe3b7f84033d8b22eb752b683e9b3b.md",
+      "bytes": 1340,
+      "sha256": "f4837d15cefa5c1adb4acff90001391b0d741f87af0214fa766a994738e26a1a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d600f5eb0c5422d21217f19e4510aeb066054f10.md",
+      "bytes": 1338,
+      "sha256": "56b289d439602fcb8fe84a541566bc1c2849e5c1b2f57777ef221269815d9b97"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d764a768479fff5441b456732bd7d04423f69ce0.md",
+      "bytes": 1335,
+      "sha256": "829aa9c1b0a58986b5fc5d6cf8bf4b84b597544935772619c7ba0446a4d33992"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/d7f5d0c6bb684565bf44337d18a499a5f2541d19.md",
+      "bytes": 1323,
+      "sha256": "135cd62f70ab5e7968c2064534eb3fdc58de501f6b69722c35e6f36044e1b302"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/daaec1605c483adfef2a4d526d45fdd6448b135f.zip",
+      "bytes": 2398,
+      "sha256": "4e7243d32d39e48dbf0465099dff0e4de892eec8f39aacbbd55f47dbe7290b67"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/dafb92d7b8cbf0d04b2384aeb7542060ab3d702c.zip",
+      "bytes": 2422,
+      "sha256": "119038264e9ed9e371701e942ace661a824ef8d2fd33ede4a24915b95737e1e3"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/db2aecd377a300ba2b9601f1ef6b0b26319878b7.md",
+      "bytes": 1394,
+      "sha256": "0c75e655a9cfd93d8ae87a5a5bb2fb79cf10ada26586239f5ff8b477b170b557"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/db5769bd8cd09740346b57905935c88c8a971b4e.zip",
+      "bytes": 2417,
+      "sha256": "1d0df6e6b89558bbe1dbe6f312fa64e4aec7d14454348d99acdebeb59750bd2f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/dc893aebc0ba19fd16fceaa26d01b36f3e920804.md",
+      "bytes": 1338,
+      "sha256": "f3d2c5e54ed7dd4bf1ee33b81f488bba6021b15593a53bf708c5a254a5e8ad7e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/dda0a22eac8f9f89f68f80df01e7409251b1695e.zip",
+      "bytes": 2401,
+      "sha256": "8b90166a9c0309f88aa6b13cb949f27c267165faa936262beca1f5e14dfc83be"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/debc3c116cece732ae55d36219482c4b6b849cab.zip",
+      "bytes": 2385,
+      "sha256": "4ab767839e2097d5b7694555a23eff3b3c5c633e67f16e766b413ec8d3131e72"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e1828a97bac811aaba4cd96a7eb1b8952537360f.zip",
+      "bytes": 2381,
+      "sha256": "3ca6b6d0c691dddfe50f2f6af4e3bc214613a6eea9c064b9b45cdcdf038c867b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e1e016c31de9f904feaae6a76eb1e96af963a836.md",
+      "bytes": 1379,
+      "sha256": "a0898c09a8764b448a92430ffccd61ecd11301860c047e5f7437485bad288e3a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e26138ef74512598a0d893b3241db55db7345e06.md",
+      "bytes": 1347,
+      "sha256": "21355dc8d3d07ee369fb97aa5da45d168711eab2ec34b413e4f307ef9f6991e6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e274b838794d9a36cac196d4d6e634ae843ed93a.md",
+      "bytes": 1344,
+      "sha256": "0fb48bc2cf05a9ac1c6ff71c3ed9109064e625e5ebc8137a2f0b79b8d0703758"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e29627fff82a581ad3ef40c22357a42eaa74cf30.md",
+      "bytes": 1324,
+      "sha256": "b8c2f630825752b44715006db6ecb54e52f79c6686f26991d211346051ea2e5f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e929bdc36e769160634d713a79b0fe1ef928e5b8.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/e93c5a8dddf4141ae29ec2220bb4853c6e9c9757.md",
+      "bytes": 1394,
+      "sha256": "7c6bf70b145db8221538ce9673a1affd82d75668f039669e72f53a2d94eb8c49"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ea1bfaab44be0d10fa28e910597bde1e8fbda8ac.zip",
+      "bytes": 2388,
+      "sha256": "b989b8d66afd42c5415c81571484224a473fe4edf8d8a720dc4316c8bd1dd90a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/eb6dbf33ae8ef30b8977ef87b30132b44ffd1944.png",
+      "bytes": 43973,
+      "sha256": "88a2cec5100a03d0847a4d105c6c928acc91ce041d090ac47837d52857f24a3b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ec2aa5333d1ff21df9a7806750f17ade4dcedac7.md",
+      "bytes": 1376,
+      "sha256": "4898604855f7bb8865d116bea620475df25f534ce1fb40851405bf8cba7a7a7f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ed78e298a7e44b9122171ac7d5c6022682143140.zip",
+      "bytes": 2381,
+      "sha256": "f6eb92ce9e55f2bb3d2c1bc494ea0056e13f24da45c71d3150b2904c0ddfa053"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/ee4ca882bd95071ff9bd83bc66a714111f361ea6.zip",
+      "bytes": 2384,
+      "sha256": "60352119267022fce7b94f0af674c194a71bb8c469c12b812b49d6a96aa02edb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/eedbe3a27e45fbbb12e4e255f3cf78fc261ddc2f.zip",
+      "bytes": 2387,
+      "sha256": "56ea15ab451c9f93c02d725cdeb6102a6ec924c484717e6815cf46bb38c1ebc0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f072585165dc860b094fd8550f8f2c2326221622.zip",
+      "bytes": 2372,
+      "sha256": "b750ca6385ab5d9dd29e58d8d64f2ed586317eeb36fee1a519e2235f4767d9fa"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f2e01153947beb3bb05756af5801462a91d5923b.zip",
+      "bytes": 2378,
+      "sha256": "bda7d3d278fc3ad77b2a4d56ec08c8a51eb885710d8431ac32b00e415eb9ee82"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f442901285ef19c4957375ad0bcc10915ad82e7e.md",
+      "bytes": 1397,
+      "sha256": "85cb03b2449b87c4d9593348d83d01c22bdb767063943f2d420b8939386061bb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f516273cdbcd17c0af32702cf0f7f077cb6ee0dc.zip",
+      "bytes": 2389,
+      "sha256": "d3779393ba063cdebeee2040e2cc697f1cbce64b5e9f97aeeb5d6652055708f4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f71d3b7b105bd680caf4fd4dd19c3d9efef4c993.zip",
+      "bytes": 2411,
+      "sha256": "de9c1032feb66ff8bd3ef7d4faea19a90dfb233570020be5d4de21e7bd0f4f80"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f856de5f9d9109c6c941c95961605342090fb3ae.md",
+      "bytes": 1326,
+      "sha256": "009af856f0c16f9df8fe21713364975aaf23b33e47a6f2ec1548fb2000fad19d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f8df780dc46658eb1f796954da92b5bcc112aafd.zip",
+      "bytes": 2431,
+      "sha256": "9eb86fea13357fbb55b4aa70347f456e70ad18967dc86ff6af2f3127dc3964a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/f94d75a88900680cc4db4a1c30faafd551057f72.zip",
+      "bytes": 2420,
+      "sha256": "74a984ce53ed8f2cf146249b90f8625bc2c074d5d839ac21a4c4a4d96a490248"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/fada19ad2d5c5b760794a2bf3cd6a075357b4ce2.zip",
+      "bytes": 2404,
+      "sha256": "2e679cb5066658d44192d34c69196a5badfa04d4e63f5b7fe860b9b00e318d3f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/fbf4dddbfbf51944bc615ebe2aac7c9eca3fee12.zip",
+      "bytes": 2412,
+      "sha256": "ea510f049356664fa753f9faf435c00dc78ed38302ba644f340311e315471985"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/fd0f4e849a59bf0a7b1cb1d0861dbd268753d716.zip",
+      "bytes": 2412,
+      "sha256": "9bea9547a8470a09799113a99d9dfe6dbd5f4bbdb7d0f7d823bc2e29f70d2b2f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/data/fd8242e0993d2d2d279a5322a44bf09c8640b7e2.md",
+      "bytes": 1396,
+      "sha256": "b43f89f61bb0b86ee738b287eb02996d705096a2bded2c47131cd94bc75636d4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/codeMirrorModule.-QdMvsKi.css",
+      "bytes": 6251,
+      "sha256": "20be824a82832b62cc04642d31da3c609fd280b23f1cdcb1e622c4f40aac5ab8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/codicon.DCmgc-ay.ttf",
+      "bytes": 80340,
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/defaultSettingsView.Bqk9acqE.css",
+      "bytes": 107049,
+      "sha256": "cd1d3c277d4962246ed92d7d42734c5ffed6bac5c499232693f9c8331b71801f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/index.B4cLoZK3.js",
+      "bytes": 6628,
+      "sha256": "7b96efd541639738a8d46e4b6ba9780ffaf57a5c104db66764e0cec46d9f64e8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/index.B_TqY17P.css",
+      "bytes": 2055,
+      "sha256": "08a212fcacae1866f44f065654afcc4c7d03409c68c74b3315c5bda17a0ca003"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/index.html",
+      "bytes": 2363,
+      "sha256": "139ac80123fb450cfc0631296e9f01463313ca2fec961b3a247ec6c9528447a2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/manifest.webmanifest",
+      "bytes": 429,
+      "sha256": "d8540500603a32a39fe7e5a0375dc0f9ebafd11118e06a846db7efc608223ab9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/playwright-logo.svg",
+      "bytes": 5033,
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/snapshot.B_Jk1wbt.js",
+      "bytes": 650,
+      "sha256": "d4d09e05451d107d8e1a6bbd041405fe518b9fd2833890e4ebaaad83b7f554f5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/snapshot.html",
+      "bytes": 389,
+      "sha256": "c608c8899c95c5a74d3f556e20146c3d852b9df85ae2854c659a7cc773c9b727"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/sw.bundle.js",
+      "bytes": 95459,
+      "sha256": "37b230329280e28e32b03df20738d2ed3bfd0ea45b408a69213158bb8400adb3"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/uiMode.CU5KtEkS.js",
+      "bytes": 38057,
+      "sha256": "0c0dc5e0c822c27e60420a5c1659683fda89398f1561e43608f9d829eafdc197"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/uiMode.CyMfwkXJ.css",
+      "bytes": 54590,
+      "sha256": "fb403cf0b07007bc1d771e29737f7408924da300e2fab8b289a3ef2e8fc08d7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/uiMode.html",
+      "bytes": 727,
+      "sha256": "c6e92923ea7f2b617db3a2128ac8889c6c1461a77764651588e0111b729c3a3d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/xtermModule.kHJ-D0s7.css",
+      "bytes": 2853,
+      "sha256": "0dd60056134e6a2994a86b59a1e9789b9f04e92924da109aef8c923acaf08ce5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/assets/codeMirrorModule-BbkfBe3n.js",
+      "bytes": 307393,
+      "sha256": "274b964242426bf4e1c662a84f6345d8a99f67821caa508fb12c52e2d1dfd48c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/assets/defaultSettingsView-Ds6CBOo0.js",
+      "bytes": 654294,
+      "sha256": "0b48f13034cfa075338cc0839f212297d22cadab9219d9699d161d2b18c79019"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/html-report/trace/assets/urlMatch-L3liM589.js",
+      "bytes": 2510,
+      "sha256": "1bc6321e32d11c31a452bc75896f0b344e6153321854d9f1658818be7f845c16"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/.last-run.json",
+      "bytes": 3869,
+      "sha256": "8dc97600e0c9e3646f72ec76740605b6abbb419fdb3bc546ff3d6c7f5f0296b1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-chromium/error-context.md",
+      "bytes": 1376,
+      "sha256": "4898604855f7bb8865d116bea620475df25f534ce1fb40851405bf8cba7a7a7f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-chromium/trace.zip",
+      "bytes": 2404,
+      "sha256": "2e679cb5066658d44192d34c69196a5badfa04d4e63f5b7fe860b9b00e318d3f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-firefox/error-context.md",
+      "bytes": 1326,
+      "sha256": "46b47741de9cd2c7fb5df8d084b0aebc0598b9296d875b369e8d252d46eb1756"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-firefox/trace.zip",
+      "bytes": 2373,
+      "sha256": "b03eff0de5425ace527ef46143957cde1dbf8bcb97cef13372b55409a2e6c58a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-msedge/login-success.png",
+      "bytes": 140476,
+      "sha256": "2461f44adeb45ec9e638261415ff25c2f36e5c860dc24a3fb7fc69cacc0ad446"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-msedge/attachments/login-success-e0369b475e656fb853af76eb108e227acafdb248.png",
+      "bytes": 140476,
+      "sha256": "2461f44adeb45ec9e638261415ff25c2f36e5c860dc24a3fb7fc69cacc0ad446"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-webkit/error-context.md",
+      "bytes": 1320,
+      "sha256": "17d6cf1c8edaa0d5764600c38f58b2d0f67baf07b2aae731a35d05e88f76fd1f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-webkit/trace.zip",
+      "bytes": 2382,
+      "sha256": "7a6f304a170cc22990c3acc8c98fcb05e7bb492efc563fc0cfbdd54b395b577a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium/error-context.md",
+      "bytes": 1391,
+      "sha256": "5cff0010a9612461acc25f6a272850154c28317c6219ecee8370b2947c1cc94f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-chromium/trace.zip",
+      "bytes": 2414,
+      "sha256": "df24a759ec0e6193ab869e46a0019be1af09f4f2137d790129497aae20905d20"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox/error-context.md",
+      "bytes": 1341,
+      "sha256": "cc68e105d076b11361a1127493c7bb50aab132c1db34a9af81bd2c6075f48963"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-firefox/trace.zip",
+      "bytes": 2385,
+      "sha256": "4ab767839e2097d5b7694555a23eff3b3c5c633e67f16e766b413ec8d3131e72"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge/login-invalid.png",
+      "bytes": 37945,
+      "sha256": "6c11386031684c8a7708a16251dcc8f84b5ef2cb7bf48f06acaecde1d71c3570"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge/attachments/login-invalid-ce89cd2f2f3de9c659799dcdf372f76fc5db9279.png",
+      "bytes": 37945,
+      "sha256": "6c11386031684c8a7708a16251dcc8f84b5ef2cb7bf48f06acaecde1d71c3570"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit/error-context.md",
+      "bytes": 1335,
+      "sha256": "bce81bb48f083af80559c5e55900f79e55462a5557f198f3b79c14db8db15eb8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A02-wrong--235c6-rror-without-authentication-webkit/trace.zip",
+      "bytes": 2386,
+      "sha256": "35c4a9abc3e4ad702695d31466f10f115571703161e703ff8ec6e13120d33668"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium/error-context.md",
+      "bytes": 1397,
+      "sha256": "4c8aaaab899cea1e066b6043b312d9e97d03e607f23b5cee78db171df1962b71"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-chromium/trace.zip",
+      "bytes": 2435,
+      "sha256": "9e4b69c42850aaec402bde9fe6d1a0e7ea548b85a46408a1e9b4023f16babcbe"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox/error-context.md",
+      "bytes": 1347,
+      "sha256": "35e99b51a00462a6cb6052eaa9d1f4ae908f2ba4f87ab72416f8e6820e7173a7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-firefox/trace.zip",
+      "bytes": 2391,
+      "sha256": "fb7f4f9468b3162e70de47025ca5e88d4db41bc07539e0131731916f6f39daef"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge/registration-success.png",
+      "bytes": 137119,
+      "sha256": "fbfab8d1a70f4967b02ea517242e05d5e9b1e99a8e4c35a0521be898cb2bc3da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge/attachments/registration-success-16f10f77637754da0e468ea6f869d1469d1edaf1.png",
+      "bytes": 137119,
+      "sha256": "fbfab8d1a70f4967b02ea517242e05d5e9b1e99a8e4c35a0521be898cb2bc3da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit/error-context.md",
+      "bytes": 1341,
+      "sha256": "258468b13c3b6943659b411109cceb1b2bfdfc5b8317f71a1177ee7e0556042d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-webkit/trace.zip",
+      "bytes": 2389,
+      "sha256": "aaba64d429e521a7eff7cafcb97d2fc3237abdc41811c516488f5abeec3f454c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-chromium/error-context.md",
+      "bytes": 1373,
+      "sha256": "f5169488698d43db2b9e2c31abb40efe89caa35578a94d1f7df5850068e03891"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-chromium/trace.zip",
+      "bytes": 2411,
+      "sha256": "de9c1032feb66ff8bd3ef7d4faea19a90dfb233570020be5d4de21e7bd0f4f80"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-firefox/error-context.md",
+      "bytes": 1323,
+      "sha256": "135cd62f70ab5e7968c2064534eb3fdc58de501f6b69722c35e6f36044e1b302"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-firefox/trace.zip",
+      "bytes": 2388,
+      "sha256": "13d78167a91749dd43aacd0aefb5ccc1a5947338941d23ced9f7953ae155c3ec"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-msedge/registration-duplicate.png",
+      "bytes": 37679,
+      "sha256": "3278d647d3094a40f8788db888fae751c518adb389e3bd5f1961a2a69cedb21f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-msedge/attachments/registration-duplicate-2df896565355bf156fb675c1d55ac522a15aa2ae.png",
+      "bytes": 37679,
+      "sha256": "3278d647d3094a40f8788db888fae751c518adb389e3bd5f1961a2a69cedb21f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-webkit/error-context.md",
+      "bytes": 1317,
+      "sha256": "82f59b6a65821d67b38fcbd11daf966c175ca2325978456a4f74226cb25e9711"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A04-duplicate-registration-is-rejected-webkit/trace.zip",
+      "bytes": 2374,
+      "sha256": "0337aaf796cdfab05cad743a78cee719a9c209002d170d9653c81f32e1f97501"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium/error-context.md",
+      "bytes": 1386,
+      "sha256": "a688a7ce46142a69f1bb8f5ba8bce7a9c512bea116f870065743db9ffd592e6b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-chromium/trace.zip",
+      "bytes": 2420,
+      "sha256": "74a984ce53ed8f2cf146249b90f8625bc2c074d5d839ac21a4c4a4d96a490248"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox/error-context.md",
+      "bytes": 1336,
+      "sha256": "384ffbd32949406e2c6342fdd3271994ef9f07ed2ee6e28f4f541b1ad149906d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-firefox/trace.zip",
+      "bytes": 2381,
+      "sha256": "e48ec47793eac7b362d858e6e9a4fc896fe67c7707ff2400702af8048efb2e7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge/validation-login-required.png",
+      "bytes": 41947,
+      "sha256": "f5f2fff6293e3ec0157e21cef3bd2f3b276e849688482611595fb06c7cadb363"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge/attachments/validation-login-required-a5e2e7f65d246b5c028d997990b238e32348b369.png",
+      "bytes": 41947,
+      "sha256": "f5f2fff6293e3ec0157e21cef3bd2f3b276e849688482611595fb06c7cadb363"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit/error-context.md",
+      "bytes": 1330,
+      "sha256": "8dda979685c2a8cd05f41d4cf6d9a45cce907623eed6c1f0fcb314982505aff5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A05-login--544ba-s-block-an-empty-submission-webkit/trace.zip",
+      "bytes": 2389,
+      "sha256": "d3779393ba063cdebeee2040e2cc697f1cbce64b5e9f97aeeb5d6652055708f4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium/error-context.md",
+      "bytes": 1385,
+      "sha256": "92a8d88607af0be3ceb4403ea6bc114d0550b1c367730e35bffb258b5d6b173b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-chromium/trace.zip",
+      "bytes": 2432,
+      "sha256": "ec61d6849cf5d1264ae51cecb76f1be40235625646a60c21548cbdbe93227f6a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox/error-context.md",
+      "bytes": 1335,
+      "sha256": "829aa9c1b0a58986b5fc5d6cf8bf4b84b597544935772619c7ba0446a4d33992"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-firefox/trace.zip",
+      "bytes": 2388,
+      "sha256": "b989b8d66afd42c5415c81571484224a473fe4edf8d8a720dc4316c8bd1dd90a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge/validation-registration-required.png",
+      "bytes": 41361,
+      "sha256": "25be57e3399e9b934dc8f4c034dd5efefcd3330d1450a0d50aa9f171b1b4e9ec"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge/attachments/validation-registration-required-9df2dfc292a5089735577ca823450342b0ba46b2.png",
+      "bytes": 41361,
+      "sha256": "25be57e3399e9b934dc8f4c034dd5efefcd3330d1450a0d50aa9f171b1b4e9ec"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit/error-context.md",
+      "bytes": 1329,
+      "sha256": "f435ebef87c87de3d15f7780e979f90ee2682e827b6650f38d80c45fb9431d6f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A06-regist-70359-res-name-email-and-password-webkit/trace.zip",
+      "bytes": 2377,
+      "sha256": "5389cdb64dcca9801df8ae035e0ded5d81f6bffb79a43f4bdd7fcabdaefc530c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium/error-context.md",
+      "bytes": 1394,
+      "sha256": "7a111818f3fae49539ca73fbe6e10118b09410b803d3712a01cc274469bd8829"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-chromium/trace.zip",
+      "bytes": 2425,
+      "sha256": "79e3039eb464e97ceba96de89f41df965d4ace923e5aa12da76e13406271d553"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox/error-context.md",
+      "bytes": 1344,
+      "sha256": "637a02b55c7271ad94aa2f7b25e5ef9a3e07cdd0be7b0659ab705c031c02fcb6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-firefox/trace.zip",
+      "bytes": 2384,
+      "sha256": "9a812bd6a571cb1cd146f1e5a1ab0363109f5261059085101a1e2672a4c777ea"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge/validation-email-format.png",
+      "bytes": 43191,
+      "sha256": "7c61881f7af1d2e7c12018a442446275c65a2e0d82519edcd9c90bee7fd2e54f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge/attachments/validation-email-format-9bb90b5674b7c1d4a5a3f1a873b2e617098fc026.png",
+      "bytes": 43191,
+      "sha256": "7c61881f7af1d2e7c12018a442446275c65a2e0d82519edcd9c90bee7fd2e54f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit/error-context.md",
+      "bytes": 1338,
+      "sha256": "56b289d439602fcb8fe84a541566bc1c2849e5c1b2f57777ef221269815d9b97"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-webkit/trace.zip",
+      "bytes": 2386,
+      "sha256": "44ea7b2d3f738e164902c202b40b1aea89636c1e2f5e1edfed8a4bb944648c04"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium/error-context.md",
+      "bytes": 1385,
+      "sha256": "8e8186f81136eefb5831a7b0e1e821f6f907ba4613972fad1c7643284e81199a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-chromium/trace.zip",
+      "bytes": 2412,
+      "sha256": "8524afd89222a0904d9e87fa2fd1aa296f6be13dee90d12bb34380646a2c68ca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox/error-context.md",
+      "bytes": 1335,
+      "sha256": "eba44a0c86b6f388933a6bef3a20f704c3d9beda2b8ae0c892619034239bf6b5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-firefox/trace.zip",
+      "bytes": 2384,
+      "sha256": "2fc33ae8f866a6150d9b4a71b601f09e98a0a1f26a57e64b2ebb88b4ee6745cc"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge/validation-whitespace-name.png",
+      "bytes": 35538,
+      "sha256": "74a7e5272da2bd9313c00cb93987872f5349dbbc7dcfc0c03ceee82456180b16"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge/attachments/validation-whitespace-name-babd799193f1ccde887be64dd0ae14bb34e763df.png",
+      "bytes": 35538,
+      "sha256": "74a7e5272da2bd9313c00cb93987872f5349dbbc7dcfc0c03ceee82456180b16"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit/error-context.md",
+      "bytes": 1329,
+      "sha256": "6c1ac3c53829533a9cfb34ebc60f6623a9821fb28273f0ff1dd29f4b1dd23a28"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-webkit/trace.zip",
+      "bytes": 2382,
+      "sha256": "3b047e54d35c3f18bf8a0fde0f518ae2dffc022159d1e236c8e50b154f23ed90"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium/error-context.md",
+      "bytes": 1380,
+      "sha256": "c4d4f0d21e4ea83245a79c966c809574f8c398877e8826079901ded071c60e9c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-chromium/trace.zip",
+      "bytes": 2401,
+      "sha256": "8b90166a9c0309f88aa6b13cb949f27c267165faa936262beca1f5e14dfc83be"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox/error-context.md",
+      "bytes": 1330,
+      "sha256": "ddfd54a938e7a6054c7cfc521cdbec9a5a01dd19c178d0cea512af464926313d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-firefox/trace.zip",
+      "bytes": 2378,
+      "sha256": "c0b9b927574b86608bfbf6c272b3e7b30ed6ec5dbf664779e44618c09830886a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge/validation-short-password.png",
+      "bytes": 37399,
+      "sha256": "43b0195bb8de045c86397b143d8d1d3a28d424045efaf8f662999e687b3435f2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge/attachments/validation-short-password-670f8bcb97576897d6f2ae26b6a5e7cde1020275.png",
+      "bytes": 37399,
+      "sha256": "43b0195bb8de045c86397b143d8d1d3a28d424045efaf8f662999e687b3435f2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit/error-context.md",
+      "bytes": 1324,
+      "sha256": "b8c2f630825752b44715006db6ecb54e52f79c6686f26991d211346051ea2e5f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-webkit/trace.zip",
+      "bytes": 2375,
+      "sha256": "47f1118ef93ffb5f563d3945a9d7221c20c369aa2dc7f657dd8ab643489e8b86"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium/error-context.md",
+      "bytes": 1397,
+      "sha256": "d9435af058ccf6e2e1cfc08eb5e8684275288a2a69a2e2b5c5e9eb97eaad492e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-chromium/trace.zip",
+      "bytes": 2433,
+      "sha256": "9d97c8ab810b4389cc530280777e2adce402cf37624b992995a54b14cae6c982"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox/error-context.md",
+      "bytes": 1347,
+      "sha256": "21355dc8d3d07ee369fb97aa5da45d168711eab2ec34b413e4f307ef9f6991e6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-firefox/trace.zip",
+      "bytes": 2380,
+      "sha256": "c4d9e46353a99c361e6b70676fcf7718f2576f7e0171e966efc11c1653484013"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge/registration-normalized.png",
+      "bytes": 145187,
+      "sha256": "5819ab364287103bccf46beb6a21106efcbac3109570008d41715f329c4d1036"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge/attachments/registration-normalized-8acc3fe8aca1c8dcad6aa839021c86e2caa88cf3.png",
+      "bytes": 145187,
+      "sha256": "5819ab364287103bccf46beb6a21106efcbac3109570008d41715f329c4d1036"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit/error-context.md",
+      "bytes": 1341,
+      "sha256": "c5910caf228803ba4b0e884166768b5eee7eda548ff67975d95e5cfd1e58f30f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-webkit/trace.zip",
+      "bytes": 2378,
+      "sha256": "bda7d3d278fc3ad77b2a4d56ec08c8a51eb885710d8431ac32b00e415eb9ee82"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-chromium/error-context.md",
+      "bytes": 1379,
+      "sha256": "a0898c09a8764b448a92430ffccd61ecd11301860c047e5f7437485bad288e3a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-chromium/trace.zip",
+      "bytes": 2412,
+      "sha256": "9bea9547a8470a09799113a99d9dfe6dbd5f4bbdb7d0f7d823bc2e29f70d2b2f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-firefox/error-context.md",
+      "bytes": 1329,
+      "sha256": "158ea01a6d2cfa29cba0f58f3586b9d883f7e5d72da5d84a7adc2cd5da4531e0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-firefox/trace.zip",
+      "bytes": 2373,
+      "sha256": "f8b021dfcfa397bd10fab9692b0a73a00c499e1e7b8702c6eaf0aad46ee43572"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-msedge/login-logout.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-msedge/attachments/login-logout-c124aa57ad90bdfcde09a88289a387435218ecc1.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-webkit/error-context.md",
+      "bytes": 1323,
+      "sha256": "73b6fdd302befad7410823ccf946905f4e5540caf550d6538027cc893d773573"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-A11-logout-removes-the-session-after-reload-webkit/trace.zip",
+      "bytes": 2368,
+      "sha256": "222e1b399e4cf474f6c6599b1763160ab5fa5d87b2922e548fbfcd0643962c12"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium/error-context.md",
+      "bytes": 1390,
+      "sha256": "87ac91680b1e820c98029fe3578ab900c39cecc92533debedbe7bb78e2c5ed7f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-chromium/trace.zip",
+      "bytes": 2428,
+      "sha256": "5f6b8024d6c4f2a9c1f94ddba84c8322e7628b6bd84e4fe45ad6384e912a0942"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox/error-context.md",
+      "bytes": 1340,
+      "sha256": "b3734d42bafae3d55552a555874f554158d86979728063796438f38d39be44c5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-firefox/trace.zip",
+      "bytes": 2387,
+      "sha256": "56ea15ab451c9f93c02d725cdeb6102a6ec924c484717e6815cf46bb38c1ebc0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/navigation-main.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/attachments/navigation-main-0cd0ebb0f379788a2719bad26b99f7cb619dffcb.png",
+      "bytes": 135988,
+      "sha256": "08694e2c856f8f01d72eeaf227cd34f1562699181aa5462514fc073a4887e38d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit/error-context.md",
+      "bytes": 1334,
+      "sha256": "61848742b856d65b5aba330be58963a61894300f0ea896ef60fb0b7394ff3181"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-webkit/trace.zip",
+      "bytes": 2376,
+      "sha256": "9fbe435dce1b708a40aa37a502e4223699f622cd7d105e82e5336ed7bb1299aa"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium/error-context.md",
+      "bytes": 1389,
+      "sha256": "f4631bc8d1e654884559f395d339d8c35594798ee7d78356df8dcb2a30d9e0f8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-chromium/trace.zip",
+      "bytes": 2420,
+      "sha256": "08d576d470cb93e871786bf7df349743416c9e02c07d66d315cf79b8e7724175"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox/error-context.md",
+      "bytes": 1339,
+      "sha256": "eab28b5d150613f6f7cce87040fee134248694cd137e1210f3cb114e1a22a3e7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-firefox/trace.zip",
+      "bytes": 2377,
+      "sha256": "2f755f567dc899a22bc4565615b64250c88c53c95cf2d05f33801776ce0ea199"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/navigation-history.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/attachments/navigation-history-c3a9fd44edc0845ddeefcf28994ba070f497e188.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit/error-context.md",
+      "bytes": 1333,
+      "sha256": "2bf67d7be2d528054e703b4716f49cacb13881c88ee66245f03c9b9a29416bd8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-webkit/trace.zip",
+      "bytes": 2372,
+      "sha256": "1904fa32e07cc3d2ff991b381f04f1b5b9cb0241add018a2ae125e39039e9fb5"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium/error-context.md",
+      "bytes": 1391,
+      "sha256": "c0acc7b9770199e59735fed31d94a9df96d8926a34749b36cef0cf11f4776414"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-chromium/trace.zip",
+      "bytes": 2420,
+      "sha256": "667abde85e42976302462f017b5a9707e627e3d2083c3aa3df84fb23fb3f5a5f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox/error-context.md",
+      "bytes": 1341,
+      "sha256": "3a2b8bf9069fc7fc76218326e69b2f211f0fda20d47343399c9d9969da6be780"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-firefox/trace.zip",
+      "bytes": 2381,
+      "sha256": "3ca6b6d0c691dddfe50f2f6af4e3bc214613a6eea9c064b9b45cdcdf038c867b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge/search-existing.png",
+      "bytes": 63375,
+      "sha256": "c75a278a1aa87b63a0ee6ea10b95b2d375baee6039111378c0a17c141b3c6b0e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge/attachments/search-existing-bbb6e56201212bf8d716daca499b9d976c7bc8e7.png",
+      "bytes": 63375,
+      "sha256": "c75a278a1aa87b63a0ee6ea10b95b2d375baee6039111378c0a17c141b3c6b0e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit/error-context.md",
+      "bytes": 1335,
+      "sha256": "2c21c382c63794f8e459069c88be2a2c22d75a85a03637b2b888d4a137beec21"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-webkit/trace.zip",
+      "bytes": 2372,
+      "sha256": "1fd2d32f4fc9a3119a0422ed765ef995ebce72a1bda10de2e5ae485a7a138035"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium/error-context.md",
+      "bytes": 1381,
+      "sha256": "3d2b039207a862fac7d507ecdb3266961e96baeda93656f0f4ade00cf8845df9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-chromium/trace.zip",
+      "bytes": 2416,
+      "sha256": "5c0b8e9817c6637875bd87b6f3366a7cdc95ac91946c863c14824a9e45f94a81"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox/error-context.md",
+      "bytes": 1331,
+      "sha256": "78a0af7607947821c354ea716d9a136757c6b1e08910addf69fddf4c9f683289"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-firefox/trace.zip",
+      "bytes": 2376,
+      "sha256": "24275bd08ab53b8ffb041526cd08c2c38df1bd9a56153adf2a5f8fa0ba65eab8"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge/search-missing.png",
+      "bytes": 55289,
+      "sha256": "8422397cb80b12bac02532c0d1d792e44efe8455e3baca956a871f6d6bc050ca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge/attachments/search-missing-ad084972126de505ba0e11a4e690ca40e4f372eb.png",
+      "bytes": 55289,
+      "sha256": "8422397cb80b12bac02532c0d1d792e44efe8455e3baca956a871f6d6bc050ca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit/error-context.md",
+      "bytes": 1325,
+      "sha256": "592126cd3db2cd7448009087f8e55076a41fe89b88320bf2d7c40882a6bcae69"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-webkit/trace.zip",
+      "bytes": 2370,
+      "sha256": "cc706f93bc31280518ce4c925993010d76a20355e4de3a9af3d33d9333ffc8cd"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-chromium/error-context.md",
+      "bytes": 1376,
+      "sha256": "eff1e9c9b11119a35b37b026ba68966657744fd7823fea774adb0663a34389f7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-chromium/trace.zip",
+      "bytes": 2398,
+      "sha256": "4e7243d32d39e48dbf0465099dff0e4de892eec8f39aacbbd55f47dbe7290b67"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-firefox/error-context.md",
+      "bytes": 1326,
+      "sha256": "5cf32f8e50222e889c84e6a213e793b3655a9261086723dea5b70247701d5b72"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-firefox/trace.zip",
+      "bytes": 2375,
+      "sha256": "0b5ba695adae762d58e35eeffe22741e4b60f4bbf3cd81536f96af524fe18714"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-msedge/search-cleared.png",
+      "bytes": 107345,
+      "sha256": "89cc9fc8a1a98b3aefe415e2feda5070a5e8e2c18d69dccb0abc1f821e79de61"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-msedge/attachments/search-cleared-78b01bc65d79d8b8d244ec893e01eee02a78a2ec.png",
+      "bytes": 107345,
+      "sha256": "89cc9fc8a1a98b3aefe415e2feda5070a5e8e2c18d69dccb0abc1f821e79de61"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-webkit/error-context.md",
+      "bytes": 1320,
+      "sha256": "c3cd2882a2ebce695f06a78e5fad6ab2bbc680c565ef3fdf1e288a16cacde06d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S03-clearing-search-restores-the-catalog-webkit/trace.zip",
+      "bytes": 2368,
+      "sha256": "daec9bee043995ba67bfafafedd423269eaaac0f65a41ee820719eb49683cb94"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium/error-context.md",
+      "bytes": 1376,
+      "sha256": "f73a09138a1cf199c00f427ea0b55fd1e17ae2441fb651ed32122eee8c79f221"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-chromium/trace.zip",
+      "bytes": 2395,
+      "sha256": "aaedd264421b2d8daf38d2739e07a64edcb3a1fa691ccf04cf3646d2277361c6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox/error-context.md",
+      "bytes": 1326,
+      "sha256": "009af856f0c16f9df8fe21713364975aaf23b33e47a6f2ec1548fb2000fad19d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-firefox/trace.zip",
+      "bytes": 2375,
+      "sha256": "d8cbbe5b973242b6c58f124b00263a5fc578f6dc6e9305fb9bc831acaceae1c2"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge/validation-search-escaping.png",
+      "bytes": 55932,
+      "sha256": "c74831014c78accc73fb4bc7be6fd1d9555c6b6b78a5c2ff994b327428371fda"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge/attachments/validation-search-escaping-ebd905dd73ac3cf9e00c5586c594040788740930.png",
+      "bytes": 55932,
+      "sha256": "c74831014c78accc73fb4bc7be6fd1d9555c6b6b78a5c2ff994b327428371fda"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit/error-context.md",
+      "bytes": 1320,
+      "sha256": "9a5047c12b4c81f492d71a036367fc22ed37e6383d3e05071287cfd64b6882c9"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/auth-search-L10-S04-markup-in-search-is-rendered-as-text-webkit/trace.zip",
+      "bytes": 2368,
+      "sha256": "9cffbd891f82959777634bcc6603cc612b912b4a2aff1b3f6774955de0859acc"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium/error-context.md",
+      "bytes": 1397,
+      "sha256": "85cb03b2449b87c4d9593348d83d01c22bdb767063943f2d420b8939386061bb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-chromium/trace.zip",
+      "bytes": 2424,
+      "sha256": "7616c111ee6bf61401cde5229238ca01eb33193ba01acd188f14cc97132fd9cf"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox/error-context.md",
+      "bytes": 1347,
+      "sha256": "3b45dc4110b6ed9074d67647d1f3603b431e5d213e1a49f25575fbe375df7119"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-firefox/trace.zip",
+      "bytes": 2381,
+      "sha256": "f6eb92ce9e55f2bb3d2c1bc494ea0056e13f24da45c71d3150b2904c0ddfa053"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge/checkout-success.png",
+      "bytes": 58534,
+      "sha256": "d48c07ad0213de0ebc112391c11d293e8fe817dc5c013eb278d3ef8b464be581"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge/attachments/checkout-success-74e9c31d78bda6cb6d1273d08c443931af667ea9.png",
+      "bytes": 58534,
+      "sha256": "d48c07ad0213de0ebc112391c11d293e8fe817dc5c013eb278d3ef8b464be581"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit/error-context.md",
+      "bytes": 1341,
+      "sha256": "ef04a974db0147e33a6c860f65c26137e241386f4c0076c2b0ad5aa04acdb3ff"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-webkit/trace.zip",
+      "bytes": 2376,
+      "sha256": "491e6c8bc77ce8c8553715c7bb33db17a3ce9e124b3664d6b93cd71e6ca8333c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium/error-context.md",
+      "bytes": 1397,
+      "sha256": "ccec1ecf0f4212912526e53363b4d72e27d6f4f32f1e0edd9e896a95b5072d4f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-chromium/trace.zip",
+      "bytes": 2411,
+      "sha256": "76cd67e140bcd2bf11f0180147582ed115521142582970895beda829efd98bcb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox/error-context.md",
+      "bytes": 1347,
+      "sha256": "f9af9a7eefa7c033ccdf782961dfb3ec37bc75202291cd120b9ece6247d3c8c4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-firefox/trace.zip",
+      "bytes": 2398,
+      "sha256": "32d6cb3fd601c35698285a5e1598f3ba3ff5099b07ffe4669afbd6f5eefd0c18"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/checkout-declined.png",
+      "bytes": 75278,
+      "sha256": "d36ca5e74fd0bbb592f558f41620d9640ce17f5309e0a917de2135cd32c0d654"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/attachments/checkout-declined-b0a8bce0c278ab4bbfb07182ff9fc35146ecbb23.png",
+      "bytes": 75278,
+      "sha256": "d36ca5e74fd0bbb592f558f41620d9640ce17f5309e0a917de2135cd32c0d654"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit/error-context.md",
+      "bytes": 1341,
+      "sha256": "56ae4c634845301a16381d984d6a5033c9f1a5ea2d80158f1fed9553ffff2868"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-webkit/trace.zip",
+      "bytes": 2384,
+      "sha256": "60352119267022fce7b94f0af674c194a71bb8c469c12b812b49d6a96aa02edb"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium/error-context.md",
+      "bytes": 1396,
+      "sha256": "b43f89f61bb0b86ee738b287eb02996d705096a2bded2c47131cd94bc75636d4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-chromium/trace.zip",
+      "bytes": 2424,
+      "sha256": "a05f508078764d69603463fd0892196b553e52f11f838d949002a0efca1f57a0"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox/error-context.md",
+      "bytes": 1346,
+      "sha256": "540732d0d8fe15cb22d1a4a4269e984d0ae51a1bffcd97b598326565b198f289"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-firefox/trace.zip",
+      "bytes": 2394,
+      "sha256": "5dd84cf482fac46ff45385cb44e8cb67e8740d399792598a71d7ce5ebcd3951e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge/validation-price-range.png",
+      "bytes": 110857,
+      "sha256": "a97262bf54e0bce9c0d4dd8009fafd9ed08de043ede63f2c9975b2cd6f2b8d7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge/attachments/validation-price-range-bc82df6b2e45938f8028f96ab0de7b5afc16b762.png",
+      "bytes": 110857,
+      "sha256": "a97262bf54e0bce9c0d4dd8009fafd9ed08de043ede63f2c9975b2cd6f2b8d7b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit/error-context.md",
+      "bytes": 1340,
+      "sha256": "f4837d15cefa5c1adb4acff90001391b0d741f87af0214fa766a994738e26a1a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-webkit/trace.zip",
+      "bytes": 2386,
+      "sha256": "85b53fe4eec52886adfc680b24b5f0a9d71ce011c1bf3b459e54a13814075a68"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium/error-context.md",
+      "bytes": 1396,
+      "sha256": "70abdc72850d8a1eb141ec8809bfdb943cb773f52ac01e276b646d1ed440765b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-chromium/trace.zip",
+      "bytes": 2412,
+      "sha256": "ea510f049356664fa753f9faf435c00dc78ed38302ba644f340311e315471985"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox/error-context.md",
+      "bytes": 1346,
+      "sha256": "13fa22fdc47e0a1f067893ad22ae09f931b7e701bc018d8e924975cc493b875e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-firefox/trace.zip",
+      "bytes": 2410,
+      "sha256": "05d09cf1bb2d3ccbe5bafeee3a11917f6a34285c863b8f68fd22ff3cae951160"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/desktop-1024.png",
+      "bytes": 120178,
+      "sha256": "8efd6a39fbb63cac63ff6f236f24671782dd9423df39510e07b6e668be3c3cca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/responsive-registration-1024.png",
+      "bytes": 41715,
+      "sha256": "913e016c3b738b7b5577085da001aa3c6f6bc0102416a322866da9afa40bef33"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/attachments/desktop-1024-affffb76048571a435e9c9d76f46ec31269a7a3a.png",
+      "bytes": 120178,
+      "sha256": "8efd6a39fbb63cac63ff6f236f24671782dd9423df39510e07b6e668be3c3cca"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/attachments/responsive-registration-1024-5a06b35446374516e0c49c60f32cc22d0aa384b3.png",
+      "bytes": 41715,
+      "sha256": "913e016c3b738b7b5577085da001aa3c6f6bc0102416a322866da9afa40bef33"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit/error-context.md",
+      "bytes": 1340,
+      "sha256": "ae3f9046698d83daa2b62839b968834997846041fba7e42426eacbcc5b4dc971"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-webkit/trace.zip",
+      "bytes": 2396,
+      "sha256": "5ec99b6ecef49330e9e33ef076b3212c4ee054980be767ac019c42db0bd30781"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium/error-context.md",
+      "bytes": 1396,
+      "sha256": "5daa263a6b0e4c9b9aa5268ff4f1245ac40b6944d484c29b62b55023f01d3d46"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-chromium/trace.zip",
+      "bytes": 2422,
+      "sha256": "119038264e9ed9e371701e942ace661a824ef8d2fd33ede4a24915b95737e1e3"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox/error-context.md",
+      "bytes": 1346,
+      "sha256": "b6ecdb2c9b112d61b53f17a0ac75b8c2cb754b859f9521c8ea199b85e978b98c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-firefox/trace.zip",
+      "bytes": 2393,
+      "sha256": "fde01203eab243ed12acf76fcbfc0e48cbec202154d0a4ddb4d7410bdc31afa6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/desktop-1440.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/responsive-registration-1440.png",
+      "bytes": 43973,
+      "sha256": "88a2cec5100a03d0847a4d105c6c928acc91ce041d090ac47837d52857f24a3b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/desktop-1440-d8d5b2cb5f3742101887603aa91928e740c3d49e.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/responsive-registration-1440-911b7d1995d9393cda55aacb93c6ca715ace5a8f.png",
+      "bytes": 43973,
+      "sha256": "88a2cec5100a03d0847a4d105c6c928acc91ce041d090ac47837d52857f24a3b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit/error-context.md",
+      "bytes": 1340,
+      "sha256": "2d350078454c397c0075b0bf3be4f111f2484c5cc0953ef08eec1666d64be7d7"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-webkit/trace.zip",
+      "bytes": 2384,
+      "sha256": "2faa9f91da31732ee94c72d2b3a0a103ed9250b31bac22921e730228b874705c"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium/error-context.md",
+      "bytes": 1394,
+      "sha256": "7d454b716eecdae4d7c5b43a6bbcd934ee1dd8b1c56cf50741af924271b7549d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-chromium/trace.zip",
+      "bytes": 2432,
+      "sha256": "1ba2b2270f626bac31af8d2d721adf7bf9211d96232fe64f8c2e0af0a3abc87a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox/error-context.md",
+      "bytes": 1344,
+      "sha256": "e3a77707863dd1b073cf8c3e1401f87024947fb8414d60fc82494cc0b40dd65f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-firefox/trace.zip",
+      "bytes": 2393,
+      "sha256": "5c2d87dda6b303f1b12e3d5085cbbbb85f754dea63aa534968d3544f5fc6b29b"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/mobile-360.png",
+      "bytes": 66001,
+      "sha256": "03e375711d37da0ccb16445d91b2699741fb464d5973254ce3a3d9c985a202da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/responsive-registration-360.png",
+      "bytes": 33663,
+      "sha256": "ccc183fec57b5566df7d61e5232b43caac7cc4637f0664f6d55ee334087761d6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/mobile-360-525d6d7ed58dae23508e69291049006f545812b3.png",
+      "bytes": 66001,
+      "sha256": "03e375711d37da0ccb16445d91b2699741fb464d5973254ce3a3d9c985a202da"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/responsive-registration-360-2864f4e85222ed9c4be869cceae3fa7bdf7ab261.png",
+      "bytes": 33663,
+      "sha256": "ccc183fec57b5566df7d61e5232b43caac7cc4637f0664f6d55ee334087761d6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit/error-context.md",
+      "bytes": 1338,
+      "sha256": "ae9bc119ce8567616c1b4ca9f6b4bb6ed5e40fe677649201e8926e27429cff44"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-webkit/trace.zip",
+      "bytes": 2381,
+      "sha256": "720ef05ce438b52bef4a7e10d92c38288e83d139cfb8fe5ea38a42a81832343f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium/error-context.md",
+      "bytes": 1394,
+      "sha256": "7c6bf70b145db8221538ce9673a1affd82d75668f039669e72f53a2d94eb8c49"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-chromium/trace.zip",
+      "bytes": 2417,
+      "sha256": "1d0df6e6b89558bbe1dbe6f312fa64e4aec7d14454348d99acdebeb59750bd2f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox/error-context.md",
+      "bytes": 1344,
+      "sha256": "8aa4be6805924724f7f2bb1d8b53c33b485551cee652a0840aee7adaf16d7bd4"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-firefox/trace.zip",
+      "bytes": 2396,
+      "sha256": "ad669b60997694daa7c4493be9459868ae39769d3e7bc7de08706b94fef5c26a"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/mobile-390.png",
+      "bytes": 67170,
+      "sha256": "db0e4ed87d5e3792195fe479198de2ed9a3ab00c8dbbb3021336dc35e4287fae"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/responsive-registration-390.png",
+      "bytes": 34168,
+      "sha256": "4b2ca863fdc492f3203cd419da4cf9a2546ed2721e9c6ac92604a3701032008f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/attachments/mobile-390-20e70241171e89c2cc2aa7d27ae09877442e540c.png",
+      "bytes": 67170,
+      "sha256": "db0e4ed87d5e3792195fe479198de2ed9a3ab00c8dbbb3021336dc35e4287fae"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/attachments/responsive-registration-390-7c9b4e788c27a03a6a24f02f6bc4e37dd4f3656b.png",
+      "bytes": 34168,
+      "sha256": "4b2ca863fdc492f3203cd419da4cf9a2546ed2721e9c6ac92604a3701032008f"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit/error-context.md",
+      "bytes": 1338,
+      "sha256": "f3d2c5e54ed7dd4bf1ee33b81f488bba6021b15593a53bf708c5a254a5e8ad7e"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-webkit/trace.zip",
+      "bytes": 2383,
+      "sha256": "4df086674b5b1862015c3507387d61e46023b77ea7c10603ee6cb08564a2a4a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium/error-context.md",
+      "bytes": 1394,
+      "sha256": "0c75e655a9cfd93d8ae87a5a5bb2fb79cf10ada26586239f5ff8b477b170b557"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-chromium/trace.zip",
+      "bytes": 2431,
+      "sha256": "9eb86fea13357fbb55b4aa70347f456e70ad18967dc86ff6af2f3127dc3964a1"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox/error-context.md",
+      "bytes": 1344,
+      "sha256": "0fb48bc2cf05a9ac1c6ff71c3ed9109064e625e5ebc8137a2f0b79b8d0703758"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-firefox/trace.zip",
+      "bytes": 2385,
+      "sha256": "58576df0ea448ba283c030ac3340771fd46185db4105ea5a17958c8120661ba3"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/mobile-768.png",
+      "bytes": 103460,
+      "sha256": "0c90b22e928841d25153d0fcede8fffb09337d7836709f263b6d834e3acb3fad"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/responsive-registration-768.png",
+      "bytes": 37647,
+      "sha256": "31b16c0729d10dc019decf8cb4a7bf4cf829055ef24b25f496737eaf1d7ef950"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/attachments/mobile-768-2d203d9d02f868bef5810dc1bacbd6577a234f88.png",
+      "bytes": 103460,
+      "sha256": "0c90b22e928841d25153d0fcede8fffb09337d7836709f263b6d834e3acb3fad"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/attachments/responsive-registration-768-d4e8e1d9bb05f17cf1049ad7fa1333002980d882.png",
+      "bytes": 37647,
+      "sha256": "31b16c0729d10dc019decf8cb4a7bf4cf829055ef24b25f496737eaf1d7ef950"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit/error-context.md",
+      "bytes": 1338,
+      "sha256": "ac5f961abc932288992b4b135afa3afcd31ef170847849cb392f78f88f416730"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-webkit/trace.zip",
+      "bytes": 2390,
+      "sha256": "ed5bb83f74313c6bd2cdcdac1d2e4e5aeb68db86840eca55ba24b84a617f775d"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium/error-context.md",
+      "bytes": 1382,
+      "sha256": "1c5ad4200242112deba596d31e06e472bd879cbc3d4f63cd8ff5e4405b364673"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-chromium/trace.zip",
+      "bytes": 2418,
+      "sha256": "02ebd7f68683a651b75a1b5af961f48e210fd21020c97dcb37144a05846695d6"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox/error-context.md",
+      "bytes": 1332,
+      "sha256": "10a3d95df8c16341ce9103ff37de6e729eb37f6a72c8ec21b9bead9f728eb167"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-firefox/trace.zip",
+      "bytes": 2372,
+      "sha256": "f95960340a318f9278bf679c0f9a504a37d4352d47e626568e3990aa788bd068"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit/error-context.md",
+      "bytes": 1326,
+      "sha256": "ab960dca1475edd4c4162f348a6549762cb6f2c7a17dcf464cdcf0e1a43b9971"
+    },
+    {
+      "path": "lab10/runs/03-regression-all/test-results/storefront-guest-theme-wis-1f3d4-are-and-cart-survive-reload-webkit/trace.zip",
+      "bytes": 2372,
+      "sha256": "b750ca6385ab5d9dd29e58d8d64f2ed586317eeb36fee1a519e2235f4767d9fa"
+    },
+    {
+      "path": "lab10/runs/04-independence/results.json",
+      "bytes": 6341,
+      "sha256": "7ca3303034be37231e7706108265db5ed67706db8777a240d2c1141d912d480b"
+    },
+    {
+      "path": "lab10/runs/04-independence/results.xml",
+      "bytes": 1153,
+      "sha256": "ff9c9bf09347a4adb8e9100d4717aa65cc4cd7cf699b567419de4ee6e10e22a2"
+    },
+    {
+      "path": "lab10/runs/04-independence/databases/msedge-server.json",
+      "bytes": 232,
+      "sha256": "2b8c9053abefb4363749aed2a13b10cdf8448a3bda9bd619ec4d609e4ae65ea6"
+    },
+    {
+      "path": "lab10/runs/04-independence/html-report/index.html",
+      "bytes": 522831,
+      "sha256": "058d2da12c022c6d9d7a6caf6e150947daa96340bf2280ec951ad56a9b32ab32"
+    },
+    {
+      "path": "lab10/runs/04-independence/html-report/data/51801a7ba2848eb7a60b2e6caff9b1b81fd3f456.png",
+      "bytes": 75442,
+      "sha256": "888784f1038ef81c23425a4a93f0b9b30724503233ef77e6802f4e13c53e4bd3"
+    },
+    {
+      "path": "lab10/runs/04-independence/html-report/data/73f54d33d98f842a7751235671b72a4e276de41c.png",
+      "bytes": 75525,
+      "sha256": "458fbbfb881f291eee5b8b6ee2707bad3dbe455b3124ace5755fb02998d4ef5b"
+    },
+    {
+      "path": "lab10/runs/04-independence/test-results/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "lab10/runs/04-independence/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/checkout-declined.png",
+      "bytes": 75442,
+      "sha256": "888784f1038ef81c23425a4a93f0b9b30724503233ef77e6802f4e13c53e4bd3"
+    },
+    {
+      "path": "lab10/runs/04-independence/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge/attachments/checkout-declined-64843086d55f165f57b6dedeac903376e77ad7c4.png",
+      "bytes": 75442,
+      "sha256": "888784f1038ef81c23425a4a93f0b9b30724503233ef77e6802f4e13c53e4bd3"
+    },
+    {
+      "path": "lab10/runs/04-independence/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge-repeat1/checkout-declined.png",
+      "bytes": 75525,
+      "sha256": "458fbbfb881f291eee5b8b6ee2707bad3dbe455b3124ace5755fb02998d4ef5b"
+    },
+    {
+      "path": "lab10/runs/04-independence/test-results/checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge-repeat1/attachments/checkout-declined-c9d05416d26c2b7bae44e819cbe3a3a52cff532a.png",
+      "bytes": 75525,
+      "sha256": "458fbbfb881f291eee5b8b6ee2707bad3dbe455b3124ace5755fb02998d4ef5b"
+    },
+    {
+      "path": "lab10/screenshots/01-navigation-history-before.png",
+      "bytes": 5851,
+      "sha256": "99db2a93b06fa1bf617f5c495e02dcf6c0b76961108491217e2cf4fed8699d35"
+    },
+    {
+      "path": "lab10/screenshots/03-desktop-1440.png",
+      "bytes": 135948,
+      "sha256": "bdb3c78b47ad3d72b2d7e077a82843c3052b6f97a9e7333a1c24e2e4a1bf690a"
+    },
+    {
+      "path": "lab10/screenshots/03-login-success.png",
+      "bytes": 140476,
+      "sha256": "2461f44adeb45ec9e638261415ff25c2f36e5c860dc24a3fb7fc69cacc0ad446"
+    },
+    {
+      "path": "lab10/screenshots/03-mobile-360.png",
+      "bytes": 66001,
+      "sha256": "03e375711d37da0ccb16445d91b2699741fb464d5973254ce3a3d9c985a202da"
+    },
+    {
+      "path": "lab10/screenshots/03-navigation-history-after.png",
+      "bytes": 34059,
+      "sha256": "4eb0476fe5aaa63c835972c61a619e386c1b15e77e2e08c1c77d5923735225a1"
+    },
+    {
+      "path": "lab10/screenshots/03-registration-1440.png",
+      "bytes": 43973,
+      "sha256": "88a2cec5100a03d0847a4d105c6c928acc91ce041d090ac47837d52857f24a3b"
+    },
+    {
+      "path": "lab10/screenshots/03-registration-360.png",
+      "bytes": 33663,
+      "sha256": "ccc183fec57b5566df7d61e5232b43caac7cc4637f0664f6d55ee334087761d6"
+    },
+    {
+      "path": "lab10/screenshots/03-registration-success.png",
+      "bytes": 137119,
+      "sha256": "fbfab8d1a70f4967b02ea517242e05d5e9b1e99a8e4c35a0521be898cb2bc3da"
+    },
+    {
+      "path": "lab10/screenshots/03-search-existing.png",
+      "bytes": 63375,
+      "sha256": "c75a278a1aa87b63a0ee6ea10b95b2d375baee6039111378c0a17c141b3c6b0e"
+    },
+    {
+      "path": "lab10/screenshots/03-validation-email-format.png",
+      "bytes": 43191,
+      "sha256": "7c61881f7af1d2e7c12018a442446275c65a2e0d82519edcd9c90bee7fd2e54f"
+    },
+    {
+      "path": "lab10/source-before/db.js",
+      "bytes": 7242,
+      "sha256": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db"
+    },
+    {
+      "path": "lab10/source-before/manifest.json",
+      "bytes": 1820,
+      "sha256": "ea37ca3afc2021dbfbfa1b2c958b33407ab0b39b560b884dec562bac14a974f8"
+    },
+    {
+      "path": "lab10/source-before/package-lock.json",
+      "bytes": 189608,
+      "sha256": "195b3809925d9fb2e6c0b10827225cc109faaf8ddc858c0f6fecddcc49cf84a9"
+    },
+    {
+      "path": "lab10/source-before/package.json",
+      "bytes": 1442,
+      "sha256": "2054c44e96441452af9163b609ca08df0a4c00164da896371df03bd6407acd8b"
+    },
+    {
+      "path": "lab10/source-before/playwright.config.js",
+      "bytes": 755,
+      "sha256": "6f40ab92847b4b2031fe3035bc5df03f3a3c920937f90a482bb9f81846544635"
+    },
+    {
+      "path": "lab10/source-before/server.js",
+      "bytes": 20482,
+      "sha256": "3eb5946ac73f577ce579722d606146bce510b2db3e601bc07fbb64524b0d6392"
+    },
+    {
+      "path": "lab10/source-before/user-db-hashes-stopped.json",
+      "bytes": 490,
+      "sha256": "0860c2f3ae241717781bdd97adee25329ef097b22b67e583f58dc856b16b89c0"
+    },
+    {
+      "path": "lab10/source-before/utils.js",
+      "bytes": 2116,
+      "sha256": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6"
+    },
+    {
+      "path": "lab10/source-before/public/app.js",
+      "bytes": 48597,
+      "sha256": "77d6e4358060662f13c1bd302411de9a885ae4d9fe12181e807dfb8560457e48"
+    },
+    {
+      "path": "lab10/source-before/public/enhancements.js",
+      "bytes": 18762,
+      "sha256": "76f616857ced90a4ba517bc0ade9d01417629b433cf7a7a897be05e9c299e916"
+    },
+    {
+      "path": "lab10/source-before/public/redesign.css",
+      "bytes": 23931,
+      "sha256": "f7f430644c88e3ef4a594f2f7cc7aea9f2de926e1cea078aac9971c0cdcd9349"
+    },
+    {
+      "path": "lab10/source-before/tests/e2e/checkout.spec.js",
+      "bytes": 4409,
+      "sha256": "bf684d5502d820abdfd38aec479b6c44922eaece59aa5ed1b853e1e3fce30ce6"
+    },
+    {
+      "path": "lab10/source-before/tests/e2e/storefront.spec.js",
+      "bytes": 2270,
+      "sha256": "1209ef5a02bf35b41491a3b87de2d48ae3f327bcce62e6dc71f4774041c9d982"
+    },
+    {
+      "path": "lab10/tools/build_pdf.py",
+      "bytes": 28694,
+      "sha256": "8d7092eddbc444ad42e5d8d963bddc357fd8fdff2270db233d39af8e131379c7"
+    },
+    {
+      "path": "lab10/tools/global-teardown.cjs",
+      "bytes": 1287,
+      "sha256": "0f46023ea63f56217ba63b389588a9281ed71a636f37ad04265906b1c1fbb7d1"
+    },
+    {
+      "path": "lab10/tools/package_project.py",
+      "bytes": 3753,
+      "sha256": "9ad4580bb2c5b8186f08869b74eee54841fe6ab575c95487dec034b028383d43"
+    },
+    {
+      "path": "lab10/tools/render-report.cjs",
+      "bytes": 29035,
+      "sha256": "608758f6293a0a87476bf3c3d253050027898f204cfa0be63c80248db13d30c2"
+    },
+    {
+      "path": "lab10/tools/run-command.cjs",
+      "bytes": 2477,
+      "sha256": "194e6d4e9eda595ce47375a83c4bdc37c805d255fe83e8204cbe276803adfc4c"
+    },
+    {
+      "path": "lab10/tools/summarize.cjs",
+      "bytes": 34630,
+      "sha256": "bac3fcbe7147551a3beabf9dfbd98813bc3e379c4bde8d2af3b274c4b5257802"
+    },
+    {
+      "path": "lab10/tools/test-server.cjs",
+      "bytes": 676,
+      "sha256": "2c9c4d066e043f97f39b3de0adf733cc5fa50d1c706fa75b5b57791964e24718"
+    },
+    {
+      "path": "lab10/tools/verify-report.cjs",
+      "bytes": 2162,
+      "sha256": "18d05c894628f0c00630a2bf64ab8861e81eada631dc3863b7372e7f3cde07e4"
+    },
+    {
+      "path": "lab10/tools/verify_pdf.py",
+      "bytes": 2051,
+      "sha256": "2dc13e0453272da262938456d906cda312e037c88f5f88e158fa5e786f24de85"
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 48597,
+      "sha256": "77d6e4358060662f13c1bd302411de9a885ae4d9fe12181e807dfb8560457e48"
+    },
+    {
+      "path": "public/enhancements.js",
+      "bytes": 18782,
+      "sha256": "abe9924ffaea77311f522fc64d42ecf104ad99c04b0f22ab21001dfbf00e1c70"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 1215,
+      "sha256": "6cc8ff1a0a208f13527ebf5646c30c9fb959a41a6ba89106f2f9505567b30e2a"
+    },
+    {
+      "path": "public/init.js",
+      "bytes": 260,
+      "sha256": "94f3c50193182bcab62f7c8745668f6f0619b6a6eb8cadda793dab931791db1c"
+    },
+    {
+      "path": "public/redesign.css",
+      "bytes": 23931,
+      "sha256": "f7f430644c88e3ef4a594f2f7cc7aea9f2de926e1cea078aac9971c0cdcd9349"
+    },
+    {
+      "path": "public/styles.css",
+      "bytes": 10610,
+      "sha256": "923f27ceff1e94883ca67d82550d12b81b4c9a81427d8c1bb4dbedbaf7ed6406"
+    },
+    {
+      "path": "public/theme.js",
+      "bytes": 732,
+      "sha256": "21fdb5c25ac686d977cfb9aa4ace1652d1ed64e2d6f5ab544eb45eacecd29529"
+    },
+    {
+      "path": "public/assets/fallback.svg",
+      "bytes": 249,
+      "sha256": "66182cb9cee5a5fca18c2c580a54f32b23d416aa4af27eefa8ecf7a57c0a09bd"
+    },
+    {
+      "path": "public/assets/p001.svg",
+      "bytes": 797,
+      "sha256": "847a2082a69853fb40a7644cf1e79b5fa71ca138a6755e9fcbcdc81b074695a8"
+    },
+    {
+      "path": "public/assets/p002.svg",
+      "bytes": 778,
+      "sha256": "3ae174065dc5360b80c3ccb2c98abc2a80d34df86e9c6a8056cdb68c98e1daf8"
+    },
+    {
+      "path": "public/assets/p003.svg",
+      "bytes": 651,
+      "sha256": "4cfed2f00623ed443c5ee50c08bdaf0741f9ce494ceee69e74225bd006d172b4"
+    },
+    {
+      "path": "public/assets/p004.svg",
+      "bytes": 2556,
+      "sha256": "2a3f4b5b2ae303a81383f1dd43274e325e1787b9ffddb0156185cec43a6f026f"
+    },
+    {
+      "path": "public/assets/p005.svg",
+      "bytes": 599,
+      "sha256": "1eb820cc8e325cf866363dd0551428d3a5bef9a61b90f684396acb9439e84165"
+    },
+    {
+      "path": "public/assets/p006.svg",
+      "bytes": 635,
+      "sha256": "640590f9d512a65e416b37caad53d88cdad4e97c178e3acce8c1807026cfbfc3"
+    },
+    {
+      "path": "public/assets/p007.svg",
+      "bytes": 1041,
+      "sha256": "4c1649ca787b918ca34535444ac879ddb05f42ac6534f279bcd85a2ac4d6f4b7"
+    },
+    {
+      "path": "public/assets/p008.svg",
+      "bytes": 851,
+      "sha256": "da5a4533a7ad2edc2d0787096a4acfcdec561819f5c95d7553a43ef3a46a0a31"
+    },
+    {
+      "path": "public/assets/p009.svg",
+      "bytes": 718,
+      "sha256": "9fff4dc361c92016bfed4bedb1173796a507573ed3f02cece593d58d530ac4f7"
+    },
+    {
+      "path": "public/assets/p010.svg",
+      "bytes": 678,
+      "sha256": "993d020249344f230314a8be74fd189c3dce945e026d160671c11bcc356d649f"
+    },
+    {
+      "path": "public/assets/p011.svg",
+      "bytes": 695,
+      "sha256": "7884436709670b34651530e1fd545d6275450a3843b7261ae2943b6764c0bd18"
+    },
+    {
+      "path": "public/assets/p012.svg",
+      "bytes": 672,
+      "sha256": "7118ad9b51f5627b67778f504844b7b171e9cebab833d7de48c0f7be993f493d"
+    },
+    {
+      "path": "tests/acceptance/acceptance.test.js",
+      "bytes": 5823,
+      "sha256": "415535acc1d9b08bd816cc90576e38f16c44b91b9e06ae511171895210ff5c08"
+    },
+    {
+      "path": "tests/e2e/auth-search.spec.js",
+      "bytes": 12307,
+      "sha256": "595da089c327000c6e1d46c9e5385caf468fce6f880368c2d1c08c05acbffcc6"
+    },
+    {
+      "path": "tests/e2e/checkout.spec.js",
+      "bytes": 3133,
+      "sha256": "3f79e1c62b15e22a5cbc407a9b920e5a17467715bfb04c8860fbffb7993d4e6f"
+    },
+    {
+      "path": "tests/e2e/lab10-helpers.js",
+      "bytes": 3250,
+      "sha256": "34e3057952d7e197ca347b3a422e399c225688a9ba660610890fbfbd07eb8418"
+    },
+    {
+      "path": "tests/e2e/storefront.spec.js",
+      "bytes": 6644,
+      "sha256": "3f01426af99b4dee6e6d42bb0a8ab0f5b426a251fdbe2645ec85160c7df97584"
+    },
+    {
+      "path": "tests/e2e/validation-api.spec.js",
+      "bytes": 7516,
+      "sha256": "f43f8064cb165108690167b66436ae34217bc9df83270c5f59c6b45919799b48"
+    },
+    {
+      "path": "tests/integration/api.test.js",
+      "bytes": 8872,
+      "sha256": "33776b4b5fe52cb74c787147f61a1d99c328a775edcb750ab1d4cdf2c1883e22"
+    },
+    {
+      "path": "tests/integration/defects.test.js",
+      "bytes": 1914,
+      "sha256": "728ba06e5921d90b40ced8794f7856e27654abe479b596c682b0cd53770ba123"
+    },
+    {
+      "path": "tests/system/system.test.js",
+      "bytes": 6990,
+      "sha256": "3ffe82ac048911d67673853d3d14cad32a80f9fa4c27bc16b82cd326d397fad5"
+    },
+    {
+      "path": "tests/unit/storefront.test.js",
+      "bytes": 3804,
+      "sha256": "05e7887a030c9ca9941a80ec0d330b9104d4ebdf79a49f2fe50045e6eace7382"
+    },
+    {
+      "path": "tests/unit/utils.test.js",
+      "bytes": 4689,
+      "sha256": "240623c45a6c453bc955d036f8249c01a65b3945d7a207f4b6b79d01af4638b7"
+    }
+  ]
+}

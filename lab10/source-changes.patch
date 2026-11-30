@@ -1,0 +1,456 @@
+--- before/package.json
++++ after/package.json
+@@ -12,8 +12,10 @@
+     "test:acceptance": "jest tests/acceptance --runInBand",
+     "test:coverage": "jest --coverage --runInBand",
+     "test:system": "node tests/system/system.test.js",
+-    "test:e2e": "playwright test tests/e2e",
+-    "check": "node --check public/app.js && node --check public/enhancements.js && node --check public/init.js && node --check public/theme.js && node --check server.js && node --check db.js"
++    "test:e2e": "playwright test",
++    "check": "node --check public/app.js && node --check public/enhancements.js && node --check public/init.js && node --check public/theme.js && node --check server.js && node --check db.js",
++    "lab10:check": "node lab10/tools/run-command.cjs check check",
++    "lab10:report": "node lab10/tools/render-report.cjs"
+   },
+   "dependencies": {
+     "bcryptjs": "^2.4.3",
+@@ -40,6 +42,9 @@
+       "utils.js",
+       "server.js"
+     ],
+-    "coverageDirectory": "coverage"
++    "coverageDirectory": "coverage",
++    "modulePathIgnorePatterns": [
++      "<rootDir>/lab10/"
++    ]
+   }
+ }
+--- before/playwright.config.js
++++ after/playwright.config.js
+@@ -1,24 +1,53 @@
+-// playwright.config.js
+-// Запуск: npx playwright install   (один раз, скачивает браузеры)
+-//         npx playwright test
+-// Сам поднимет сервер (webServer) на порту 3100 с отдельной тестовой БД.
+-const { defineConfig } = require('@playwright/test');
++const { defineConfig, devices } = require('@playwright/test');
++const fs = require('node:fs');
++const path = require('node:path');
++
++const runId = process.env.LAB10_RUN_ID || new Date().toISOString().replace(/[:.]/g, '-');
++if (!/^[a-zA-Z0-9_-]+$/.test(runId)) throw new Error('Invalid LAB10_RUN_ID');
++process.env.LAB10_RUN_ID = runId;
++const runDir = path.join(__dirname, 'lab10', 'runs', runId);
++if (fs.existsSync(runDir) && process.env.LAB10_ACTIVE_RUN !== runId) throw new Error('Run directory exists; choose a new LAB10_RUN_ID to preserve evidence');
++process.env.LAB10_ACTIVE_RUN = runId;
++fs.mkdirSync(path.join(runDir, 'databases'), { recursive: true });
++process.env.PLAYWRIGHT_BROWSERS_PATH ||= path.join(__dirname, 'lab10', 'browser-cache');
++const definitions = [
++  { name: 'chromium', port: 3100, device: 'Desktop Chrome' },
++  { name: 'firefox', port: 3101, device: 'Desktop Firefox' },
++  { name: 'webkit', port: 3102, device: 'Desktop Safari' },
++  { name: 'api', port: 3103 }
++];
++if (process.env.LAB10_EDGE === '1') definitions.push({ name: 'msedge', port: 3104, device: 'Desktop Chrome', channel: 'msedge' });
++const selected = process.env.LAB10_PROJECTS?.split(',');
++const active = definitions.filter(item => !selected || selected.includes(item.name));
++if (!active.length) throw new Error('No matching LAB10_PROJECTS');
+ 
+ module.exports = defineConfig({
+-  testDir: './tests/e2e',
+-  timeout: 30000,
+-  fullyParallel: false,
+-  reporter: [['list']],
++  testDir: './tests/e2e', timeout: 30000, expect: { timeout: 7000 },
++  fullyParallel: false, workers: 1, retries: 0, forbidOnly: true,
++  globalTeardown: require.resolve('./lab10/tools/global-teardown.cjs'),
++  outputDir: path.join(runDir, 'test-results'),
++  reporter: [
++    ['list'],
++    ['html', { outputFolder: path.join(runDir, 'html-report'), open: 'never' }],
++    ['json', { outputFile: path.join(runDir, 'results.json') }],
++    ['junit', { outputFile: path.join(runDir, 'results.xml') }]
++  ],
+   use: {
+-    baseURL: 'http://localhost:3100',
+-    screenshot: 'only-on-failure',
+-    trace: 'retain-on-failure'
++    headless: true, viewport: { width: 1440, height: 900 }, locale: 'ru-RU',
++    timezoneId: 'Asia/Almaty', reducedMotion: 'reduce',
++    screenshot: 'only-on-failure', trace: 'retain-on-failure'
+   },
+-  webServer: {
+-    command: 'node server.js',
+-    port: 3100,
+-    env: { PORT: '3100', SHOPKZ_DB_PATH: './shopkz-e2e-test.db' },
+-    reuseExistingServer: false,
+-    timeout: 15000
+-  }
++  projects: active.map(({ name, port, device, channel }) => ({
++    name,
++    ...(name === 'api' ? { testMatch: '**/validation-api.spec.js' } : { testIgnore: '**/validation-api.spec.js' }),
++    use: { ...(device ? devices[device] : {}), viewport: { width: 1440, height: 900 }, ...(channel ? { channel } : {}), baseURL: 'http://localhost:' + port }
++  })),
++  webServer: active.map(({ name, port }) => ({
++    command: 'node lab10/tools/test-server.cjs', url: 'http://localhost:' + port + '/api/products',
++    env: {
++      PORT: String(port), SHOPKZ_DB_PATH: path.join(runDir, 'databases', name + '.db'),
++      SESSION_SECRET: 'lab10-isolated-' + runId + '-' + name
++    },
++    reuseExistingServer: false, timeout: 20000
++  }))
+ });
+--- before/server.js
++++ after/server.js
+@@ -117,11 +117,15 @@
+ 
+ app.post('/api/cart', requireAuth, (req, res) => {
+   const { productId, qty } = req.body;
++  const requestedQty = qty === undefined ? 1 : qty;
++  if (!Number.isSafeInteger(requestedQty) || requestedQty < 1) {
++    return res.status(400).json({ error: 'Количество должно быть положительным целым числом.' });
++  }
+   const p = db.prepare('SELECT * FROM products WHERE id=?').get(productId);
+   if (!p) return res.status(404).json({ error: 'Товар не найден.' });
+   if (p.stock <= 0) return res.status(400).json({ error: 'Товара нет в наличии.' });
+   const existing = db.prepare('SELECT * FROM carts WHERE user_email=? AND product_id=?').get(req.session.user.email, productId);
+-  const newQty = Math.min((existing ? existing.qty : 0) + (qty || 1), p.stock);
++  const newQty = Math.min((existing ? existing.qty : 0) + requestedQty, p.stock);
+   if (existing) db.prepare('UPDATE carts SET qty=? WHERE user_email=? AND product_id=?').run(newQty, req.session.user.email, productId);
+   else db.prepare('INSERT INTO carts (user_email,product_id,qty) VALUES (?,?,?)').run(req.session.user.email, productId, newQty);
+   res.json({ items: cartWithProducts(req.session.user.email) });
+@@ -129,8 +133,11 @@
+ 
+ app.put('/api/cart/:productId', requireAuth, (req, res) => {
+   const { qty } = req.body;
++  if (!Number.isSafeInteger(qty) || qty < 0) {
++    return res.status(400).json({ error: 'Количество должно быть целым неотрицательным числом.' });
++  }
+   const p = db.prepare('SELECT * FROM products WHERE id=?').get(req.params.productId);
+-  if (qty <= 0) {
++  if (qty === 0) {
+     db.prepare('DELETE FROM carts WHERE user_email=? AND product_id=?').run(req.session.user.email, req.params.productId);
+   } else {
+     const clamped = Math.min(qty, p ? p.stock : qty);
+@@ -176,8 +183,12 @@
+   const email = req.session.user.email;
+   const cart = cartWithProducts(email);
+   if (!cart.length) return res.status(400).json({ error: 'Корзина пуста.' });
++  if (cart.some(item => !Number.isSafeInteger(item.qty) || item.qty < 1)) {
++    return res.status(400).json({ error: 'В корзине некорректное количество товара. Обновите корзину.' });
++  }
+   if (!address || !address.trim()) return res.status(400).json({ error: 'Укажите адрес доставки.' });
+   if (!phone || !phone.trim()) return res.status(400).json({ error: 'Укажите номер телефона.' });
++  if (!['card', 'ewallet'].includes(payment)) return res.status(400).json({ error: 'Выберите поддерживаемый способ оплаты.' });
+ 
+   let discount = 0, promoUsed = null;
+   if (promoCode) {
+@@ -189,7 +200,14 @@
+   if (payment === 'card') {
+     const digits = (cardNumber || '').replace(/\D/g, '');
+     if (digits.length !== 16) return res.status(400).json({ error: 'Номер карты должен содержать 16 цифр.' });
+-    if (!/^\d{2}\/\d{2}$/.test(cardExpiry || '')) return res.status(400).json({ error: 'Введите срок действия в формате ММ/ГГ.' });
++    const expiry = /^(\d{2})\/(\d{2})$/.exec(cardExpiry || '');
++    if (!expiry) return res.status(400).json({ error: 'Введите срок действия в формате ММ/ГГ.' });
++    const expiryMonth = Number(expiry[1]), expiryYear = 2000 + Number(expiry[2]);
++    const now = new Date();
++    if (expiryMonth < 1 || expiryMonth > 12 || expiryYear < now.getFullYear() ||
++      (expiryYear === now.getFullYear() && expiryMonth < now.getMonth() + 1)) {
++      return res.status(400).json({ error: 'Некорректный или истёкший срок действия карты.' });
++    }
+     if (!/^\d{3}$/.test(cardCvv || '')) return res.status(400).json({ error: 'CVV должен содержать 3 цифры.' });
+     if (digits === '4000000000000002') return res.status(402).json({ error: 'Платёж отклонён банком-эмитентом. Проверьте данные карты или выберите другой способ оплаты.' });
+     if (!luhnOk(digits)) return res.status(400).json({ error: 'Некорректный номер карты.' });
+@@ -305,10 +323,15 @@
+ 
+ app.post('/api/admin/products', requireAdmin, (req, res) => {
+   const { name, category, price, stock, img, desc } = req.body;
+-  if (!name || !category || !price || price <= 0) return res.status(400).json({ error: 'Заполните название, категорию и корректную цену.' });
++  if (typeof name !== 'string' || !name.trim() || typeof category !== 'string' || !category.trim()) {
++    return res.status(400).json({ error: 'Заполните название и категорию товара.' });
++  }
++  if (!Number.isFinite(price) || price <= 0) return res.status(400).json({ error: 'Цена должна быть числом больше нуля.' });
++  const productStock = stock === undefined ? 0 : stock;
++  if (!Number.isSafeInteger(productStock) || productStock < 0) return res.status(400).json({ error: 'Остаток должен быть целым неотрицательным числом.' });
+   const id = genId('p');
+   db.prepare('INSERT INTO products (id,name,category,price,stock,img,desc) VALUES (?,?,?,?,?,?,?)')
+-    .run(id, name, category, price, stock || 0, img || `https://picsum.photos/seed/${id}/600/600`, desc || '');
++    .run(id, name, category, price, productStock, img || `https://picsum.photos/seed/${id}/600/600`, desc || '');
+   res.json({ ok: true, id });
+ });
+ 
+@@ -317,12 +340,12 @@
+   if (!db.prepare('SELECT id FROM products WHERE id=?').get(req.params.id)) return res.status(404).json({ error: 'Товар не найден.' });
+   // fix D-02: PUT не проверял входные данные (в отличие от POST) — цену/остаток можно было
+   // отправить отрицательными или пустыми напрямую через API, минуя проверки на клиенте.
+-  if (!name || !String(name).trim()) return res.status(400).json({ error: 'Введите название товара.' });
+-  if (!category || !String(category).trim()) return res.status(400).json({ error: 'Введите категорию.' });
+-  if (price === undefined || price === null || Number(price) <= 0) return res.status(400).json({ error: 'Цена должна быть больше нуля.' });
+-  if (stock === undefined || stock === null || Number(stock) < 0) return res.status(400).json({ error: 'Остаток не может быть отрицательным.' });
++  if (typeof name !== 'string' || !name.trim()) return res.status(400).json({ error: 'Введите название товара.' });
++  if (typeof category !== 'string' || !category.trim()) return res.status(400).json({ error: 'Введите категорию.' });
++  if (!Number.isFinite(price) || price <= 0) return res.status(400).json({ error: 'Цена должна быть числом больше нуля.' });
++  if (!Number.isSafeInteger(stock) || stock < 0) return res.status(400).json({ error: 'Остаток должен быть целым неотрицательным числом.' });
+   db.prepare('UPDATE products SET name=?,category=?,price=?,stock=?,img=?,desc=? WHERE id=?')
+-    .run(name, category, Number(price), Number(stock), img, desc, req.params.id);
++    .run(name, category, price, stock, img, desc, req.params.id);
+   res.json({ ok: true });
+ });
+ 
+--- before/public/enhancements.js
++++ after/public/enhancements.js
+@@ -11,8 +11,8 @@
+ function safeImage(url){try{const u=new URL(url,location.origin);return ['http:','https:'].includes(u.protocol)?u.href:'/assets/fallback.svg';}catch(_){return '/assets/fallback.svg';}}
+ const formatTenge=new Intl.NumberFormat('ru-KZ',{maximumFractionDigits:0});
+ money=n=>formatTenge.format(Number(n)||0)+' ₸';
+-function syncUrl(){const q=new URLSearchParams();if(state.route==='home'){for(const [k,v] of [['q',state.search],['category',state.category==='Все'?'':state.category],['sort',state.sort==='default'?'':state.sort],['min',state.minPrice],['max',state.maxPrice],['stock',state.onlyStock?'1':'']])if(v!=='')q.set(k,v);}else for(const [k,v] of Object.entries(state.params))q.set(k,v);history.replaceState(null,'','#'+state.route+(q.size?'?'+q:''));}
+-function loadUrl(){const [route,qs='']=location.hash.slice(1).split('?');if(!route)return;state.route=['home','product','cart','checkout','order-confirm','orders','wishlist','compare','profile','auth','admin'].includes(route)?route:'home';const q=new URLSearchParams(qs);state.params=Object.fromEntries(q);if(state.route==='home'){state.search=q.get('q')||'';state.category=q.get('category')||'Все';state.sort=q.get('sort')||'default';state.minPrice=/^\d+$/.test(q.get('min'))?q.get('min'):'';state.maxPrice=/^\d+$/.test(q.get('max'))?q.get('max'):'';state.onlyStock=q.get('stock')==='1';}}
++function syncUrl(){const q=new URLSearchParams();if(state.route==='home'){for(const [k,v] of [['q',state.search],['category',state.category==='Все'?'':state.category],['sort',state.sort==='default'?'':state.sort],['min',state.minPrice],['max',state.maxPrice],['stock',state.onlyStock?'1':'']])if(v!=='')q.set(k,v);}else for(const [k,v] of Object.entries(state.params))q.set(k,v);const hash='#'+state.route+(q.size?'?'+q:'');if(location.hash!==hash)history.pushState(null,'',hash);}
++function loadUrl(){const [route,qs='']=location.hash.slice(1).split('?');state.route=['home','product','cart','checkout','order-confirm','orders','wishlist','compare','profile','auth','admin'].includes(route)?route:'home';const q=new URLSearchParams(qs);state.params=Object.fromEntries(q);if(state.route==='home'){state.search=q.get('q')||'';state.category=q.get('category')||'Все';state.sort=q.get('sort')||'default';state.minPrice=/^\d+$/.test(q.get('min'))?q.get('min'):'';state.maxPrice=/^\d+$/.test(q.get('max'))?q.get('max'):'';state.onlyStock=q.get('stock')==='1';}}
+ loadUrl();window.addEventListener('hashchange',()=>{loadUrl();render();});
+ const baseNavigate=navigate;
+ navigate=async function(route,params){closePanel();state.productTab='desc';await baseNavigate(route,params);syncUrl();};
+--- before/tests/e2e/checkout.spec.js
++++ after/tests/e2e/checkout.spec.js
+@@ -1,79 +1,44 @@
+-// tests/e2e/checkout.spec.js
+-// E2E-тест — единственный уровень, который управляет НАСТОЯЩИМ БРАУЗЕРОМ и кликает по
+-// реальному интерфейсу (в отличие от System/Integration, которые бьют только по API).
+-// Проверяет сценарий целиком глазами пользователя: каталог → товар → корзина → checkout → заказ.
+-//
+-// Запуск локально (не в песочнице Claude — здесь нет доступа к скачиванию браузеров):
+-//   npm install
+-//   npx playwright install
+-//   npx playwright test
++const { test, expect } = require('@playwright/test');
++const { createCustomer, login, productLink, PRODUCT_NAME, evidence } = require('./lab10-helpers');
+ 
+-const { test, expect } = require('@playwright/test');
++// Every scenario creates its own customer; there is no serial/shared EMAIL.
++async function checkout(page, request) {
++  await login(page, await createCustomer(request));
++  await productLink(page).click();
++  await expect(page.getByRole('heading', { name: PRODUCT_NAME, exact: true })).toBeVisible();
++  await page.getByRole('button', { name: 'Добавить в корзину', exact: true }).click();
++  const cart = page.locator('header').getByRole('button', { name: 'Корзина 1', exact: true });
++  await expect(cart).toBeVisible();
++  await cart.click();
++  await page.getByRole('button', { name: 'Оформить заказ', exact: true }).click();
++  await page.getByLabel('Адрес доставки', { exact: true }).fill('г. Алматы, ул. Практика 10, дом 1');
++  await page.getByLabel('Телефон', { exact: true }).fill('+7 707 111 22 33');
++  await page.getByLabel('Срок действия', { exact: true }).fill('12/' + String(new Date().getFullYear() + 2).slice(-2));
++  await page.getByLabel('CVV', { exact: true }).fill('123');
++}
+ 
+-test.describe.configure({ mode: 'serial' });
+-
+-const EMAIL = 'e2e_' + Date.now() + '@test.kz';
+-
+-test('E2E-01: полный путь покупателя — от каталога до подтверждения заказа', async ({ page }) => {
+-  // 1. Открываем главную страницу
+-  await page.goto('/');
+-  await expect(page.locator('.logo').first()).toContainText('ShopKZ');
+-
+-  // 2. Регистрируемся
+-  await page.locator('header').getByRole('button', {name:'Войти',exact:true}).click();
+-  await page.click('text=Зарегистрироваться');
+-  await page.fill('input[name=name]', 'E2E Покупатель');
+-  await page.fill('input[name=email]', EMAIL);
+-  await page.fill('input[name=phone]', '+7 707 000 00 00');
+-  await page.fill('input[name=password]', 'pass123');
+-  await page.click('button:has-text("Создать аккаунт")');
+-  await expect(page.locator('.topbar')).toContainText('E2E Покупатель');
+-
+-  // 3. Ищем товар через поиск
+-  await page.fill('input[name=q]', 'Наушники');
+-  await page.click('.searchbar button');
+-  await expect(page.locator('.p-card')).toHaveCount(1);
+-
+-  // 4. Открываем карточку товара и добавляем в корзину
+-  await page.click('.p-card .name');
+-  await page.click('button:has-text("Добавить в корзину")');
+-  await expect(page.locator('.badge')).toContainText('1');
+-
+-  // 5. Переходим в корзину и оформляем заказ
+-  await page.click('text=Корзина');
+-  await page.click('text=Оформить заказ');
+-  await page.fill('input[name=address]', 'г. Алматы, ул. E2E-тест 1');
+-  await page.fill('input[name=phone]', '+7 707 111 22 33');
+-  await page.fill('input[name=cardNumber]', '4532 0151 1283 0366');
+-  await page.fill('input[name=cardExpiry]', '12/27');
+-  await page.fill('input[name=cardCvv]', '123');
+-  await page.click('button:has-text("Оплатить и подтвердить заказ")');
+-
+-  // 6. Проверяем страницу подтверждения заказа
+-  await expect(page.locator('h2')).toContainText('принят');
+-
+-  // 7. Проверяем, что заказ отображается в "Мои заказы"
+-  await page.locator('main').getByRole('button', {name:'Мои заказы',exact:true}).click();
+-  await expect(page.locator('.card')).toContainText('В обработке');
++test('E2E-01: independent customer completes checkout and finds the saved order', async ({ page, request }, testInfo) => {
++  await checkout(page, request);
++  await page.getByLabel('Номер карты', { exact: true }).fill('4532 0151 1283 0366');
++  await page.getByRole('button', { name: 'Оплатить и подтвердить заказ', exact: true }).click();
++  await expect(page.getByRole('heading', { name: /^Заказ ORD-.* принят$/ })).toBeVisible();
++  const orders = (await (await page.request.get('/api/orders')).json()).orders;
++  expect(orders).toHaveLength(1);
++  expect(orders[0].total).toBe(24900);
++  expect((await (await page.request.get('/api/cart')).json()).items).toEqual([]);
++  await evidence(page, testInfo, 'checkout-success');
++  await page.getByRole('main').getByRole('button', { name: 'Мои заказы', exact: true }).click();
++  await expect(page.getByText('В обработке', { exact: true })).toBeVisible();
++  await expect(page.getByText(orders[0].id, { exact: true })).toBeVisible();
+ });
+ 
+-test('E2E-02: платёж тестовой картой-отказом показывает пользователю ошибку', async ({ page }) => {
+-  await page.goto('/');
+-  await page.locator('header').getByRole('button', {name:'Войти',exact:true}).click();
+-  await page.fill('input[name=email]', EMAIL);
+-  await page.fill('input[name=password]', 'pass123');
+-  await page.locator('main form').getByRole('button', {name:'Войти',exact:true}).click();
+-
+-  await page.click('.p-card .name >> nth=0');
+-  await page.click('button:has-text("Добавить в корзину")');
+-  await page.click('text=Корзина');
+-  await page.click('text=Оформить заказ');
+-  await page.fill('input[name=address]', 'г. Алматы');
+-  await page.fill('input[name=phone]', '+7 707 000 00 00');
+-  await page.fill('input[name=cardNumber]', '4000 0000 0000 0002');
+-  await page.fill('input[name=cardExpiry]', '12/27');
+-  await page.fill('input[name=cardCvv]', '123');
+-  await page.click('button:has-text("Оплатить и подтвердить заказ")');
+-
+-  await expect(page.locator('.error-text')).toContainText('отклонён');
++test('E2E-02: independent customer sees payment decline without losing the cart', async ({ page, request }, testInfo) => {
++  await checkout(page, request);
++  await page.getByLabel('Номер карты', { exact: true }).fill('4000 0000 0000 0002');
++  await page.getByRole('button', { name: 'Оплатить и подтвердить заказ', exact: true }).click();
++  await expect(page.getByText(/Платёж отклонён банком-эмитентом/)).toBeVisible();
++  await expect(page.getByLabel('Адрес доставки', { exact: true })).toHaveValue('г. Алматы, ул. Практика 10, дом 1');
++  expect((await (await page.request.get('/api/orders')).json()).orders).toEqual([]);
++  expect((await (await page.request.get('/api/cart')).json()).items).toHaveLength(1);
++  await evidence(page, testInfo, 'checkout-declined');
+ });
+--- before/tests/e2e/storefront.spec.js
++++ after/tests/e2e/storefront.spec.js
+@@ -1,29 +1,95 @@
+-const {test,expect}=require('@playwright/test');
+-for(const width of [360,390,768,1024,1440]){
+- test(`responsive catalog ${width}px`,async({page})=>{
+-  await page.setViewportSize({width,height:900});await page.goto('/');
+-  await expect(page.locator('.catalog-layout .p-card')).toHaveCount(12);
+-  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth)).toBe(true);
+- });
++const { test, expect } = require('@playwright/test');
++const { catalogCards, productLink, search, evidence, fillRegistration, uniqueCustomer } = require('./lab10-helpers');
++
++async function noOverflow(page) {
++  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+ }
+-test('guest preferences and shopping state survive reload',async({page})=>{
+- await page.goto('/');await expect(page.locator('.p-card')).toHaveCount(12);
+- await page.getByRole('combobox',{name:'Цветовая тема'}).selectOption('dark');
+- await page.locator('.p-card').first().getByRole('button',{name:'В избранное',exact:true}).click();
+- await page.locator('.p-card').first().getByRole('button',{name:'Сравнить товар',exact:true}).click();
+- await page.locator('.p-card').first().getByRole('button',{name:'В корзину',exact:true}).click();
+- await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+- await expect(page.locator('header').getByRole('button',{name:'Корзина 1',exact:true})).toBeVisible();
+- await expect(page.locator('header').getByRole('button',{name:'Избранное 1',exact:true})).toBeVisible();
+- await expect(page.locator('header').getByRole('button',{name:'Сравнение 1',exact:true})).toBeVisible();
++async function reachable(locator, page) {
++  await expect(locator).toBeVisible();
++  await expect(locator).toBeEnabled();
++  await locator.scrollIntoViewIfNeeded();
++  const box = await locator.boundingBox();
++  expect(box).not.toBeNull();
++  expect(box.x).toBeGreaterThanOrEqual(0);
++  expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width + 1);
++}
++for (const width of [360, 390, 768, 1024, 1440]) {
++  test('L10-R' + width + ': responsive search, auth forms, cart and filters at ' + width + 'px', async ({ page }, testInfo) => {
++    await page.setViewportSize({ width, height: 900 });
++    await page.goto('/');
++    await expect(catalogCards(page)).toHaveCount(12);
++    await noOverflow(page);
++    await reachable(page.getByLabel('Поиск товаров', { exact: true }), page);
++    await reachable(page.locator('header').getByRole('button', { name: 'Войти', exact: true }), page);
++    await reachable(page.locator('header').getByRole('button', { name: 'Корзина', exact: true }), page);
++    await evidence(page, testInfo, (width < 800 ? 'mobile-' : 'desktop-') + width);
++    await search(page, 'наушники');
++    await expect(catalogCards(page)).toHaveCount(1);
++    await search(page, '');
++    await expect(catalogCards(page)).toHaveCount(12);
++    if (width <= 800) {
++      await reachable(page.getByRole('button', { name: 'Фильтры', exact: true }), page);
++      await page.getByRole('button', { name: 'Фильтры', exact: true }).click();
++      const dialog = page.getByRole('dialog', { name: 'Фильтры', exact: true });
++      await dialog.getByRole('spinbutton', { name: 'Цена до', exact: true }).fill('20000');
++      await dialog.getByRole('checkbox', { name: 'Только в наличии', exact: true }).check();
++      await dialog.getByRole('button', { name: 'Применить', exact: true }).click();
++      await expect(catalogCards(page)).toHaveCount(4);
++      await page.getByRole('button', { name: 'Фильтры (2)', exact: true }).click();
++      await page.keyboard.press('Escape');
++      await expect(dialog).toHaveCount(0);
++      await page.getByRole('button', { name: 'Сбросить всё', exact: true }).click();
++    } else {
++      const filters = page.getByRole('complementary', { name: 'Фильтры каталога', exact: true });
++      await reachable(filters.getByRole('button', { name: 'Применить', exact: true }), page);
++      await filters.getByRole('spinbutton', { name: 'Цена до', exact: true }).fill('20000');
++      await filters.getByRole('checkbox', { name: 'Только в наличии', exact: true }).check();
++      await filters.getByRole('button', { name: 'Применить', exact: true }).click();
++      await expect(catalogCards(page)).toHaveCount(4);
++      await page.getByRole('button', { name: 'Сбросить всё', exact: true }).click();
++    }
++    await noOverflow(page);
++    await productLink(page).click();
++    await reachable(page.getByRole('button', { name: 'Добавить в корзину', exact: true }), page);
++    await page.getByRole('button', { name: 'Добавить в корзину', exact: true }).click();
++    await page.locator('header').getByRole('button', { name: 'Корзина 1', exact: true }).click();
++    await expect(page.getByRole('heading', { name: 'Корзина', exact: true })).toBeVisible();
++    await reachable(page.getByRole('button', { name: 'Оформить заказ', exact: true }), page);
++    await noOverflow(page);
++    await page.locator('header').getByRole('button', { name: 'Войти', exact: true }).click();
++    await reachable(page.getByLabel('Email', { exact: true }), page);
++    await page.getByLabel('Email', { exact: true }).fill('wrong@example.test');
++    await page.getByLabel('Пароль', { exact: true }).fill('WrongPassword');
++    await reachable(page.getByRole('main').getByRole('button', { name: 'Войти', exact: true }), page);
++    await noOverflow(page);
++    await page.getByRole('button', { name: 'Зарегистрироваться', exact: true }).click();
++    await fillRegistration(page, uniqueCustomer());
++    for (const label of ['Имя', 'Email', 'Телефон', 'Пароль']) await reachable(page.getByLabel(label, { exact: true }), page);
++    await reachable(page.getByRole('button', { name: 'Создать аккаунт', exact: true }), page);
++    await noOverflow(page);
++    await evidence(page, testInfo, 'responsive-registration-' + width);
++  });
++}
++test('guest theme, wishlist, compare and cart survive reload', async ({ page }) => {
++  await page.goto('/');
++  await expect(catalogCards(page)).toHaveCount(12);
++  await page.getByRole('combobox', { name: 'Цветовая тема', exact: true }).selectOption('dark');
++  const product = catalogCards(page).filter({ has: page.getByText('Беспроводные наушники AirBeat Pro', { exact: true }) });
++  await product.getByRole('button', { name: 'В избранное', exact: true }).click();
++  await product.getByRole('button', { name: 'Сравнить товар', exact: true }).click();
++  await product.getByRole('button', { name: 'В корзину', exact: true }).click();
++  await page.reload();
++  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
++  for (const name of ['Корзина 1', 'Избранное 1', 'Сравнение 1']) await expect(page.locator('header').getByRole('button', { name, exact: true })).toBeVisible();
+ });
+-test('mobile filter dialog applies price and availability and closes on Escape',async({page})=>{
+- await page.setViewportSize({width:390,height:900});await page.goto('/');
+- await page.getByRole('button',{name:'Найти своё',exact:true}).click();
+- await page.getByRole('button',{name:'Фильтры',exact:true}).click();
+- const dialog=page.getByRole('dialog');await dialog.getByRole('spinbutton',{name:'Цена до'}).fill('20000');
+- await dialog.getByRole('checkbox',{name:'Только в наличии'}).check();await dialog.getByRole('button',{name:'Применить',exact:true}).click();
+- await expect(page.locator('.catalog-layout .p-card')).toHaveCount(4);
+- await page.getByRole('button',{name:'Фильтры (2)',exact:true}).click();
+- await page.keyboard.press('Escape');await expect(dialog).toHaveCount(0);
++test('L10-F01: reversed price range is rejected and catalog remains intact', async ({ page }, testInfo) => {
++  await page.goto('/');
++  await expect(catalogCards(page)).toHaveCount(12);
++  const filters = page.getByRole('complementary', { name: 'Фильтры каталога', exact: true });
++  await filters.getByRole('spinbutton', { name: 'Цена от', exact: true }).fill('30000');
++  await filters.getByRole('spinbutton', { name: 'Цена до', exact: true }).fill('10000');
++  await filters.getByRole('button', { name: 'Применить', exact: true }).click();
++  await expect(page.getByText('Цена «от» не должна превышать цену «до».', { exact: true })).toBeVisible();
++  await expect(catalogCards(page)).toHaveCount(12);
++  await evidence(page, testInfo, 'validation-price-range');
+ });

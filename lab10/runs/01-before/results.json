@@ -1,0 +1,2051 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\playwright.config.js",
+    "rootDir": "C:/Users/Mecht/OneDrive/Рабочий стол/Айткожа агай/ShopKZ_Modern_Complete/ShopKZ_Modern/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Mecht/OneDrive/Рабочий стол/Айткожа агай/ShopKZ_Modern_Complete/ShopKZ_Modern/lab10/runs/01-before/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "C:/Users/Mecht/OneDrive/Рабочий стол/Айткожа агай/ShopKZ_Modern_Complete/ShopKZ_Modern/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/validation-api.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Mecht/OneDrive/Рабочий стол/Айткожа агай/ShopKZ_Modern_Complete/ShopKZ_Modern/lab10/runs/01-before/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "msedge",
+        "name": "msedge",
+        "testDir": "C:/Users/Mecht/OneDrive/Рабочий стол/Айткожа агай/ShopKZ_Modern_Complete/ShopKZ_Modern/tests/e2e",
+        "testIgnore": [
+          "**/validation-api.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "validation-api.spec.js",
+      "file": "validation-api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "API-VAL-01: API cart rejects negative quantity without changing the cart",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 263,
+                  "error": {
+                    "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 59,
+                      "line": 35
+                    },
+                    "snippet": "  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 59,
+                        "line": 35
+                      },
+                      "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 39,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+     \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+     \"price\": 15900,\u001b[39m\n\u001b[31m+     \"productId\": \"p012\",\u001b[39m\n\u001b[31m+     \"qty\": -2,\u001b[39m\n\u001b[31m+     \"stock\": 11,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  35 |     expect.soft(response.status(), await response.text()).toBe(400);\n  36 |     const cart = await request.get('/api/cart');\n> 37 |     expect((await cart.json()).items).toEqual([]);\n     |                                       ^\n  38 |   });\n  39 | }\n  40 |\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:37:39"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:17.517Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 59,
+                    "line": 35
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-d3276a71dfc9e084ab95",
+          "file": "validation-api.spec.js",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "title": "API-VAL-02: API cart rejects fractional quantity without changing the cart",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 225,
+                  "error": {
+                    "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 59,
+                      "line": 35
+                    },
+                    "snippet": "  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 59,
+                        "line": 35
+                      },
+                      "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 39,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+     \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+     \"price\": 15900,\u001b[39m\n\u001b[31m+     \"productId\": \"p012\",\u001b[39m\n\u001b[31m+     \"qty\": 1.5,\u001b[39m\n\u001b[31m+     \"stock\": 11,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  35 |     expect.soft(response.status(), await response.text()).toBe(400);\n  36 |     const cart = await request.get('/api/cart');\n> 37 |     expect((await cart.json()).items).toEqual([]);\n     |                                       ^\n  38 |   });\n  39 | }\n  40 |\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:37:39"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:18.548Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 59,
+                    "line": 35
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-b3a4af2d4fd7efcd2492",
+          "file": "validation-api.spec.js",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "title": "API-VAL-03: API cart rejects nonnumeric quantity without changing the cart",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 244,
+                  "error": {
+                    "message": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: carts.qty<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:126:83<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAuth (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:28:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at router.process_params (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:346:12)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                    "stack": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: carts.qty<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:126:83<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAuth (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:28:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at router.process_params (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:346:12)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 59,
+                      "line": 35
+                    },
+                    "snippet": "  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 59,
+                        "line": 35
+                      },
+                      "message": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: carts.qty<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:126:83<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAuth (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:28:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at router.process_params (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:346:12)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:19.627Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 59,
+                    "line": 35
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-88efee42ee3d918babe7",
+          "file": "validation-api.spec.js",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "title": "API-VAL-04: API cart rejects null quantity without changing the cart",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 298,
+                  "error": {
+                    "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 59,
+                      "line": 35
+                    },
+                    "snippet": "  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 59,
+                        "line": 35
+                      },
+                      "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {\n  34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });\n> 35 |     expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                           ^\n  36 |     const cart = await request.get('/api/cart');\n  37 |     expect((await cart.json()).items).toEqual([]);\n  38 |   });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:35:59"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 39,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+     \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+     \"price\": 15900,\u001b[39m\n\u001b[31m+     \"productId\": \"p012\",\u001b[39m\n\u001b[31m+     \"qty\": 1,\u001b[39m\n\u001b[31m+     \"stock\": 11,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  35 |     expect.soft(response.status(), await response.text()).toBe(400);\n  36 |     const cart = await request.get('/api/cart');\n> 37 |     expect((await cart.json()).items).toEqual([]);\n     |                                       ^\n  38 |   });\n  39 | }\n  40 |\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:37:39"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:20.662Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 59,
+                    "line": 35
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-1e29f088e176446c2d66",
+          "file": "validation-api.spec.js",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "title": "API-VAL-05: API cart update rejects fractional quantity and preserves the original item",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 216,
+                  "error": {
+                    "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:44:57",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 57,
+                      "line": 44
+                    },
+                    "snippet": "  42 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);\n  43 |   const response = await request.put(`/api/cart/${PRODUCT_ID}`, { data: { qty: 1.5 } });\n> 44 |   expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                         ^\n  45 |   const cart = await request.get('/api/cart');\n  46 |   expect((await cart.json()).items[0].qty).toBe(1);\n  47 | });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 57,
+                        "line": 44
+                      },
+                      "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":1.5}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  42 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);\n  43 |   const response = await request.put(`/api/cart/${PRODUCT_ID}`, { data: { qty: 1.5 } });\n> 44 |   expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                         ^\n  45 |   const cart = await request.get('/api/cart');\n  46 |   expect((await cart.json()).items[0].qty).toBe(1);\n  47 | });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:44:57"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 44,
+                        "line": 46
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m1.5\u001b[39m\n\n  44 |   expect.soft(response.status(), await response.text()).toBe(400);\n  45 |   const cart = await request.get('/api/cart');\n> 46 |   expect((await cart.json()).items[0].qty).toBe(1);\n     |                                            ^\n  47 | });\n  48 |\n  49 | test('API-VAL-06: API rejects a negative-quantity order and cannot increase inventory', async ({ request }) => {\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:46:44"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:21.873Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-05--55023-preserves-the-original-item-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-05--55023-preserves-the-original-item-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 57,
+                    "line": 44
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-4637d40ded5090b3f6fe",
+          "file": "validation-api.spec.js",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "API-VAL-06: API rejects a negative-quantity order and cannot increase inventory",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 266,
+                  "error": {
+                    "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:52:47",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 47,
+                      "line": 52
+                    },
+                    "snippet": "  50 |   const before = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  51 |   const add = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: -2 } });\n> 52 |   expect.soft(add.status(), await add.text()).toBe(400);\n     |                                               ^\n  53 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'ewallet' } });\n  54 |   expect.soft(response.status(), await response.text()).toBe(400);\n  55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 47,
+                        "line": 52
+                      },
+                      "message": "Error: {\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"img\":\"/assets/p012.svg\",\"stock\":11,\"qty\":-2}]}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  50 |   const before = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  51 |   const add = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: -2 } });\n> 52 |   expect.soft(add.status(), await add.text()).toBe(400);\n     |                                               ^\n  53 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'ewallet' } });\n  54 |   expect.soft(response.status(), await response.text()).toBe(400);\n  55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:52:47"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 57,
+                        "line": 54
+                      },
+                      "message": "Error: {\"order\":{\"id\":\"ORD-MVZB2BRXO2W05\",\"user_email\":\"practice10-api-1a26f79d-f2dc-4da2-b525-b0c8787d3f97@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":-2,\"img\":\"/assets/p012.svg\"}],\"subtotal\":-31800,\"discount\":0,\"total\":-31800,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"ewallet\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626763038,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626763038}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  52 |   expect.soft(add.status(), await add.text()).toBe(400);\n  53 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'ewallet' } });\n> 54 |   expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                         ^\n  55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);\n  57 |   const orders = await request.get('/api/orders');\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:54:57"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 78,
+                        "line": 56
+                      },
+                      "message": "Error: Rejected input must not add units to inventory\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m11\u001b[39m\nReceived: \u001b[31m13\u001b[39m\n\n  54 |   expect.soft(response.status(), await response.text()).toBe(400);\n  55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n> 56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);\n     |                                                                              ^\n  57 |   const orders = await request.get('/api/orders');\n  58 |   expect((await orders.json()).orders).toEqual([]);\n  59 | });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:56:78"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 40,
+                        "line": 58
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 30\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"address\": \"г. Алматы, ул. Практика 10, дом 1\",\u001b[39m\n\u001b[31m+     \"created_at\": 1793626763038,\u001b[39m\n\u001b[31m+     \"discount\": 0,\u001b[39m\n\u001b[31m+     \"history\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"at\": 1793626763038,\u001b[39m\n\u001b[31m+         \"status\": \"processing\",\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"id\": \"ORD-MVZB2BRXO2W05\",\u001b[39m\n\u001b[31m+     \"items\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+         \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+         \"price\": 15900,\u001b[39m\n\u001b[31m+         \"productId\": \"p012\",\u001b[39m\n\u001b[31m+         \"qty\": -2,\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"payment\": \"ewallet\",\u001b[39m\n\u001b[31m+     \"phone\": \"+7 700 000 10 10\",\u001b[39m\n\u001b[31m+     \"promo\": null,\u001b[39m\n\u001b[31m+     \"status\": \"processing\",\u001b[39m\n\u001b[31m+     \"subtotal\": -31800,\u001b[39m\n\u001b[31m+     \"total\": -31800,\u001b[39m\n\u001b[31m+     \"user_email\": \"practice10-api-1a26f79d-f2dc-4da2-b525-b0c8787d3f97@test.kz\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);\n  57 |   const orders = await request.get('/api/orders');\n> 58 |   expect((await orders.json()).orders).toEqual([]);\n     |                                        ^\n  59 | });\n  60 |\n  61 | test('API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock', async ({ request }) => {\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:58:40"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:22.843Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 47,
+                    "line": 52
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-4bd95ca843c1b1a593c0",
+          "file": "validation-api.spec.js",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 285,
+                  "error": {
+                    "message": "Error: {\"order\":{\"id\":\"ORD-MVZB2CTB3PS9S\",\"user_email\":\"practice10-api-4635b6b1-3401-4acf-9095-c52bfc643c0b@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"unsupported-payment\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626764383,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626764383}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"order\":{\"id\":\"ORD-MVZB2CTB3PS9S\",\"user_email\":\"practice10-api-4635b6b1-3401-4acf-9095-c52bfc643c0b@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"unsupported-payment\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626764383,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626764383}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:65:57",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 57,
+                      "line": 65
+                    },
+                    "snippet": "  63 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);\n  64 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'unsupported-payment' } });\n> 65 |   expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                         ^\n  66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  67 |   expect.soft(after.stock).toBe(before.stock);\n  68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 57,
+                        "line": 65
+                      },
+                      "message": "Error: {\"order\":{\"id\":\"ORD-MVZB2CTB3PS9S\",\"user_email\":\"practice10-api-4635b6b1-3401-4acf-9095-c52bfc643c0b@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"unsupported-payment\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626764383,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626764383}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  63 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);\n  64 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'unsupported-payment' } });\n> 65 |   expect.soft(response.status(), await response.text()).toBe(400);\n     |                                                         ^\n  66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  67 |   expect.soft(after.stock).toBe(before.stock);\n  68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:65:57"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 28,
+                        "line": 67
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m13\u001b[39m\nReceived: \u001b[31m12\u001b[39m\n\n  65 |   expect.soft(response.status(), await response.text()).toBe(400);\n  66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n> 67 |   expect.soft(after.stock).toBe(before.stock);\n     |                            ^\n  68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);\n  69 | });\n  70 |\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:67:28"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 65,
+                        "line": 68
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m1\u001b[39m\nReceived length: \u001b[31m0\u001b[39m\nReceived array:  \u001b[31m[]\u001b[39m\n\n  66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  67 |   expect.soft(after.stock).toBe(before.stock);\n> 68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);\n     |                                                                 ^\n  69 | });\n  70 |\n  71 | test('API-VAL-08: API checkout rejects impossible and expired card expiry dates', async ({ request }) => {\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:68:65"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:24.133Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 57,
+                    "line": 65
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-9c358f5ae31084354fa5",
+          "file": "validation-api.spec.js",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "API-VAL-08: API checkout rejects impossible and expired card expiry dates",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 630,
+                  "error": {
+                    "message": "Error: 99/99: {\"order\":{\"id\":\"ORD-MVZB2E3J24O9M\",\"user_email\":\"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"card\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626766047,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626766047}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: 99/99: {\"order\":{\"id\":\"ORD-MVZB2E3J24O9M\",\"user_email\":\"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"card\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626766047,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626766047}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:77:79",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 79,
+                      "line": 77
+                    },
+                    "snippet": "  75 |       data: { address, phone, payment: 'card', cardNumber: '4532015112830366', cardExpiry, cardCvv: '123' }\n  76 |     });\n> 77 |     expect.soft(response.status(), `${cardExpiry}: ${await response.text()}`).toBe(400);\n     |                                                                               ^\n  78 |     // Restore a cart item after the baseline defect accepts the first order,\n  79 |     // allowing both invalid partitions to be observed in one isolated test.\n  80 |     const cart = (await (await request.get('/api/cart')).json()).items;"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 79,
+                        "line": 77
+                      },
+                      "message": "Error: 99/99: {\"order\":{\"id\":\"ORD-MVZB2E3J24O9M\",\"user_email\":\"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"card\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626766047,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626766047}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  75 |       data: { address, phone, payment: 'card', cardNumber: '4532015112830366', cardExpiry, cardCvv: '123' }\n  76 |     });\n> 77 |     expect.soft(response.status(), `${cardExpiry}: ${await response.text()}`).toBe(400);\n     |                                                                               ^\n  78 |     // Restore a cart item after the baseline defect accepts the first order,\n  79 |     // allowing both invalid partitions to be observed in one isolated test.\n  80 |     const cart = (await (await request.get('/api/cart')).json()).items;\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:77:79"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 79,
+                        "line": 77
+                      },
+                      "message": "Error: 01/20: {\"order\":{\"id\":\"ORD-MVZB2E60GK8V0\",\"user_email\":\"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\"items\":[{\"productId\":\"p012\",\"name\":\"Рюкзак городской TrekPack 25L\",\"price\":15900,\"qty\":1,\"img\":\"/assets/p012.svg\"}],\"subtotal\":15900,\"discount\":0,\"total\":15900,\"address\":\"г. Алматы, ул. Практика 10, дом 1\",\"phone\":\"+7 700 000 10 10\",\"payment\":\"card\",\"promo\":null,\"status\":\"processing\",\"created_at\":1793626766136,\"history\":\"[{\\\"status\\\":\\\"processing\\\",\\\"at\\\":1793626766136}]\"}}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  75 |       data: { address, phone, payment: 'card', cardNumber: '4532015112830366', cardExpiry, cardCvv: '123' }\n  76 |     });\n> 77 |     expect.soft(response.status(), `${cardExpiry}: ${await response.text()}`).toBe(400);\n     |                                                                               ^\n  78 |     // Restore a cart item after the baseline defect accepts the first order,\n  79 |     // allowing both invalid partitions to be observed in one isolated test.\n  80 |     const cart = (await (await request.get('/api/cart')).json()).items;\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:77:79"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 68,
+                        "line": 83
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 58\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"address\": \"г. Алматы, ул. Практика 10, дом 1\",\u001b[39m\n\u001b[31m+     \"created_at\": 1793626766136,\u001b[39m\n\u001b[31m+     \"discount\": 0,\u001b[39m\n\u001b[31m+     \"history\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"at\": 1793626766136,\u001b[39m\n\u001b[31m+         \"status\": \"processing\",\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"id\": \"ORD-MVZB2E60GK8V0\",\u001b[39m\n\u001b[31m+     \"items\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+         \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+         \"price\": 15900,\u001b[39m\n\u001b[31m+         \"productId\": \"p012\",\u001b[39m\n\u001b[31m+         \"qty\": 1,\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"payment\": \"card\",\u001b[39m\n\u001b[31m+     \"phone\": \"+7 700 000 10 10\",\u001b[39m\n\u001b[31m+     \"promo\": null,\u001b[39m\n\u001b[31m+     \"status\": \"processing\",\u001b[39m\n\u001b[31m+     \"subtotal\": 15900,\u001b[39m\n\u001b[31m+     \"total\": 15900,\u001b[39m\n\u001b[31m+     \"user_email\": \"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"address\": \"г. Алматы, ул. Практика 10, дом 1\",\u001b[39m\n\u001b[31m+     \"created_at\": 1793626766047,\u001b[39m\n\u001b[31m+     \"discount\": 0,\u001b[39m\n\u001b[31m+     \"history\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"at\": 1793626766047,\u001b[39m\n\u001b[31m+         \"status\": \"processing\",\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"id\": \"ORD-MVZB2E3J24O9M\",\u001b[39m\n\u001b[31m+     \"items\": Array [\u001b[39m\n\u001b[31m+       Object {\u001b[39m\n\u001b[31m+         \"img\": \"/assets/p012.svg\",\u001b[39m\n\u001b[31m+         \"name\": \"Рюкзак городской TrekPack 25L\",\u001b[39m\n\u001b[31m+         \"price\": 15900,\u001b[39m\n\u001b[31m+         \"productId\": \"p012\",\u001b[39m\n\u001b[31m+         \"qty\": 1,\u001b[39m\n\u001b[31m+       },\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"payment\": \"card\",\u001b[39m\n\u001b[31m+     \"phone\": \"+7 700 000 10 10\",\u001b[39m\n\u001b[31m+     \"promo\": null,\u001b[39m\n\u001b[31m+     \"status\": \"processing\",\u001b[39m\n\u001b[31m+     \"subtotal\": 15900,\u001b[39m\n\u001b[31m+     \"total\": 15900,\u001b[39m\n\u001b[31m+     \"user_email\": \"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  81 |     if (!cart.length) await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } });\n  82 |   }\n> 83 |   expect((await (await request.get('/api/orders')).json()).orders).toEqual([]);\n     |                                                                    ^\n  84 | });\n  85 |\n  86 | test('API-VAL-09: API administrator cannot create a product with negative stock', async ({ request }) => {\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:83:68"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:25.633Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 79,
+                    "line": 77
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-6907c1207e1bf377ca61",
+          "file": "validation-api.spec.js",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "API-VAL-09: API administrator cannot create a product with negative stock",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 375,
+                  "error": {
+                    "message": "Error: {\"ok\":true,\"id\":\"pmvzb2gw211li9\"}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: {\"ok\":true,\"id\":\"pmvzb2gw211li9\"}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:93:53",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 53,
+                      "line": 93
+                    },
+                    "snippet": "  91 |   const body = await response.json();\n  92 |   try {\n> 93 |     expect(response.status(), JSON.stringify(body)).toBe(400);\n     |                                                     ^\n  94 |   } finally {\n  95 |     if (body.id) expect((await request.delete(`/api/admin/products/${body.id}`)).status()).toBe(200);\n  96 |   }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 53,
+                        "line": 93
+                      },
+                      "message": "Error: {\"ok\":true,\"id\":\"pmvzb2gw211li9\"}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  91 |   const body = await response.json();\n  92 |   try {\n> 93 |     expect(response.status(), JSON.stringify(body)).toBe(400);\n     |                                                     ^\n  94 |   } finally {\n  95 |     if (body.id) expect((await request.delete(`/api/admin/products/${body.id}`)).status()).toBe(200);\n  96 |   }\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:93:53"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:29.242Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 53,
+                    "line": 93
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-e62a049db82453cacc1b",
+          "file": "validation-api.spec.js",
+          "line": 86,
+          "column": 1
+        },
+        {
+          "title": "API-VAL-10: API administrator rejects a nonnumeric price and preserves the product",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 512,
+                  "error": {
+                    "message": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: products.price<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:325:6<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAdmin (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:34:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at param (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:365:14)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                    "stack": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: products.price<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:325:6<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAdmin (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:34:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at param (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:365:14)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:105:57",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                      "column": 57,
+                      "line": 105
+                    },
+                    "snippet": "  103 |     data: { name: before.name, category: before.category, price: 'invalid', stock: before.stock, img: before.img, desc: before.desc }\n  104 |   });\n> 105 |   expect.soft(response.status(), await response.text()).toBe(400);\n      |                                                         ^\n  106 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  107 |   expect(after).toEqual(before);\n  108 | });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                        "column": 57,
+                        "line": 105
+                      },
+                      "message": "Error: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>SqliteError: NOT NULL constraint failed: products.price<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:325:6<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at requireAdmin (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\server.js:34:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\layer.js:95:5)<br> &nbsp; &nbsp;at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:284:15<br> &nbsp; &nbsp;at param (C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\node_modules\\express\\lib\\router\\index.js:365:14)</pre>\n</body>\n</html>\n\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n  103 |     data: { name: before.name, category: before.category, price: 'invalid', stock: before.stock, img: before.img, desc: before.desc }\n  104 |   });\n> 105 |   expect.soft(response.status(), await response.text()).toBe(400);\n      |                                                         ^\n  106 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;\n  107 |   expect(after).toEqual(before);\n  108 | });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js:105:57"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:30.900Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\validation-api.spec.js",
+                    "column": 57,
+                    "line": 105
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1e63ec0ff5dd1070aa71-b7a088662a153cace653",
+          "file": "validation-api.spec.js",
+          "line": 99,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "auth-search.spec.js",
+      "file": "auth-search.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L10-A01: valid login opens the customer session",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17143,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:32.594Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "login-success",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A01-valid-login-opens-the-customer-session-msedge\\attachments\\login-success-a369ea15f2d7cf73abd54291ba7af1324840f516.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-9f2a34d263ece7bd4f74",
+          "file": "auth-search.spec.js",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "L10-A02: wrong password shows an error without authentication",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9210,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:39:53.083Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "login-invalid",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge\\attachments\\login-invalid-6f1f93ca8b29c6c2edecfc935d4a4822a46ec356.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-6aa7d55b42e330f792a3",
+          "file": "auth-search.spec.js",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "L10-A03: registration creates a unique customer and survives reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13284,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:02.340Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "registration-success",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge\\attachments\\registration-success-f7e84df616581c1c316b81861100db637e7fb266.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-8bfd1a63101b8ab3968c",
+          "file": "auth-search.spec.js",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "L10-A04: duplicate registration is rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8125,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:15.648Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "registration-duplicate",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A04-duplicate-registration-is-rejected-msedge\\attachments\\registration-duplicate-a65360d3d2fbbbc215273befefb1aef7f8db0e23.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-3f3eabc5245b81f54325",
+          "file": "auth-search.spec.js",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "L10-A05: login required fields block an empty submission",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8653,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:23.817Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-login-required",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge\\attachments\\validation-login-required-c6360763276ff70c20f76a9c2350c3baf5cbdf36.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-8897b190c94c55c2e141",
+          "file": "auth-search.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "L10-A06: registration requires name, email and password",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9118,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Имя is required",
+                      "duration": 505
+                    },
+                    {
+                      "title": "Email is required",
+                      "duration": 554
+                    },
+                    {
+                      "title": "Пароль is required",
+                      "duration": 409
+                    }
+                  ],
+                  "startTime": "2026-11-02T13:40:32.514Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-registration-required",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge\\attachments\\validation-registration-required-47b765eee1ab7739f1f14c3ca78fc4fbf00acdda.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-bc534b695703bad2edd1",
+          "file": "auth-search.spec.js",
+          "line": 63,
+          "column": 1
+        },
+        {
+          "title": "L10-A07: malformed registration email is rejected by the browser",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8947,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:41.660Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-email-format",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge\\attachments\\validation-email-format-875c2de91c73889eab9d5bcc38509920533dc972.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-fb6c47c60edc92292eed",
+          "file": "auth-search.spec.js",
+          "line": 80,
+          "column": 1
+        },
+        {
+          "title": "L10-A08: whitespace-only name is rejected by the server",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5289,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:50.669Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-whitespace-name",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge\\attachments\\validation-whitespace-name-e2eed981a0226354c601793e1e7e40be691b7e40.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-1d8b2f31ad5b26402424",
+          "file": "auth-search.spec.js",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "L10-A09: password below six characters is rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2231,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:56.085Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-short-password",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge\\attachments\\validation-short-password-66f696a0ccbc839ffadad3cdcd1570e3c435c5f5.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-1ffa896f0d952d07fc1e",
+          "file": "auth-search.spec.js",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "L10-A10: registration normalizes surrounding spaces and email case",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4348,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:40:58.364Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "registration-normalized",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge\\attachments\\registration-normalized-3eb1cb07ca40134964a34aa0efec1640e3191c55.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-5d373962a080d42c8e78",
+          "file": "auth-search.spec.js",
+          "line": 108,
+          "column": 1
+        },
+        {
+          "title": "L10-A11: logout removes the session after reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7005,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:02.770Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "login-logout",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-A11-logout-removes-the-session-after-reload-msedge\\attachments\\login-logout-607f5407db8aefa64acd680f56f8513d281739ae.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-8690ce7ce5160a5cf398",
+          "file": "auth-search.spec.js",
+          "line": 122,
+          "column": 1
+        },
+        {
+          "title": "L10-S01: existing search ignores case and surrounding spaces",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2024,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:09.838Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "search-existing",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge\\attachments\\search-existing-b508f33f6c765891c4983d68a4f04965b7b56ac0.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-0c3ba2d8c4ad8c871cb8",
+          "file": "auth-search.spec.js",
+          "line": 137,
+          "column": 1
+        },
+        {
+          "title": "L10-S02: missing search shows a useful empty state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2743,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:11.920Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "search-missing",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge\\attachments\\search-missing-51124b29806c831d95650b58863957b139fcb4df.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-28ce07f410149e64a7d4",
+          "file": "auth-search.spec.js",
+          "line": 146,
+          "column": 1
+        },
+        {
+          "title": "L10-S03: clearing search restores the catalog",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2508,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:14.736Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "search-cleared",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-S03-clearing-search-restores-the-catalog-msedge\\attachments\\search-cleared-694a3ee04bb475b4d46348a42900ee668595b178.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-af85d6e283c71999bc5b",
+          "file": "auth-search.spec.js",
+          "line": 155,
+          "column": 1
+        },
+        {
+          "title": "L10-S04: markup in search is rendered as text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1119,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:17.301Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-search-escaping",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge\\attachments\\validation-search-escaping-047f76acd51936a7717609d93611ab7c7175fe57.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a09c3da6096363383614-ce0fb1879370bef510dc",
+          "file": "auth-search.spec.js",
+          "line": 167,
+          "column": 1
+        },
+        {
+          "title": "L10-N01: main, catalog, product, cart and return links work",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30267,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js",
+                        "column": 83,
+                        "line": 193
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('header').getByRole('link', { name: 'ShopKZ', exact: true })\u001b[22m\n\n\n  191 |   await page.getByRole('button', { name: 'Перейти в каталог', exact: true }).click();\n  192 |   await expect(catalogCards(page)).toHaveCount(12);\n> 193 |   await page.locator('header').getByRole('link', { name: 'ShopKZ', exact: true }).click();\n      |                                                                                   ^\n  194 |   await expect(page.getByRole('heading', { name: 'Хорошие вещи. Ваш ритм жизни.' })).toBeVisible();\n  195 |   await evidence(page, testInfo, 'navigation-main');\n  196 | });\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js:193:83"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:18.452Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a09c3da6096363383614-9bc3aa545f36055a9aeb",
+          "file": "auth-search.spec.js",
+          "line": 178,
+          "column": 1
+        },
+        {
+          "title": "L10-N02: browser Back and Forward restore product and cart",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 15488,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/#product\\?id=p001$/\u001b[39m\nReceived string:  \u001b[31m\"about:blank\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    17 × locator resolved to <html>…</html>\u001b[22m\n\u001b[2m       - unexpected value \"about:blank\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/#product\\?id=p001$/\u001b[39m\nReceived string:  \u001b[31m\"about:blank\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    17 × locator resolved to <html>…</html>\u001b[22m\n\u001b[2m       - unexpected value \"about:blank\"\u001b[22m\n\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js:206:22",
+                    "location": {
+                      "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js",
+                      "column": 22,
+                      "line": 206
+                    },
+                    "snippet": "  204 |   await expect(page.getByRole('heading', { name: 'Корзина', exact: true })).toBeVisible();\n  205 |   await page.goBack();\n> 206 |   await expect(page).toHaveURL(/#product\\?id=p001$/);\n      |                      ^\n  207 |   await expect(page.getByRole('heading', { name: PRODUCT_NAME, exact: true })).toBeVisible();\n  208 |   await page.goForward();\n  209 |   await expect(page).toHaveURL(/#cart$/);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js",
+                        "column": 22,
+                        "line": 206
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/#product\\?id=p001$/\u001b[39m\nReceived string:  \u001b[31m\"about:blank\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 7000ms\u001b[22m\n\u001b[2m    17 × locator resolved to <html>…</html>\u001b[22m\n\u001b[2m       - unexpected value \"about:blank\"\u001b[22m\n\n\n  204 |   await expect(page.getByRole('heading', { name: 'Корзина', exact: true })).toBeVisible();\n  205 |   await page.goBack();\n> 206 |   await expect(page).toHaveURL(/#product\\?id=p001$/);\n      |                      ^\n  207 |   await expect(page.getByRole('heading', { name: PRODUCT_NAME, exact: true })).toBeVisible();\n  208 |   await page.goForward();\n  209 |   await expect(page).toHaveURL(/#cart$/);\n    at C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js:206:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:41:50.009Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\tests\\e2e\\auth-search.spec.js",
+                    "column": 22,
+                    "line": 206
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a09c3da6096363383614-6c41de465a7ba1de233b",
+          "file": "auth-search.spec.js",
+          "line": 198,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "checkout.spec.js",
+      "file": "checkout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "E2E-01: independent customer completes checkout and finds the saved order",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9374,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:42:08.273Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "checkout-success",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge\\attachments\\checkout-success-2c1b1427ec2d9d5b58cf48e47267184d10d0a612.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "24e4b3ac21f7f473b7e5-e37f86710f615160c9f5",
+          "file": "checkout.spec.js",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "E2E-02: independent customer sees payment decline without losing the cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10336,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:42:19.301Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "checkout-declined",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge\\attachments\\checkout-declined-6efc030a64725b814684a009b306345843b8a2da.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "24e4b3ac21f7f473b7e5-76af69f9f7e1936ee63d",
+          "file": "checkout.spec.js",
+          "line": 35,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "storefront.spec.js",
+      "file": "storefront.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L10-R360: responsive search, auth forms, cart and filters at 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14038,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:42:29.764Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "mobile-360",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\\attachments\\mobile-360-a181455d76a18a5402926ed7c58b6b47bee1fa6c.png"
+                    },
+                    {
+                      "name": "responsive-registration-360",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\\attachments\\responsive-registration-360-07f546079ee094fd838c1c53c0348f94bf75802e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-61cfbab82565d7968cc3",
+          "file": "storefront.spec.js",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "L10-R390: responsive search, auth forms, cart and filters at 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12913,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:42:43.862Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "mobile-390",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\\attachments\\mobile-390-10fa9b03172fd255db57a18c507b31f57be70a2d.png"
+                    },
+                    {
+                      "name": "responsive-registration-390",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\\attachments\\responsive-registration-390-67c4cbdcfbc26c82bbdf71ad9241e6e1686b0c03.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-f45cf5b13dcfbf5d7b65",
+          "file": "storefront.spec.js",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "L10-R768: responsive search, auth forms, cart and filters at 768px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14829,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:42:56.861Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "mobile-768",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\\attachments\\mobile-768-428017c46960cbe9eb637a613ea2f8ae85b5dc3d.png"
+                    },
+                    {
+                      "name": "responsive-registration-768",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\\attachments\\responsive-registration-768-272712e5251bf49b24595559fd4d3f37349c2eed.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-34fd3ce3447eacfa9e77",
+          "file": "storefront.spec.js",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "L10-R1024: responsive search, auth forms, cart and filters at 1024px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9666,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:43:11.793Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "desktop-1024",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\\attachments\\desktop-1024-350562fcdb5cc3dc4d0ae8524328231999d62644.png"
+                    },
+                    {
+                      "name": "responsive-registration-1024",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\\attachments\\responsive-registration-1024-fd770db7d6136b137a316a71a009e7f455f21bc9.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-c2322f778d1fa81627fd",
+          "file": "storefront.spec.js",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "L10-R1440: responsive search, auth forms, cart and filters at 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20614,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:43:21.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "desktop-1440",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\\attachments\\desktop-1440-14277d9e7dbfcf4d05ecd2508c391299d041176f.png"
+                    },
+                    {
+                      "name": "responsive-registration-1440",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\\attachments\\responsive-registration-1440-92c334eb71ce3e386a392caaa3fc8bc1517fd850.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-ed8b443d5522e2140222",
+          "file": "storefront.spec.js",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "guest theme, wishlist, compare and cart survive reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2980,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:43:42.161Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-1d3623183052123e7ae8",
+          "file": "storefront.spec.js",
+          "line": 73,
+          "column": 1
+        },
+        {
+          "title": "L10-F01: reversed price range is rejected and catalog remains intact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1795,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T13:43:45.212Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "validation-price-range",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\runs\\01-before\\test-results\\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge\\attachments\\validation-price-range-38a54866081ce45aad5582179702e3ce0c5133f3.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1a751405fdc293de64aa-fb174cf7ce98fdc64584",
+          "file": "storefront.spec.js",
+          "line": 85,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-02T13:39:12.634Z",
+    "duration": 529970.561,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 12,
+    "flaky": 0
+  }
+}

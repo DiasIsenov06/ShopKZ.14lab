@@ -1,0 +1,1 @@
+﻿table,id,phase,users,start_elapsed_s,end_elapsed_s,start_utc,end_utc,completed,target_users_observed,criteria_pass,includes_setup,requests,errors,error_rate_pct,mean_ms,median_ms,p90_ms,p95_ms,p99_ms,max_ms,throughput_rps,duration_s,observed_users_min,observed_users_max

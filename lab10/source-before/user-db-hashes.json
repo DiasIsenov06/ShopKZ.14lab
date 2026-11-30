@@ -1,0 +1,17 @@
+﻿[
+    {
+        "name":  "shopkz.db",
+        "size":  4096,
+        "sha256":  null
+    },
+    {
+        "name":  "shopkz.db-shm",
+        "size":  32768,
+        "sha256":  null
+    },
+    {
+        "name":  "shopkz.db-wal",
+        "size":  284312,
+        "sha256":  null
+    }
+]

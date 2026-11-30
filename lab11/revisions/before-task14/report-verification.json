@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-11-09T14:10:30.899442+00:00",
+  "pdf": {
+    "pages": 29,
+    "has_text_on_every_page": true,
+    "no_unicode_replacement_characters": true,
+    "load100_values_visible": true,
+    "actual_word_conversion": false,
+    "generation": "ReportLab from the exact shared report-content.json",
+    "visual_review": {
+      "status": "passed",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "renderer": "Bundled Poppler pdftoppm at 110 dpi",
+      "inspection": "Every final page PNG opened at original resolution; tables, glyphs, figure labels, large screenshots, captions and page breaks checked",
+      "clipping_or_overlap_found": false
+    }
+  },
+  "docx": {
+    "zip_integrity": true,
+    "tables": 15,
+    "embedded_images": 12,
+    "black_text_styles": {
+      "Normal": true,
+      "Title": true,
+      "Subtitle": true,
+      "Heading 1": true,
+      "Heading 2": true,
+      "Caption": true
+    },
+    "word_layout_verified": false,
+    "limitation": "Packaged renderer cannot find LibreOffice; fresh Word COM activation fails HRESULT 80070520. DOCX structure checked; PDF independently rendered and inspected.",
+    "logs": [
+      "logs/word-render.log",
+      "logs/word-com-export.log",
+      "word-render-status.json"
+    ]
+  },
+  "html": {
+    "language_kazakh": true,
+    "image_references": 12,
+    "missing_images": []
+  },
+  "methodology": {
+    "assignments": 20,
+    "control_questions": 20
+  },
+  "outputs": {
+    "report.html": {
+      "bytes": 79072,
+      "sha256": "604735e6ab931f3efca4d50e505d2296d0855f86da22b1ffef7a0141e2ba35e0"
+    },
+    "ShopKZ_Lab11_Report_KZ.docx": {
+      "bytes": 1496188,
+      "sha256": "0bd2135c3b38a3815b9e4d15b6130b15cad27b7ca5636bc9a37ba362e28e9fcd"
+    },
+    "ShopKZ_Lab11_Report_KZ.pdf": {
+      "bytes": 1891178,
+      "sha256": "92da95026f96d77d9df1cc458407c09919349ae0395ef20eae54ee92d03d81b6"
+    },
+    "DEFENSE_RU.md": {
+      "bytes": 13843,
+      "sha256": "33f81ce819ff085b359baf31c69e3444c160819ac659a2a4b52dbea64ab423de"
+    }
+  },
+  "structural_checks_passed": true
+}

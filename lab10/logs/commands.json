@@ -1,0 +1,92 @@
+[
+  {
+    "label": "baseline-check",
+    "command": "npm run check",
+    "startedAt": "2026-11-02T13:38:53.481Z",
+    "finishedAt": "2026-11-02T13:38:54.573Z",
+    "durationMs": 1083,
+    "exitCode": 0,
+    "log": "logs/baseline-check.txt"
+  },
+  {
+    "label": "baseline-system",
+    "command": "npm run test:system",
+    "startedAt": "2026-11-02T13:39:10.926Z",
+    "finishedAt": "2026-11-02T13:39:15.835Z",
+    "durationMs": 4907,
+    "exitCode": 0,
+    "log": "logs/baseline-system.txt"
+  },
+  {
+    "label": "baseline-jest",
+    "command": "npm test -- --json --outputFile=C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\logs\\baseline-jest-jest.json",
+    "startedAt": "2026-11-02T13:39:10.979Z",
+    "finishedAt": "2026-11-02T13:39:31.640Z",
+    "durationMs": 20658,
+    "exitCode": 0,
+    "log": "logs/baseline-jest.txt"
+  },
+  {
+    "label": "before-e2e",
+    "command": "npm run test:e2e --",
+    "startedAt": "2026-11-02T13:39:10.946Z",
+    "finishedAt": "2026-11-02T13:48:05.101Z",
+    "durationMs": 534159,
+    "exitCode": 1,
+    "log": "logs/before-e2e.txt"
+  },
+  {
+    "label": "retest-e2e",
+    "command": "npm run test:e2e -- --grep API-VAL|L10-N01|L10-N02",
+    "startedAt": "2026-11-02T13:49:12.233Z",
+    "finishedAt": "2026-11-02T13:49:38.016Z",
+    "durationMs": 25770,
+    "exitCode": 0,
+    "log": "logs/retest-e2e.txt"
+  },
+  {
+    "label": "regression-check",
+    "command": "npm run check",
+    "startedAt": "2026-11-02T13:50:50.895Z",
+    "finishedAt": "2026-11-02T13:50:51.876Z",
+    "durationMs": 979,
+    "exitCode": 0,
+    "log": "logs/regression-check.txt"
+  },
+  {
+    "label": "regression-system",
+    "command": "npm run test:system",
+    "startedAt": "2026-11-02T13:50:51.999Z",
+    "finishedAt": "2026-11-02T13:50:53.804Z",
+    "durationMs": 1801,
+    "exitCode": 0,
+    "log": "logs/regression-system.txt"
+  },
+  {
+    "label": "regression-jest",
+    "command": "npm test -- --json --outputFile=C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\logs\\regression-jest-jest.json",
+    "startedAt": "2026-11-02T13:50:51.982Z",
+    "finishedAt": "2026-11-02T13:51:05.838Z",
+    "durationMs": 13854,
+    "exitCode": 0,
+    "log": "logs/regression-jest.txt"
+  },
+  {
+    "label": "regression-e2e",
+    "command": "npm run test:e2e --",
+    "startedAt": "2026-11-02T13:50:53.535Z",
+    "finishedAt": "2026-11-02T13:54:18.193Z",
+    "durationMs": 204656,
+    "exitCode": 1,
+    "log": "logs/regression-e2e.txt"
+  },
+  {
+    "label": "independence-e2e",
+    "command": "npm run test:e2e -- --grep E2E-02 --repeat-each=2",
+    "startedAt": "2026-11-02T13:55:24.771Z",
+    "finishedAt": "2026-11-02T13:55:52.344Z",
+    "durationMs": 27572,
+    "exitCode": 0,
+    "log": "logs/independence-e2e.txt"
+  }
+]

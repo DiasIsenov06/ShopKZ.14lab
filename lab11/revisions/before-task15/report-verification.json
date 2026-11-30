@@ -1,0 +1,107 @@
+{
+  "generated_at_utc": "2026-11-09T14:15:34.844747+00:00",
+  "pdf": {
+    "pages": 30,
+    "has_text_on_every_page": true,
+    "no_unicode_replacement_characters": true,
+    "load100_values_visible": true,
+    "actual_word_conversion": false,
+    "generation": "ReportLab from the exact shared report-content.json",
+    "visual_review": {
+      "status": "passed",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "renderer": "Bundled Poppler pdftoppm at 110 dpi",
+      "inspection": "Every final page PNG opened at original resolution; tables, glyphs, figure labels, large screenshots, captions and page breaks checked",
+      "clipping_or_overlap_found": false
+    }
+  },
+  "docx": {
+    "zip_integrity": true,
+    "tables": 16,
+    "embedded_images": 12,
+    "black_text_styles": {
+      "Normal": true,
+      "Title": true,
+      "Subtitle": true,
+      "Heading 1": true,
+      "Heading 2": true,
+      "Caption": true
+    },
+    "word_layout_verified": false,
+    "limitation": "Packaged renderer cannot find LibreOffice; fresh Word COM activation fails HRESULT 80070520. DOCX structure checked; PDF independently rendered and inspected.",
+    "logs": [
+      "logs/word-render.log",
+      "logs/word-com-export.log",
+      "word-render-status.json",
+      "logs/word-render-task14.log"
+    ]
+  },
+  "html": {
+    "language_kazakh": true,
+    "image_references": 12,
+    "missing_images": []
+  },
+  "methodology": {
+    "assignments": 20,
+    "control_questions": 20
+  },
+  "outputs": {
+    "report.html": {
+      "bytes": 83949,
+      "sha256": "617871fe1a46dfbd38dbf86f95a0f1045dde85be5e4fa55a3954dda7194c57ed"
+    },
+    "ShopKZ_Lab11_Report_KZ.docx": {
+      "bytes": 1497772,
+      "sha256": "bf609c3952fb370982f6aca30849d3c73f41e1622f89c4ae6570370ac8bf711e"
+    },
+    "ShopKZ_Lab11_Report_KZ.pdf": {
+      "bytes": 1894363,
+      "sha256": "497007030e9a340c1f831e5c3511390912292d31a8270edcb5b2e2c9ad9e080e"
+    },
+    "DEFENSE_RU.md": {
+      "bytes": 15642,
+      "sha256": "f933ce6c149ee0f74b5183d25b21de4ae0d7c95d8fa8ea385f96d92e81cf814f"
+    }
+  },
+  "structural_checks_passed": true,
+  "task14": {
+    "dedicated_section": "5 1 14 тапсырма Virtual Users баптау",
+    "pdf_pages": [
+      5,
+      6
+    ],
+    "new_load_executed": false,
+    "unique_accounts_and_steady_targets_verified": true
+  }
+}

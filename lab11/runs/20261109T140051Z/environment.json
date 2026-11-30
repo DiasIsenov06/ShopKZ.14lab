@@ -1,0 +1,25 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "logical_cpu_count": 16,
+  "physical_cpu_count": 8,
+  "ram_total_gib": 7.420997619628906,
+  "ram_available_gib_before": 1.2137260437011719,
+  "node": "v24.11.0",
+  "npm": "11.6.1",
+  "python": "3.12.14",
+  "python_executable": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Scripts\\python.exe",
+  "locust": "locust 2.47.0 from C:\\Users\\Mecht\\OneDrive\\������� ����\\������� ����\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\.venv\\Lib\\site-packages\\locust (Python 3.12.14)",
+  "mode": "single local Locust process, headless; single Express process; loopback HTTP; same Windows host",
+  "port": 3111,
+  "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\20261109T140051Z\\test.sqlite",
+  "criteria_sha256": "3c46f589ff64823343c4b63f1a8d311e8182077d4332346504c8f8b80ea7cfa0",
+  "source_hashes": {
+    "server.js": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+    "db.js": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+    "utils.js": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+    "package.json": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0"
+  },
+  "suite_id": "20261109T140051Z",
+  "timestamp_utc": "2026-11-09T14:00:54.388413+00:00"
+}

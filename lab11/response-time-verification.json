@@ -1,0 +1,95 @@
+{
+  "task": 15,
+  "verified_utc": "2026-11-09T14:16:34.448136+00:00",
+  "unit": "milliseconds",
+  "measurement": "Locust HTTP response_time; selected by request completion in [30,90). Median is statistics.median; p90,p95,p99 nearest rank from individual raw times. Not browser rendering.",
+  "profiles": [
+    {
+      "profile": "baseline",
+      "users": 1,
+      "requests": 74,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "mean_ms": 3.9098405379902674,
+      "median_ms": 3.759849991183728,
+      "p90_ms": 5.163899972103536,
+      "p95_ms": 5.6461000349372625,
+      "p99_ms": 8.02170007955283,
+      "max_ms": 8.02170007955283,
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/baseline/requests.jsonl"
+    },
+    {
+      "profile": "load10",
+      "users": 10,
+      "requests": 737,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "mean_ms": 3.811241788132523,
+      "median_ms": 3.4620999358594418,
+      "p90_ms": 5.345200072042644,
+      "p95_ms": 6.152900052256882,
+      "p99_ms": 8.657099911943078,
+      "max_ms": 11.754499981179833,
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load10/requests.jsonl"
+    },
+    {
+      "profile": "load25",
+      "users": 25,
+      "requests": 1843,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "mean_ms": 3.9168823649626723,
+      "median_ms": 3.5777000011876225,
+      "p90_ms": 5.500599974766374,
+      "p95_ms": 6.438000011257827,
+      "p99_ms": 9.137700079008937,
+      "max_ms": 17.26969995070249,
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load25/requests.jsonl"
+    },
+    {
+      "profile": "load50",
+      "users": 50,
+      "requests": 3700,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "mean_ms": 4.680408838872068,
+      "median_ms": 3.9827499422244728,
+      "p90_ms": 6.86849991325289,
+      "p95_ms": 8.431300055235624,
+      "p99_ms": 13.425200013443828,
+      "max_ms": 121.59720005001873,
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load50/requests.jsonl"
+    },
+    {
+      "profile": "load100",
+      "users": 100,
+      "requests": 7380,
+      "window_seconds": [
+        30,
+        90
+      ],
+      "mean_ms": 5.689891462222493,
+      "median_ms": 4.467050021048635,
+      "p90_ms": 8.74129997100681,
+      "p95_ms": 11.438300018198788,
+      "p99_ms": 26.64840000215918,
+      "max_ms": 116.48810002952814,
+      "matches_recorded_summary": true,
+      "source": "runs/20261109T134528Z/load100/requests.jsonl"
+    }
+  ],
+  "all_passed": true,
+  "new_load_runs": false
+}

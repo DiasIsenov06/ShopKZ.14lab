@@ -1,0 +1,8 @@
+{
+  "assignments": 20,
+  "word_table_rows_including_header": 21,
+  "columns": 5,
+  "unique_concrete_paths": 43,
+  "paths_missing_from_word_table": [],
+  "all_passed": true
+}

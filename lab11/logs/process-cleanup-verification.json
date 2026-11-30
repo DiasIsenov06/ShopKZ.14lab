@@ -1,0 +1,456 @@
+{
+  "kind": "real_owned_process_cleanup_integration",
+  "started_utc": "2026-11-09T14:04:13.829956+00:00",
+  "runtime": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\process-cleanup-verify-20261109T140413828965Z",
+  "load_test": false,
+  "application_started": false,
+  "criteria_or_load_windows_changed": false,
+  "cases": [
+    {
+      "mode": "graceful",
+      "created_identities": [
+        {
+          "pid": 15644,
+          "create_time": 1794233054.1640556,
+          "name": "python.exe"
+        },
+        {
+          "pid": 4228,
+          "create_time": 1794233054.1745932,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 13776,
+          "create_time": 1794233054.1967177,
+          "name": "python.exe"
+        },
+        {
+          "pid": 3344,
+          "create_time": 1794233054.3590307,
+          "name": "python.exe"
+        },
+        {
+          "pid": 30764,
+          "create_time": 1794233054.3711288,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 15408,
+          "create_time": 1794233054.3904035,
+          "name": "python.exe"
+        },
+        {
+          "pid": 40376,
+          "create_time": 1794233054.7184143,
+          "name": "python.exe"
+        },
+        {
+          "pid": 29672,
+          "create_time": 1794233054.7297976,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 36860,
+          "create_time": 1794233054.7503016,
+          "name": "python.exe"
+        }
+      ],
+      "fixture_ready_identities": [
+        {
+          "pid": 13776,
+          "create_time": 1794233054.1967177,
+          "name": "python.exe",
+          "role": "parent",
+          "mode": "graceful",
+          "parent_pid": 15644
+        },
+        {
+          "pid": 15408,
+          "create_time": 1794233054.3904035,
+          "name": "python.exe",
+          "role": "child",
+          "mode": "graceful",
+          "parent_pid": 3344
+        },
+        {
+          "pid": 36860,
+          "create_time": 1794233054.7503016,
+          "name": "python.exe",
+          "role": "grandchild",
+          "mode": "graceful",
+          "parent_pid": 40376
+        }
+      ],
+      "owner_metadata": {
+        "owner_runner_pid": 26072,
+        "root_pid": 15644,
+        "root_create_time": 1794233054.1640556,
+        "members": [
+          {
+            "pid": 15644,
+            "create_time": 1794233054.1640556,
+            "name": "python.exe",
+            "classification": "launched_root"
+          },
+          {
+            "pid": 4228,
+            "create_time": 1794233054.1745932,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 13776,
+            "create_time": 1794233054.1967177,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 3344,
+            "create_time": 1794233054.3590307,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 30764,
+            "create_time": 1794233054.3711288,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 15408,
+            "create_time": 1794233054.3904035,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 40376,
+            "create_time": 1794233054.7184143,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 29672,
+            "create_time": 1794233054.7297976,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 36860,
+            "create_time": 1794233054.7503016,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          }
+        ]
+      },
+      "cleanup_elapsed_seconds": 0.18700000003445894,
+      "cleanup_result": {
+        "remaining_owned_pids": [],
+        "actions": [
+          "owned root stdin graceful stop"
+        ],
+        "owned_processes": {
+          "owner_runner_pid": 26072,
+          "root_pid": 15644,
+          "root_create_time": 1794233054.1640556,
+          "members": [
+            {
+              "pid": 15644,
+              "create_time": 1794233054.1640556,
+              "name": "python.exe",
+              "classification": "launched_root"
+            },
+            {
+              "pid": 4228,
+              "create_time": 1794233054.1745932,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 13776,
+              "create_time": 1794233054.1967177,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 3344,
+              "create_time": 1794233054.3590307,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 30764,
+              "create_time": 1794233054.3711288,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 15408,
+              "create_time": 1794233054.3904035,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 40376,
+              "create_time": 1794233054.7184143,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 29672,
+              "create_time": 1794233054.7297976,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 36860,
+              "create_time": 1794233054.7503016,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            }
+          ]
+        }
+      },
+      "remaining_created_identities": [],
+      "control_still_alive": true,
+      "passed": true
+    },
+    {
+      "mode": "forced",
+      "created_identities": [
+        {
+          "pid": 1164,
+          "create_time": 1794233055.42007,
+          "name": "python.exe"
+        },
+        {
+          "pid": 28892,
+          "create_time": 1794233055.4293704,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 33912,
+          "create_time": 1794233055.4511037,
+          "name": "python.exe"
+        },
+        {
+          "pid": 9664,
+          "create_time": 1794233055.6457107,
+          "name": "python.exe"
+        },
+        {
+          "pid": 9492,
+          "create_time": 1794233055.656227,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 39728,
+          "create_time": 1794233055.676674,
+          "name": "python.exe"
+        },
+        {
+          "pid": 40616,
+          "create_time": 1794233055.8890328,
+          "name": "python.exe"
+        },
+        {
+          "pid": 18000,
+          "create_time": 1794233055.9019604,
+          "name": "conhost.exe"
+        },
+        {
+          "pid": 35420,
+          "create_time": 1794233055.9290824,
+          "name": "python.exe"
+        }
+      ],
+      "fixture_ready_identities": [
+        {
+          "pid": 33912,
+          "create_time": 1794233055.4511037,
+          "name": "python.exe",
+          "role": "parent",
+          "mode": "forced",
+          "parent_pid": 1164
+        },
+        {
+          "pid": 39728,
+          "create_time": 1794233055.676674,
+          "name": "python.exe",
+          "role": "child",
+          "mode": "forced",
+          "parent_pid": 9664
+        },
+        {
+          "pid": 35420,
+          "create_time": 1794233055.9290824,
+          "name": "python.exe",
+          "role": "grandchild",
+          "mode": "forced",
+          "parent_pid": 40616
+        }
+      ],
+      "owner_metadata": {
+        "owner_runner_pid": 26072,
+        "root_pid": 1164,
+        "root_create_time": 1794233055.42007,
+        "members": [
+          {
+            "pid": 1164,
+            "create_time": 1794233055.42007,
+            "name": "python.exe",
+            "classification": "launched_root"
+          },
+          {
+            "pid": 28892,
+            "create_time": 1794233055.4293704,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 33912,
+            "create_time": 1794233055.4511037,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 9664,
+            "create_time": 1794233055.6457107,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 9492,
+            "create_time": 1794233055.656227,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 39728,
+            "create_time": 1794233055.676674,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 40616,
+            "create_time": 1794233055.8890328,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 18000,
+            "create_time": 1794233055.9019604,
+            "name": "conhost.exe",
+            "classification": "observed_descendant"
+          },
+          {
+            "pid": 35420,
+            "create_time": 1794233055.9290824,
+            "name": "python.exe",
+            "classification": "observed_descendant"
+          }
+        ]
+      },
+      "cleanup_elapsed_seconds": 8.28200000000652,
+      "cleanup_result": {
+        "remaining_owned_pids": [],
+        "actions": [
+          "owned root interrupt",
+          "terminate owned PID 35420",
+          "terminate owned PID 18000",
+          "terminate owned PID 40616",
+          "terminate owned PID 39728",
+          "terminate owned PID 9492",
+          "terminate owned PID 9664",
+          "terminate owned PID 33912",
+          "terminate owned PID 28892",
+          "terminate owned PID 1164"
+        ],
+        "owned_processes": {
+          "owner_runner_pid": 26072,
+          "root_pid": 1164,
+          "root_create_time": 1794233055.42007,
+          "members": [
+            {
+              "pid": 1164,
+              "create_time": 1794233055.42007,
+              "name": "python.exe",
+              "classification": "launched_root"
+            },
+            {
+              "pid": 28892,
+              "create_time": 1794233055.4293704,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 33912,
+              "create_time": 1794233055.4511037,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 9664,
+              "create_time": 1794233055.6457107,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 9492,
+              "create_time": 1794233055.656227,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 39728,
+              "create_time": 1794233055.676674,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 40616,
+              "create_time": 1794233055.8890328,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 18000,
+              "create_time": 1794233055.9019604,
+              "name": "conhost.exe",
+              "classification": "observed_descendant"
+            },
+            {
+              "pid": 35420,
+              "create_time": 1794233055.9290824,
+              "name": "python.exe",
+              "classification": "observed_descendant"
+            }
+          ]
+        }
+      },
+      "remaining_created_identities": [],
+      "control_still_alive": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "control_processes": [
+    {
+      "pid": 29856,
+      "create_time": 1794233053.8670108,
+      "name": "python.exe"
+    },
+    {
+      "pid": 36404,
+      "create_time": 1794233053.877374,
+      "name": "conhost.exe"
+    },
+    {
+      "pid": 23648,
+      "create_time": 1794233053.9078007,
+      "name": "python.exe"
+    }
+  ],
+  "control_finally_stopped": true,
+  "remaining_test_created_processes": [],
+  "finished_utc": "2026-11-09T14:04:24.575604+00:00"
+}

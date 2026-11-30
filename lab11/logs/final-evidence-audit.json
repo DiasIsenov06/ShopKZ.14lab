@@ -1,0 +1,316 @@
+{
+  "created_utc": "2026-11-09T14:05:30.771063+00:00",
+  "method": "Read only previously recorded PIDs; compare recorded creation identity when available, otherwise detect reuse after last recorded observation. No process signalled and no machine-wide process search.",
+  "processes_signalled": 0,
+  "known_process_checks": [
+    {
+      "pid": 14864,
+      "sources": [
+        "runs\\20261109T133525Z\\owned-processes.json"
+      ],
+      "last_known_epoch": 1794231331.574753,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 15436,
+      "sources": [
+        "runs\\20261109T133525Z\\smoke\\pids.json"
+      ],
+      "last_known_epoch": 1794231335.242694,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 20476,
+      "sources": [
+        "runs\\20261109T134528Z\\owned-processes.json"
+      ],
+      "last_known_epoch": 1794231931.9278502,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 24840,
+      "sources": [
+        "runs\\20261109T134528Z\\baseline\\pids.json",
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232077.274154,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 22624,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl",
+        "runs\\20261109T134528Z\\load10\\pids.json"
+      ],
+      "last_known_epoch": 1794232179.5700727,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 14260,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl",
+        "runs\\20261109T134528Z\\load100\\pids.json"
+      ],
+      "last_known_epoch": 1794232490.0948553,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 9876,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl",
+        "runs\\20261109T134528Z\\load25\\pids.json"
+      ],
+      "last_known_epoch": 1794232283.0088239,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 37388,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl",
+        "runs\\20261109T134528Z\\load50\\pids.json"
+      ],
+      "last_known_epoch": 1794232385.7185798,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 14768,
+      "sources": [
+        "runs\\20261109T134528Z\\smoke\\pids.json"
+      ],
+      "last_known_epoch": 1794231932.4603035,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 10720,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl",
+        "runs\\20261109T134528Z\\stress\\pids.json"
+      ],
+      "last_known_epoch": 1794232769.3526466,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 24200,
+      "sources": [
+        "runs\\20261109T134528Z\\warmup\\pids.json"
+      ],
+      "last_known_epoch": 1794231954.5371976,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 39400,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232077.274154,
+      "expected_create_times": [],
+      "current_create_time": 1794232646.6876295,
+      "status": "pid_reused_after_last_observation"
+    },
+    {
+      "pid": 39808,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232077.274154,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 28980,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232179.5700727,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 20488,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232179.5700727,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 38192,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232283.0088239,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 4044,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232283.0088239,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 40848,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232385.7185798,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 17884,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232385.7185798,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 30700,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232490.0948553,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 18308,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232490.0948553,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 13212,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232769.3526466,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 33164,
+      "sources": [
+        "runs\\20261109T134528Z\\generator-process-tree.jsonl"
+      ],
+      "last_known_epoch": 1794232769.3526466,
+      "expected_create_times": [],
+      "status": "not_running"
+    },
+    {
+      "pid": 31820,
+      "sources": [
+        "runs\\20261109T140051Z\\cleanup.json",
+        "runs\\20261109T140051Z\\owned-processes.json"
+      ],
+      "last_known_epoch": 1794233023.780159,
+      "expected_create_times": [
+        1794232854.4031253,
+        1794232854.4031253
+      ],
+      "status": "not_running"
+    },
+    {
+      "pid": 30524,
+      "sources": [
+        "runs\\20261109T140051Z\\cleanup.json",
+        "runs\\20261109T140051Z\\owned-processes.json"
+      ],
+      "last_known_epoch": 1794233023.780159,
+      "expected_create_times": [
+        1794232854.4102309,
+        1794232854.4102309
+      ],
+      "status": "not_running"
+    },
+    {
+      "pid": 3004,
+      "sources": [
+        "runs\\20261109T140051Z\\spike\\pids.json"
+      ],
+      "last_known_epoch": 1794233023.4589705,
+      "expected_create_times": [
+        1794232854.9442892
+      ],
+      "status": "not_running"
+    },
+    {
+      "pid": 32964,
+      "sources": [
+        "runs\\20261109T140051Z\\spike\\pids.json"
+      ],
+      "last_known_epoch": 1794233023.4589705,
+      "expected_create_times": [
+        1794232854.9586728
+      ],
+      "status": "not_running"
+    },
+    {
+      "pid": 22684,
+      "sources": [
+        "runs\\20261109T140051Z\\spike\\pids.json"
+      ],
+      "last_known_epoch": 1794233023.4589705,
+      "expected_create_times": [
+        1794232854.9854257
+      ],
+      "status": "not_running"
+    }
+  ],
+  "matching_or_unresolved_known_processes_alive": [],
+  "user_database_before": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_after": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_unchanged": true,
+  "application_source_checks": {
+    "server.js": {
+      "before": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+      "after": "9a81e86b6e1538735ef9d01131a8af43b5066e4b13b23826bd8a447c36b02ce7",
+      "unchanged": true
+    },
+    "db.js": {
+      "before": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+      "after": "baa4d409162ded462a16be60efe70cb27fe298e1fa2d7a1bc0a4c152f144c2db",
+      "unchanged": true
+    },
+    "utils.js": {
+      "before": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+      "after": "f7d3da361cf0ff316684182ae1059c24fe83ff8c1c172256e161c5dd290525f6",
+      "unchanged": true
+    },
+    "package.json": {
+      "before": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0",
+      "after": "14f023f34c0de5025c8d3d21aceafbe8a83c1b02e2e67301af8a2bd25afc47c0",
+      "unchanged": true
+    }
+  },
+  "all_application_sources_unchanged": true,
+  "bundled_methodology_pdf_sha256": "6f8597368403da53cf9f8628241ed2c34dc8193efaabbbe89401ecc713f8dfde"
+}

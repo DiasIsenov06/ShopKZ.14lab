@@ -1,0 +1,6 @@
+﻿{
+    "source":  "ShopKZ_Modern_Complete.rar",
+    "sha256":  "2EF5BE4263C2F1AAC042F6EBB238F7C1DDBCFFC46887DBB11109496F90B80867",
+    "operation":  "Only node_modules restored offline after blocked npm ci",
+    "time":  "2026-11-02T18:38:32.0876847+05:00"
+}

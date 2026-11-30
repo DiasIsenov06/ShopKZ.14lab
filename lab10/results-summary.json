@@ -1,0 +1,1084 @@
+{
+  "generatedAt": "2026-11-02T14:01:59.667Z",
+  "environment": {
+    "os": "Windows",
+    "node": "v24.11.0",
+    "npm": "11.6.1",
+    "playwright": "1.63.0",
+    "browser": "Microsoft Edge 156.0.4314.58 (Chromium); headless=true",
+    "requestedEngines": "Chromium / Firefox / WebKit: конфигурацияланған; бинарлар жоқ болғандықтан UI іске қосылмады",
+    "dbIsolation": "Жеке runId және browser project үшін lab10/runs/<runId>/databases/<project>.db; негізгі shopkz.db қолданылмайды",
+    "dbPreservation": "SHA-256: unchanged=true; shopkz.db, WAL және SHM салыстырылды. Толық дәлел: logs/user-db-preservation.json",
+    "dependencies": "npm ci сәтті аяқталмаған; node_modules жергілікті RAR архивінен offline қалпына келтірілген",
+    "dependencyRestore": {
+      "source": "ShopKZ_Modern_Complete.rar",
+      "sha256": "2EF5BE4263C2F1AAC042F6EBB238F7C1DDBCFFC46887DBB11109496F90B80867",
+      "operation": "Only node_modules restored offline after blocked npm ci",
+      "time": "2026-11-02T18:38:32.0876847+05:00"
+    }
+  },
+  "commands": [
+    {
+      "label": "npm ci (бірінші әрекет)",
+      "command": "npm ci",
+      "exitCode": -4048,
+      "durationMs": null,
+      "log": "logs/npm-ci.txt"
+    },
+    {
+      "label": "npm ci retry (оқшау npm cache)",
+      "command": "npm ci",
+      "exitCode": 1,
+      "durationMs": null,
+      "log": "logs/npm-ci-retry.txt"
+    },
+    {
+      "label": "Playwright Chromium install",
+      "command": "node node_modules/@playwright/test/cli.js install chromium firefox webkit",
+      "exitCode": 1,
+      "durationMs": null,
+      "log": "logs/browser-install.txt"
+    },
+    {
+      "label": "Playwright Firefox/WebKit install",
+      "command": "node node_modules/@playwright/test/cli.js install firefox webkit",
+      "exitCode": 1,
+      "durationMs": null,
+      "log": "logs/browser-install-firefox-webkit.txt"
+    },
+    {
+      "label": "Playwright WebKit install",
+      "command": "node node_modules/@playwright/test/cli.js install webkit",
+      "exitCode": 1,
+      "durationMs": null,
+      "log": "logs/browser-install-webkit.txt"
+    },
+    {
+      "label": "baseline-check",
+      "command": "npm run check",
+      "startedAt": "2026-11-02T13:38:53.481Z",
+      "finishedAt": "2026-11-02T13:38:54.573Z",
+      "durationMs": 1083,
+      "exitCode": 0,
+      "log": "logs/baseline-check.txt"
+    },
+    {
+      "label": "baseline-system",
+      "command": "npm run test:system",
+      "startedAt": "2026-11-02T13:39:10.926Z",
+      "finishedAt": "2026-11-02T13:39:15.835Z",
+      "durationMs": 4907,
+      "exitCode": 0,
+      "log": "logs/baseline-system.txt",
+      "testCounts": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "total": 8,
+        "type": "System HTTP/API (браузерсіз)"
+      }
+    },
+    {
+      "label": "baseline-jest",
+      "command": "npm test -- --json --outputFile=C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\logs\\baseline-jest-jest.json",
+      "startedAt": "2026-11-02T13:39:10.979Z",
+      "finishedAt": "2026-11-02T13:39:31.640Z",
+      "durationMs": 20658,
+      "exitCode": 0,
+      "log": "logs/baseline-jest.txt",
+      "testCounts": {
+        "passed": 49,
+        "failed": 0,
+        "skipped": 0,
+        "total": 49,
+        "type": "Jest (unit/integration/acceptance)"
+      }
+    },
+    {
+      "label": "before-e2e",
+      "command": "npm run test:e2e --",
+      "startedAt": "2026-11-02T13:39:10.946Z",
+      "finishedAt": "2026-11-02T13:48:05.101Z",
+      "durationMs": 534159,
+      "exitCode": 1,
+      "log": "logs/before-e2e.txt"
+    },
+    {
+      "label": "retest-e2e",
+      "command": "npm run test:e2e -- --grep API-VAL|L10-N01|L10-N02",
+      "startedAt": "2026-11-02T13:49:12.233Z",
+      "finishedAt": "2026-11-02T13:49:38.016Z",
+      "durationMs": 25770,
+      "exitCode": 0,
+      "log": "logs/retest-e2e.txt"
+    },
+    {
+      "label": "regression-check",
+      "command": "npm run check",
+      "startedAt": "2026-11-02T13:50:50.895Z",
+      "finishedAt": "2026-11-02T13:50:51.876Z",
+      "durationMs": 979,
+      "exitCode": 0,
+      "log": "logs/regression-check.txt"
+    },
+    {
+      "label": "regression-system",
+      "command": "npm run test:system",
+      "startedAt": "2026-11-02T13:50:51.999Z",
+      "finishedAt": "2026-11-02T13:50:53.804Z",
+      "durationMs": 1801,
+      "exitCode": 0,
+      "log": "logs/regression-system.txt",
+      "testCounts": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "total": 8,
+        "type": "System HTTP/API (браузерсіз)"
+      }
+    },
+    {
+      "label": "regression-jest",
+      "command": "npm test -- --json --outputFile=C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\logs\\regression-jest-jest.json",
+      "startedAt": "2026-11-02T13:50:51.982Z",
+      "finishedAt": "2026-11-02T13:51:05.838Z",
+      "durationMs": 13854,
+      "exitCode": 0,
+      "log": "logs/regression-jest.txt",
+      "testCounts": {
+        "passed": 49,
+        "failed": 0,
+        "skipped": 0,
+        "total": 49,
+        "type": "Jest (unit/integration/acceptance)"
+      }
+    },
+    {
+      "label": "regression-e2e",
+      "command": "npm run test:e2e --",
+      "startedAt": "2026-11-02T13:50:53.535Z",
+      "finishedAt": "2026-11-02T13:54:18.193Z",
+      "durationMs": 204656,
+      "exitCode": 1,
+      "log": "logs/regression-e2e.txt"
+    },
+    {
+      "label": "independence-e2e",
+      "command": "npm run test:e2e -- --grep E2E-02 --repeat-each=2",
+      "startedAt": "2026-11-02T13:55:24.771Z",
+      "finishedAt": "2026-11-02T13:55:52.344Z",
+      "durationMs": 27572,
+      "exitCode": 0,
+      "log": "logs/independence-e2e.txt"
+    }
+  ],
+  "runs": [
+    {
+      "id": "01-before",
+      "phase": "Түзетуге дейінгі бастапқы тексеру",
+      "stats": {
+        "passed": 24,
+        "failed": 12,
+        "skipped": 0,
+        "notRun": 0,
+        "environmentFailed": 0,
+        "total": 36
+      },
+      "startedAt": "2026-11-02T13:39:12.634Z",
+      "durationMs": 529970.561,
+      "playwrightStats": {
+        "startTime": "2026-11-02T13:39:12.634Z",
+        "duration": 529970.561,
+        "expected": 24,
+        "skipped": 0,
+        "unexpected": 12,
+        "flaky": 0
+      },
+      "projects": [
+        {
+          "name": "api",
+          "engine": "HTTP/API (браузерсіз)",
+          "passed": 0,
+          "failed": 10,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 10
+        },
+        {
+          "name": "msedge",
+          "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+          "passed": 24,
+          "failed": 2,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 26
+        }
+      ],
+      "report": "runs/01-before/html-report/index.html",
+      "json": "runs/01-before/results.json",
+      "errors": []
+    },
+    {
+      "id": "02-retest",
+      "phase": "Құлаған тексерулердің retest нәтижесі",
+      "stats": {
+        "passed": 14,
+        "failed": 0,
+        "skipped": 0,
+        "notRun": 0,
+        "environmentFailed": 0,
+        "total": 14
+      },
+      "startedAt": "2026-11-02T13:49:14.266Z",
+      "durationMs": 23623.146999999997,
+      "playwrightStats": {
+        "startTime": "2026-11-02T13:49:14.266Z",
+        "duration": 23623.146999999997,
+        "expected": 14,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "projects": [
+        {
+          "name": "api",
+          "engine": "HTTP/API (браузерсіз)",
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 12
+        },
+        {
+          "name": "msedge",
+          "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 2
+        }
+      ],
+      "report": "runs/02-retest/html-report/index.html",
+      "json": "runs/02-retest/results.json",
+      "errors": []
+    },
+    {
+      "id": "03-regression-all",
+      "phase": "Толық regression және барлық сұралған қозғалтқышты іске қосу әрекеті",
+      "stats": {
+        "passed": 38,
+        "failed": 78,
+        "skipped": 0,
+        "notRun": 0,
+        "environmentFailed": 78,
+        "total": 116
+      },
+      "startedAt": "2026-11-02T13:50:55.130Z",
+      "durationMs": 201815.68800000002,
+      "playwrightStats": {
+        "startTime": "2026-11-02T13:50:55.130Z",
+        "duration": 201815.68800000002,
+        "expected": 38,
+        "skipped": 0,
+        "unexpected": 78,
+        "flaky": 0
+      },
+      "projects": [
+        {
+          "name": "chromium",
+          "engine": "Playwright Chromium",
+          "passed": 0,
+          "failed": 26,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 26,
+          "total": 26
+        },
+        {
+          "name": "firefox",
+          "engine": "Playwright Firefox",
+          "passed": 0,
+          "failed": 26,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 26,
+          "total": 26
+        },
+        {
+          "name": "webkit",
+          "engine": "Playwright WebKit",
+          "passed": 0,
+          "failed": 26,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 26,
+          "total": 26
+        },
+        {
+          "name": "msedge",
+          "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+          "passed": 26,
+          "failed": 0,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 26
+        },
+        {
+          "name": "api",
+          "engine": "HTTP/API (браузерсіз)",
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 12
+        }
+      ],
+      "report": "runs/03-regression-all/html-report/index.html",
+      "json": "runs/03-regression-all/results.json",
+      "errors": []
+    },
+    {
+      "id": "04-independence",
+      "phase": "Checkout decline жеке қайталау: тест ретіне тәуелсіздік",
+      "stats": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "notRun": 0,
+        "environmentFailed": 0,
+        "total": 2
+      },
+      "startedAt": "2026-11-02T13:55:26.541Z",
+      "durationMs": 25725.138000000003,
+      "playwrightStats": {
+        "startTime": "2026-11-02T13:55:26.541Z",
+        "duration": 25725.138000000003,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "projects": [
+        {
+          "name": "msedge",
+          "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "notRun": 0,
+          "environmentFailed": 0,
+          "total": 2
+        }
+      ],
+      "report": "runs/04-independence/html-report/index.html",
+      "json": "runs/04-independence/results.json",
+      "errors": []
+    }
+  ],
+  "defects": [
+    {
+      "id": "APP-01",
+      "type": "Қолданба дефекті",
+      "severity": "Critical",
+      "title": "Себет саны тексерілмеген: теріс тапсырыс пен қордың жасанды өсуі",
+      "tests": [
+        "API-VAL-01",
+        "API-VAL-02",
+        "API-VAL-03",
+        "API-VAL-04",
+        "API-VAL-05",
+        "API-VAL-06"
+      ],
+      "steps": [
+        "Жеке тест пайдаланушысын тіркеу.",
+        "POST /api/cart: p012, qty=-2 (қосымша бөлек тесттерде 1.5, invalid, null); PUT арқылы бөлшек сан жіберу.",
+        "Теріс себетпен ewallet тапсырысын жіберіп, тапсырыс пен қойма санын тексеру."
+      ],
+      "expected": "Жарамсыз сан 400 қатесімен қабылданбайды; себет өзгермейді; теріс тапсырыс құрылмайды, қойма қоры өспейді.",
+      "actual": "Бастапқы іске қосуда теріс/бөлшек сан 200 арқылы сақталды; invalid мәні SQLite қатесіне әкелді; null саны 1 ретінде қабылданды. API-VAL-06 тапсырысы total=-31800 болып сақталып, p012 қоры 11-ден 13-ке өсті.",
+      "cause": "POST qty||1 және Math.min қолданды, санның бүтіндігі мен таңбасы тексерілмеді; тапсырыста теріс qty stock - qty есебіне жетті.",
+      "fix": "POST/PUT үшін Number.isSafeInteger және рұқсат етілген сан шегі; тапсырыс алдында себет санын қосымша тексеру. Қалыпты default qty, қор шегі және PUT qty=0 жою әрекеті regression API-VAL-11/12 арқылы сақталды. Тексерулер: API-VAL-01, API-VAL-02, API-VAL-03, API-VAL-04, API-VAL-05, API-VAL-06.",
+      "files": [
+        "server.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/validation-api-API-VAL-01--29543-y-without-changing-the-cart-api/error-context.md",
+        "runs/01-before/test-results/validation-api-API-VAL-01--29543-y-without-changing-the-cart-api/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "APP-02",
+      "type": "Қолданба дефекті",
+      "severity": "High",
+      "title": "Белгісіз төлем әдісімен тапсырыс қабылданды",
+      "tests": [
+        "API-VAL-07"
+      ],
+      "steps": [
+        "Жеке клиент себетіне p012 қосу.",
+        "POST /api/orders: payment=unsupported-payment, жарамды мекенжай мен телефон.",
+        "Жауапты, себет пен қорды салыстыру."
+      ],
+      "expected": "400 қатесі; себет пен қор өзгермейді.",
+      "actual": "200 жауабымен тапсырыс құрылды; қор азайды және себет тазаланды.",
+      "cause": "Карта тек payment===card кезінде тексерілді, өзге төлемдер үшін allowlist болмады.",
+      "fix": "Тек card және ewallet төлемдеріне рұқсат берілді. Тексерулер: API-VAL-07.",
+      "files": [
+        "server.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api/error-context.md",
+        "runs/01-before/test-results/validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "APP-03",
+      "type": "Қолданба дефекті",
+      "severity": "Medium",
+      "title": "Картаның мүмкін емес және өтіп кеткен мерзімі қабылданды",
+      "tests": [
+        "API-VAL-08"
+      ],
+      "steps": [
+        "Жеке клиенттің себетін дайындау.",
+        "Жарамды оқу картасымен 99/99, кейін 01/20 мерзімдерін бөлек жіберу."
+      ],
+      "expected": "Мүмкін емес ай және өткен мерзім 400 арқылы қабылданбайды; тапсырыс құрылмайды.",
+      "actual": "Бастапқы іске қосу жарамсыз мерзімдерге тапсырыс құруға мүмкіндік берді.",
+      "cause": "Мерзім тек MM/YY regex пішімімен тексерілді; ай аралығы мен ағымдағы ай салыстырылмады.",
+      "fix": "Ай 1..12 аралығында және жыл/ай ағымдағы күннен ерте емес екені тексеріледі. Тексерулер: API-VAL-08.",
+      "files": [
+        "server.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api/error-context.md",
+        "runs/01-before/test-results/validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "APP-04",
+      "type": "Қолданба дефекті",
+      "severity": "Medium",
+      "title": "Әкімші теріс қойма қалдығын сақтай алды",
+      "tests": [
+        "API-VAL-09"
+      ],
+      "steps": [
+        "Тест әкімшісімен кіру.",
+        "POST /api/admin/products: price=100, stock=-1.",
+        "Жауапты тексеру; бастапқы қате қабылданса, тек осы тесттің уақытша тауарын жою."
+      ],
+      "expected": "400 қатесі; жарамсыз тауар құрылмайды.",
+      "actual": "200 жауабымен теріс қалдықты уақытша тауар құрылды.",
+      "cause": "Жаңа тауар endpoint-інде stock санын тексеру болмады.",
+      "fix": "Жаңа және өңделетін тауар үшін ақырлы, бүтін, теріс емес stock валидациясы қосылды. Тексерулер: API-VAL-09.",
+      "files": [
+        "server.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/validation-api-API-VAL-09--3b14b-product-with-negative-stock-api/error-context.md",
+        "runs/01-before/test-results/validation-api-API-VAL-09--3b14b-product-with-negative-stock-api/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "APP-05",
+      "type": "Қолданба дефекті",
+      "severity": "Medium",
+      "title": "Сан емес баға SQLite 500 қатесіне жетті",
+      "tests": [
+        "API-VAL-10"
+      ],
+      "steps": [
+        "Тест әкімшісімен кіру; p012 бастапқы мәнін алу.",
+        "PUT /api/admin/products/p012: price=invalid, қалған өрістер бастапқы мәнде.",
+        "HTTP жауабын және тауардың өзгермегенін тексеру."
+      ],
+      "expected": "400 JSON валидация қатесі; тауар өзгермейді.",
+      "actual": "Бастапқы іске қосуда қате баға 500 SQLite қатесіне жетті.",
+      "cause": "Салыстыру тек price<0 мәнін тексерді; NaN бұл шарттан өтіп, SQLite NOT NULL шектеуіне жетті.",
+      "fix": "Сақтауға дейін Number.isFinite, бүтіндік және теріс емес мән тексеріледі. Тексерулер: API-VAL-10.",
+      "files": [
+        "server.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/validation-api-API-VAL-10--34419-e-and-preserves-the-product-api/error-context.md",
+        "runs/01-before/test-results/validation-api-API-VAL-10--34419-e-and-preserves-the-product-api/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "APP-06",
+      "type": "Қолданба дефекті",
+      "severity": "Medium",
+      "title": "Браузер Back/Forward алдыңғы бет күйін қалпына келтірмеді",
+      "tests": [
+        "L10-N02"
+      ],
+      "steps": [
+        "Негізгі бетті ашу; тауар карточкасына, кейін себетке өту.",
+        "Браузер Back, кейін Forward әрекетін орындау.",
+        "URL және көрінетін бет тақырыбын тексеру."
+      ],
+      "expected": "Back карточканы, Forward себетті қалпына келтіреді.",
+      "actual": "Бастапқы L10-N02 алдыңғы карточка күйін қайтара алмады; жаңа беттер тарихта жеке сақталмады.",
+      "cause": "syncUrl әр навигацияны history.replaceState арқылы сол бір жазбаға жазды; бос hash үй беті ретінде қайта оқылмады.",
+      "fix": "URL hash өзгергенде history.pushState қолданылады; бос hash үшін home күйі анықталады. L10-N01/N02 және іздеу/жаңарту сценарийлері қайта тексерілді. Тексерулер: L10-N02.",
+      "files": [
+        "public/enhancements.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/error-context.md",
+        "runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/trace.zip"
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "TEST-FIX-01",
+      "title": "Логотиптің қолжетімді атауын нақтылау (L10-N01)",
+      "type": "Тест / locator қатесі",
+      "expected": "Логотип сілтемесі арқылы негізгі бетке қайту.",
+      "actual": "Браузер қолжетімді атауды Shop KZ деп берді; exact ShopKZ locator тайм-аутпен аяқталды.",
+      "cause": "Shop және KZ бөлек HTML элементтерінде орналасқандықтан қолжетімді атауда бос орын бар. Бұл қолданба әрекетінің дефекті емес.",
+      "files": [
+        "tests/e2e/auth-search.spec.js"
+      ],
+      "before": [
+        "runs/01-before/results.json",
+        "runs/01-before/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/error-context.md",
+        "runs/01-before/test-results/auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge/trace.zip"
+      ],
+      "fix": "Header ішіндегі link ролі сақталып, атауы /^Shop\\s*KZ$/i үлгісімен тексеріледі. Бизнес assertions өзгертілген жоқ.",
+      "severity": "Medium",
+      "steps": [
+        "Негізгі беттен Каталог, тауар және себет навигациясын орындау.",
+        "Логотип сілтемесін exact ShopKZ атауымен іздеу."
+      ],
+      "after": [
+        "runs/02-retest/results.json",
+        "runs/03-regression-all/results.json"
+      ],
+      "status": "Түзетілді; retest және regression өтті"
+    },
+    {
+      "id": "ENV-01",
+      "type": "Орта / тәуелділіктер",
+      "severity": "Орнатуды шектейді",
+      "title": "npm ci аяқталмады; тәуелділіктер жергілікті архивтен қалпына келтірілді",
+      "steps": [
+        "npm ci іске қосу.",
+        "Жүктелген native DLL құлпы жойылған соң оқшау npm cache көмегімен қайта орындау."
+      ],
+      "expected": "npm ci lock-файл бойынша тәуелділіктерді орнатады.",
+      "actual": "Бірінші әрекет better_sqlite3.node unlink EPERM қатесімен тоқтады; қайта әрекет npm Exit handler never called және желі EACCES шектеуімен аяқталды.",
+      "cause": "Windows файл құлпы және шектеулі желі ортасы.",
+      "fix": "Қолжетімді жергілікті ShopKZ_Modern_Complete.rar архивінен тек node_modules қалпына келтірілді; бұл npm ci сәтті өтті деп көрсетілмейді.",
+      "files": [],
+      "before": [
+        "logs/npm-ci.txt",
+        "logs/npm-ci-retry.txt"
+      ],
+      "after": [
+        "logs/offline-dependencies.json",
+        "logs/npm-ls-stderr.txt"
+      ],
+      "status": "Шектеу сақталған; offline қалпына келтіру қолданылды"
+    },
+    {
+      "id": "ENV-02",
+      "type": "Орта / браузер бинарлары",
+      "severity": "Үш қозғалтқыш тексерілмеді",
+      "title": "Playwright браузер жүктемелеріне желілік EACCES; іске қосылатын файл жоқ",
+      "steps": [
+        "Chromium, Firefox және WebKit үшін playwright install орындау.",
+        "Толық regression жиынтығында үш жобаны іске қосуға әрекет жасау."
+      ],
+      "expected": "Сұралған үш қозғалтқышта UI сценарийлері орындалады.",
+      "actual": "CDN жүктемелері EACCES/Download failure арқылы тоқтады. Толық іске қосуда missing executable қателері бар; тест браузер бетіне жетпеді.",
+      "cause": "Қажетті бинарлар орнатылмаған және желілік шектеу жүктеуге мүмкіндік бермеді.",
+      "fix": "Орнатылған Microsoft Edge channel=msedge арқылы бөлек нақты headless UI тексеруі жасалды. Үш қозғалтқышта өтпеген тексерулер сәтті болып саналмайды.",
+      "files": [
+        "playwright.config.js"
+      ],
+      "before": [
+        "logs/browser-install.txt",
+        "logs/browser-install-firefox-webkit.txt",
+        "logs/browser-install-webkit.txt"
+      ],
+      "after": [
+        "runs/03-regression-all/results.json",
+        "logs/browser-environment.json"
+      ],
+      "status": "Орта шектеуі сақталған; Edge баламасы бөлек көрсетілген"
+    },
+    {
+      "id": "ENV-03",
+      "type": "Тест ортасы / Windows lifecycle",
+      "severity": "Medium",
+      "title": "Windows-та оқшау test-server аяқталуы тоқтап қалды",
+      "steps": [
+        "Бастапқы 01-before жиынтығын іске қосу.",
+        "Тесттер аяқталғаннан кейін сервер teardown аяқталуын бақылау."
+      ],
+      "expected": "Тест серверлері жабылып, есептер мен процесс уақтылы аяқталады.",
+      "actual": "Бастапқы 36 тесттен кейін Windows teardown аяқталмай қалды; нақты осы тесттің сервер PID-тері тоқтатылған соң есеп жазылды. Playwright duration=529970.561 ms.",
+      "cause": "Шектеулі Windows сессиясында Playwright server process-tree тоқтатуы күтілді; бұл пайдаланушы интерфейсінің assertion қатесі емес.",
+      "fix": "Тек тест серверіне identity endpoint, runId және PID жазбасы қосылды; global-teardown сол сәйкестікпен нақты өз процесін тоқтатады. 02-retest таза аяқталды: 23623.146999999997 ms.",
+      "files": [
+        "playwright.config.js",
+        "lab10/tools/test-server.cjs",
+        "lab10/tools/global-teardown.cjs"
+      ],
+      "before": [
+        "logs/before-e2e.txt",
+        "runs/01-before/results.json"
+      ],
+      "after": [
+        "logs/retest-e2e.txt",
+        "runs/02-retest/results.json"
+      ],
+      "status": "Түзетілді; кейінгі іске қосу таза аяқталды"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "screenshots/03-login-success.png",
+      "caption": "Сәтті Login: нақты Microsoft Edge ішіндегі пайдаланушы күйі.",
+      "runId": "03-regression-all",
+      "testId": "L10-A01",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/auth-search-L10-A01-valid-login-opens-the-customer-session-msedge/attachments/login-success-e0369b475e656fb853af76eb108e227acafdb248.png"
+    },
+    {
+      "path": "screenshots/03-registration-success.png",
+      "caption": "Registration: бірегей аккаунтпен тіркелу және жаңартудан кейінгі күй.",
+      "runId": "03-regression-all",
+      "testId": "L10-A03",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge/attachments/registration-success-16f10f77637754da0e468ea6f869d1469d1edaf1.png"
+    },
+    {
+      "path": "screenshots/03-search-existing.png",
+      "caption": "Search: Наушники сұрауы бойынша сәйкес тауар.",
+      "runId": "03-regression-all",
+      "testId": "L10-S01",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge/attachments/search-existing-bbb6e56201212bf8d716daca499b9d976c7bc8e7.png"
+    },
+    {
+      "path": "screenshots/03-validation-email-format.png",
+      "caption": "Form Validation: қате email пішімі қабылданбайды.",
+      "runId": "03-regression-all",
+      "testId": "L10-A07",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge/attachments/validation-email-format-9bb90b5674b7c1d4a5a3f1a873b2e617098fc026.png"
+    },
+    {
+      "path": "screenshots/03-mobile-360.png",
+      "caption": "Мобильді нұсқа, 360 px: негізгі басқару элементтері.",
+      "runId": "03-regression-all",
+      "testId": "L10-R360",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/mobile-360-525d6d7ed58dae23508e69291049006f545812b3.png"
+    },
+    {
+      "path": "screenshots/03-desktop-1440.png",
+      "caption": "Desktop нұсқа, 1440 px: каталог пен сүзгілер.",
+      "runId": "03-regression-all",
+      "testId": "L10-R1440",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/desktop-1440-d8d5b2cb5f3742101887603aa91928e740c3d49e.png"
+    },
+    {
+      "path": "screenshots/03-registration-360.png",
+      "caption": "360 px: тіркелу өрістері мен батырмасы экранда қолжетімді.",
+      "runId": "03-regression-all",
+      "testId": "L10-R360",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/responsive-registration-360-2864f4e85222ed9c4be869cceae3fa7bdf7ab261.png"
+    },
+    {
+      "path": "screenshots/03-registration-1440.png",
+      "caption": "1440 px: тіркелу формасының desktop күйі.",
+      "runId": "03-regression-all",
+      "testId": "L10-R1440",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/responsive-registration-1440-911b7d1995d9393cda55aacb93c6ca715ace5a8f.png"
+    },
+    {
+      "path": "screenshots/03-navigation-history-after.png",
+      "caption": "Түзетуден кейін: браузер Back/Forward навигациясы жұмыс істейді.",
+      "runId": "03-regression-all",
+      "testId": "L10-N02",
+      "project": "msedge",
+      "source": "runs/03-regression-all/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/attachments/navigation-history-c3a9fd44edc0845ddeefcf28994ba070f497e188.png"
+    },
+    {
+      "path": "screenshots/01-navigation-history-before.png",
+      "caption": "Түзетуге дейін: Back/Forward сценарийіндегі нақты қате күйі (L10-N02).",
+      "runId": "01-before",
+      "testId": "L10-N02",
+      "project": "msedge",
+      "source": "runs/01-before/test-results/auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge/test-failed-1.png"
+    }
+  ],
+  "responsive": [
+    {
+      "width": 360,
+      "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+      "status": "Passed",
+      "details": "Скролл шегі, іздеу әрекеті, себет, кіру/тіркелу өрістері мен батырмалар тексерілді; шағын экранда mobile dialog, кең экранда desktop сүзгісі қолданылды.",
+      "evidence": "runs/03-regression-all/test-results/storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge/attachments/mobile-360-525d6d7ed58dae23508e69291049006f545812b3.png"
+    },
+    {
+      "width": 390,
+      "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+      "status": "Passed",
+      "details": "Скролл шегі, іздеу әрекеті, себет, кіру/тіркелу өрістері мен батырмалар тексерілді; шағын экранда mobile dialog, кең экранда desktop сүзгісі қолданылды.",
+      "evidence": "runs/03-regression-all/test-results/storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge/attachments/mobile-390-20e70241171e89c2cc2aa7d27ae09877442e540c.png"
+    },
+    {
+      "width": 768,
+      "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+      "status": "Passed",
+      "details": "Скролл шегі, іздеу әрекеті, себет, кіру/тіркелу өрістері мен батырмалар тексерілді; шағын экранда mobile dialog, кең экранда desktop сүзгісі қолданылды.",
+      "evidence": "runs/03-regression-all/test-results/storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge/attachments/mobile-768-2d203d9d02f868bef5810dc1bacbd6577a234f88.png"
+    },
+    {
+      "width": 1024,
+      "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+      "status": "Passed",
+      "details": "Скролл шегі, іздеу әрекеті, себет, кіру/тіркелу өрістері мен батырмалар тексерілді; шағын экранда mobile dialog, кең экранда desktop сүзгісі қолданылды.",
+      "evidence": "runs/03-regression-all/test-results/storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge/attachments/desktop-1024-affffb76048571a435e9c9d76f46ec31269a7a3a.png"
+    },
+    {
+      "width": 1440,
+      "engine": "Microsoft Edge 156.0.4314.58 (Chromium)",
+      "status": "Passed",
+      "details": "Скролл шегі, іздеу әрекеті, себет, кіру/тіркелу өрістері мен батырмалар тексерілді; шағын экранда mobile dialog, кең экранда desktop сүзгісі қолданылды.",
+      "evidence": "runs/03-regression-all/test-results/storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge/attachments/desktop-1440-d8d5b2cb5f3742101887603aa91928e740c3d49e.png"
+    },
+    {
+      "width": 360,
+      "engine": "Playwright Chromium",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 390,
+      "engine": "Playwright Chromium",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 768,
+      "engine": "Playwright Chromium",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1024,
+      "engine": "Playwright Chromium",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1440,
+      "engine": "Playwright Chromium",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 360,
+      "engine": "Playwright Firefox",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 390,
+      "engine": "Playwright Firefox",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 768,
+      "engine": "Playwright Firefox",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1024,
+      "engine": "Playwright Firefox",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1440,
+      "engine": "Playwright Firefox",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 360,
+      "engine": "Playwright WebKit",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 390,
+      "engine": "Playwright WebKit",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 768,
+      "engine": "Playwright WebKit",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1024,
+      "engine": "Playwright WebKit",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    {
+      "width": 1440,
+      "engine": "Playwright WebKit",
+      "status": "Орындау мүмкін болмады (Playwright failed)",
+      "details": "Браузер іске қосылатын файлы жоқ; UI сценарийінің денесі орындалмады.",
+      "evidence": "runs/03-regression-all/results.json"
+    }
+  ],
+  "caseResults": {
+    "MAN-01": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A01; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-02": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A02; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-03": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A03; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-04": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A04; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-05": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A05; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-06": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A06; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-07": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A07; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-08": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A08; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-09": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A09; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-10": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-S01; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-11": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-S02; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-12": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-S03; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-14": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-N01, L10-N02; 2/2 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-15": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-A11; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-16": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): guest theme, wishlist, compare and cart survive reload; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-17": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): E2E-01; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-18": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): E2E-02; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-19": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-R390; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-20": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-F01; 1/1 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-21": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-R360, L10-R390, L10-R768, L10-R1024, L10-R1440; 5/5 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-22": {
+      "status": "Автоматты Passed",
+      "details": "Microsoft Edge 156.0.4314.58 (Chromium): L10-R360, L10-R390, L10-R768, L10-R1024, L10-R1440; 5/5 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-26": {
+      "status": "Автоматты Passed",
+      "details": "HTTP/API (браузерсіз): API-VAL-01, API-VAL-02, API-VAL-03, API-VAL-05, API-VAL-11, API-VAL-12; 6/6 passed. Адам орындауы бұдан өзгермейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-13": {
+      "status": "Ішінара; таза бос орын сұрауы орындалмаған",
+      "details": "L10-S01 сұраудың екі шетіндегі бос орындарды, L10-S03 бос жолды тексерді. Тек бос орындардан тұратын сұрауға жеке автоматты сценарий жоқ; MAN-13 толық автоматты Passed деп берілмейді.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-23": {
+      "status": "Орындау мүмкін болмады; орта қатесі",
+      "details": "Playwright Chromium: 0 passed, 26 failed, 0 skipped; 26 missing executable қатесі. UI браузер сценарийі орындалды деп саналмайды.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-24": {
+      "status": "Орындау мүмкін болмады; орта қатесі",
+      "details": "Playwright Firefox: 0 passed, 26 failed, 0 skipped; 26 missing executable қатесі. UI браузер сценарийі орындалды деп саналмайды.",
+      "evidence": "runs/03-regression-all/results.json"
+    },
+    "MAN-25": {
+      "status": "Орындау мүмкін болмады; орта қатесі",
+      "details": "Playwright WebKit: 0 passed, 26 failed, 0 skipped; 26 missing executable қатесі. UI браузер сценарийі орындалды деп саналмайды.",
+      "evidence": "runs/03-regression-all/results.json"
+    }
+  },
+  "changedFiles": [
+    ".gitignore",
+    "README.md",
+    "lab10/DEFENSE_RU.txt",
+    "lab10/README.md",
+    "lab10/content.json",
+    "lab10/methodical-text.txt",
+    "lab10/report.html",
+    "lab10/report.pdf",
+    "lab10/results-summary.json",
+    "lab10/source-changes.patch",
+    "lab10/test-cases.csv",
+    "lab10/test-cases.json",
+    "lab10/test-fixes.json",
+    "lab10/test-results.json",
+    "lab10/tools/build_pdf.py",
+    "lab10/tools/global-teardown.cjs",
+    "lab10/tools/package_project.py",
+    "lab10/tools/render-report.cjs",
+    "lab10/tools/run-command.cjs",
+    "lab10/tools/summarize.cjs",
+    "lab10/tools/test-server.cjs",
+    "lab10/tools/verify-report.cjs",
+    "lab10/tools/verify_pdf.py",
+    "package.json",
+    "playwright.config.js",
+    "public/enhancements.js",
+    "server.js",
+    "tests/e2e/auth-search.spec.js",
+    "tests/e2e/checkout.spec.js",
+    "tests/e2e/lab10-helpers.js",
+    "tests/e2e/storefront.spec.js",
+    "tests/e2e/validation-api.spec.js",
+    "tests/system/system.test.js"
+  ],
+  "limitations": [
+    "npm ci орнатуы сәтті болған жоқ: EPERM файл құлпы және кейінгі npm/желі EACCES шектеуі жаңа журналдарда сақталған. Тәуелділіктер жергілікті RAR-дан қалпына келтірілді.",
+    "npm ls optional fsevents бос/invalid қалдығы бойынша ELSPROBLEMS көрсетті. Бұл Windows-та қолданылмайтын optional пакет; Jest пен қолжетімді Edge/API тексерулерінің нақты нәтижелері бөлек берілген.",
+    "Сұралған Playwright Chromium, Firefox және WebKit бинарлары жүктелмеді: толық іске қосуда 78 браузер launch қатесі бар. Олар қолданба дефектілері немесе өткен UI тексерулері ретінде саналмайды.",
+    "Нақты браузерлік UI тексеруі орнатылған Microsoft Edge (Chromium қозғалтқышы) арқылы орындалды. Google Chrome жеке іске қосылған жоқ; Edge нәтижесі сұралған үш қозғалтқыштың толық cross-browser тексеруін алмастырмайды.",
+    "Адамның қолмен тексеруі орындалмаған. Барлық 26 manual кейс Орындалмаған статусында; автоматты бақылау жеке бағанда берілген.",
+    "Responsive тексерулері viewport эмуляциясын қолданады; нақты телефон/планшет құрылғыларында қолмен тексеру жүргізілген жоқ.",
+    "Тек бос орыннан тұратын іздеу сұрауына жеке автоматты сценарий орындалмаған. Екі шеті бос орын және бос жол сценарийлері орындалғанымен, олар MAN-13 толық дәлелі ретінде берілмейді.",
+    "CI/CD pipeline, Selenium, жеке Google Chrome және нақты Safari құрылғысы бұл жұмыста іске қосылған жоқ."
+  ]
+}

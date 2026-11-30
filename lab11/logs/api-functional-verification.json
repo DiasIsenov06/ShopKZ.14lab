@@ -1,0 +1,161 @@
+{
+  "kind": "functional_smoke_only",
+  "started_utc": "2026-11-09T13:44:05.348Z",
+  "database": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\api-verify-20261109T134405281Z\\test.sqlite",
+  "load_test": false,
+  "checks": [
+    {
+      "id": "API-01",
+      "name": "SQLite uses the explicitly selected fresh test database",
+      "passed": true,
+      "evidence": {
+        "databaseList": [
+          {
+            "seq": 0,
+            "name": "main",
+            "file": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runtime\\api-verify-20261109T134405281Z\\test.sqlite"
+          }
+        ],
+        "journal_mode": "wal"
+      }
+    },
+    {
+      "id": "API-02",
+      "name": "Home contains real ShopKZ HTML",
+      "passed": true,
+      "evidence": {
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8"
+      }
+    },
+    {
+      "id": "API-03",
+      "name": "Catalog has the expected 12 valid products",
+      "passed": true,
+      "evidence": {
+        "product_count": 12
+      }
+    },
+    {
+      "id": "API-04",
+      "name": "AirBeat search is relevant and includes p001",
+      "passed": true,
+      "evidence": {
+        "product_ids": [
+          "p001"
+        ]
+      }
+    },
+    {
+      "id": "API-05",
+      "name": "Product detail matches SQLite identity price and stock",
+      "passed": true,
+      "evidence": {
+        "product": {
+          "id": "p001",
+          "name": "Беспроводные наушники AirBeat Pro",
+          "price": 24900,
+          "stock": 14
+        },
+        "review_count": 0
+      }
+    },
+    {
+      "id": "API-06",
+      "name": "Agent A authenticates as account A",
+      "passed": true,
+      "evidence": {
+        "email": "lab11-0001@load.local",
+        "role": "customer"
+      }
+    },
+    {
+      "id": "API-07",
+      "name": "Agent B authenticates as independent account B",
+      "passed": true,
+      "evidence": {
+        "email": "lab11-0002@load.local",
+        "role": "customer"
+      }
+    },
+    {
+      "id": "API-08",
+      "name": "Agent A adds one p001 item to its own cart",
+      "passed": true,
+      "evidence": {
+        "productId": "p001",
+        "qty": 1
+      }
+    },
+    {
+      "id": "API-09",
+      "name": "Agent B cart stays empty while A cart contains an item",
+      "passed": true,
+      "evidence": {
+        "items": []
+      }
+    },
+    {
+      "id": "API-10",
+      "name": "Agent A reads back exactly its own one-item cart",
+      "passed": true,
+      "evidence": {
+        "productId": "p001",
+        "qty": 1
+      }
+    },
+    {
+      "id": "API-11",
+      "name": "Agent A deletes its added item and receives an empty cart",
+      "passed": true,
+      "evidence": {
+        "agentA_items": [],
+        "agentB_items": []
+      }
+    },
+    {
+      "id": "API-12",
+      "name": "No orders created and every product stock is unchanged",
+      "passed": true,
+      "evidence": {
+        "orders_before": 0,
+        "orders_after": 0,
+        "product_stock_rows_unchanged": 12
+      }
+    },
+    {
+      "id": "API-13",
+      "name": "User database main WAL and SHM hashes are unchanged",
+      "passed": true
+    }
+  ],
+  "user_database_before": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "accounts": [
+    "lab11-0001@load.local",
+    "lab11-0002@load.local"
+  ],
+  "products_before": 12,
+  "listener": {
+    "host": "127.0.0.1",
+    "port": 63055
+  },
+  "passed": true,
+  "user_database_after": {
+    "shopkz.db": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+    "shopkz.db-shm": "749c79e9d27c070c7f750a341809ac40fd30a192ba7551f23c0d6b186f8768dd",
+    "shopkz.db-wal": "27b719db2c63609d5d39a61c3699174f6948943a9715b65b20a2e89a4babcc19"
+  },
+  "user_database_unchanged": true,
+  "finished_utc": "2026-11-09T13:44:07.435Z",
+  "passed_checks": 13,
+  "total_checks": 13,
+  "cleanup": {
+    "listener_closed": true,
+    "own_database_closed": true,
+    "external_processes_terminated": 0
+  }
+}

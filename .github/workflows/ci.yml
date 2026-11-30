@@ -1,0 +1,46 @@
+name: ShopKZ CI/CD & Continuous Testing
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  ci-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Получение кода из репозитория
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Build Stage (настройка Node.js и установка зависимостей)
+      - name: Build Stage - Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Build Stage - Install dependencies
+        run: npm ci
+
+      # 3. Static Analysis Stage (проверка синтаксиса JS-файлов)
+      - name: Static Analysis Stage
+        run: |
+          node --check server.js
+          node --check utils.js
+          node --check db.js
+
+      # 4. Test Stage + Coverage + Quality Gate
+      - name: Test Stage & Quality Gate (Coverage >= 50%)
+        run: |
+          npx jest --coverage --coverageThreshold='{"global":{"lines":50}}'
+
+      # 5. Сохранение Test Artifact (отчёт покрытия кода)
+      - name: Upload Coverage Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage/

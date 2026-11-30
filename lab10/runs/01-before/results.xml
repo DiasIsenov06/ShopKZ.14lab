@@ -1,0 +1,977 @@
+<testsuites id="" name="" tests="36" failures="11" skipped="0" errors="1" time="529.970561">
+<testsuite name="validation-api.spec.js" timestamp="2026-11-02T13:39:16.810Z" hostname="api" tests="10" failures="10" skipped="0" time="3.314" errors="0">
+<testcase name="API-VAL-01: API cart rejects negative quantity without changing the cart" classname="validation-api.spec.js" time="0.263">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;img&quot;:&quot;/assets/p012.svg&quot;,&quot;stock&quot;:11,&quot;qty&quot;:-2}]}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:33:3 › API-VAL-01: API cart rejects negative quantity without changing the cart 
+
+    Error: {"items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"img":"/assets/p012.svg","stock":11,"qty":-2}]}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {
+      34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });
+    > 35 |     expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                           ^
+      36 |     const cart = await request.get('/api/cart');
+      37 |     expect((await cart.json()).items).toEqual([]);
+      38 |   });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:35:59
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "img": "/assets/p012.svg",
+    +     "name": "Рюкзак городской TrekPack 25L",
+    +     "price": 15900,
+    +     "productId": "p012",
+    +     "qty": -2,
+    +     "stock": 11,
+    +   },
+    + ]
+
+      35 |     expect.soft(response.status(), await response.text()).toBe(400);
+      36 |     const cart = await request.get('/api/cart');
+    > 37 |     expect((await cart.json()).items).toEqual([]);
+         |                                       ^
+      38 |   });
+      39 | }
+      40 |
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:37:39
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-01--29543-y-without-changing-the-cart-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-02: API cart rejects fractional quantity without changing the cart" classname="validation-api.spec.js" time="0.225">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;img&quot;:&quot;/assets/p012.svg&quot;,&quot;stock&quot;:11,&quot;qty&quot;:1.5}]}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:33:3 › API-VAL-02: API cart rejects fractional quantity without changing the cart 
+
+    Error: {"items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"img":"/assets/p012.svg","stock":11,"qty":1.5}]}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {
+      34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });
+    > 35 |     expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                           ^
+      36 |     const cart = await request.get('/api/cart');
+      37 |     expect((await cart.json()).items).toEqual([]);
+      38 |   });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:35:59
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "img": "/assets/p012.svg",
+    +     "name": "Рюкзак городской TrekPack 25L",
+    +     "price": 15900,
+    +     "productId": "p012",
+    +     "qty": 1.5,
+    +     "stock": 11,
+    +   },
+    + ]
+
+      35 |     expect.soft(response.status(), await response.text()).toBe(400);
+      36 |     const cart = await request.get('/api/cart');
+    > 37 |     expect((await cart.json()).items).toEqual([]);
+         |                                       ^
+      38 |   });
+      39 | }
+      40 |
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:37:39
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-02--b71fd-y-without-changing-the-cart-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-03: API cart rejects nonnumeric quantity without changing the cart" classname="validation-api.spec.js" time="0.244">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\trace.zip]]
+]]>
+</system-out>
+<failure message="&lt;!DOCTYPE html&gt;" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:33:3 › API-VAL-03: API cart rejects nonnumeric quantity without changing the cart 
+
+    Error: <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <title>Error</title>
+    </head>
+    <body>
+    <pre>SqliteError: NOT NULL constraint failed: carts.qty<br> &nbsp; &nbsp;at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\server.js:126:83<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:149:13)<br> &nbsp; &nbsp;at requireAuth (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\server.js:28:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\index.js:284:15<br> &nbsp; &nbsp;at router.process_params (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\index.js:346:12)</pre>
+    </body>
+    </html>
+
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 500
+
+      33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {
+      34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });
+    > 35 |     expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                           ^
+      36 |     const cart = await request.get('/api/cart');
+      37 |     expect((await cart.json()).items).toEqual([]);
+      38 |   });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:35:59
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-03--39c2f-y-without-changing-the-cart-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-04: API cart rejects null quantity without changing the cart" classname="validation-api.spec.js" time="0.298">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;img&quot;:&quot;/assets/p012.svg&quot;,&quot;stock&quot;:11,&quot;qty&quot;:1}]}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:33:3 › API-VAL-04: API cart rejects null quantity without changing the cart 
+
+    Error: {"items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"img":"/assets/p012.svg","stock":11,"qty":1}]}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      33 |   test(`API-VAL-${id}: API cart rejects ${label} quantity without changing the cart`, async ({ request }) => {
+      34 |     const response = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty } });
+    > 35 |     expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                           ^
+      36 |     const cart = await request.get('/api/cart');
+      37 |     expect((await cart.json()).items).toEqual([]);
+      38 |   });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:35:59
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "img": "/assets/p012.svg",
+    +     "name": "Рюкзак городской TrekPack 25L",
+    +     "price": 15900,
+    +     "productId": "p012",
+    +     "qty": 1,
+    +     "stock": 11,
+    +   },
+    + ]
+
+      35 |     expect.soft(response.status(), await response.text()).toBe(400);
+      36 |     const cart = await request.get('/api/cart');
+    > 37 |     expect((await cart.json()).items).toEqual([]);
+         |                                       ^
+      38 |   });
+      39 | }
+      40 |
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:37:39
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-04--6addf-y-without-changing-the-cart-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-05: API cart update rejects fractional quantity and preserves the original item" classname="validation-api.spec.js" time="0.216">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-05--55023-preserves-the-original-item-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-05--55023-preserves-the-original-item-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;img&quot;:&quot;/assets/p012.svg&quot;,&quot;stock&quot;:11,&quot;qty&quot;:1.5}]}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:41:1 › API-VAL-05: API cart update rejects fractional quantity and preserves the original item 
+
+    Error: {"items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"img":"/assets/p012.svg","stock":11,"qty":1.5}]}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      42 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);
+      43 |   const response = await request.put(`/api/cart/${PRODUCT_ID}`, { data: { qty: 1.5 } });
+    > 44 |   expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                         ^
+      45 |   const cart = await request.get('/api/cart');
+      46 |   expect((await cart.json()).items[0].qty).toBe(1);
+      47 | });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:44:57
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 1.5
+
+      44 |   expect.soft(response.status(), await response.text()).toBe(400);
+      45 |   const cart = await request.get('/api/cart');
+    > 46 |   expect((await cart.json()).items[0].qty).toBe(1);
+         |                                            ^
+      47 | });
+      48 |
+      49 | test('API-VAL-06: API rejects a negative-quantity order and cannot increase inventory', async ({ request }) => {
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:46:44
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-05--55023-preserves-the-original-item-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-05--55023-preserves-the-original-item-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-05--55023-preserves-the-original-item-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-06: API rejects a negative-quantity order and cannot increase inventory" classname="validation-api.spec.js" time="0.266">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;img&quot;:&quot;/assets/p012.svg&quot;,&quot;stock&quot;:11,&quot;qty&quot;:-2}]}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:49:1 › API-VAL-06: API rejects a negative-quantity order and cannot increase inventory 
+
+    Error: {"items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"img":"/assets/p012.svg","stock":11,"qty":-2}]}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      50 |   const before = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+      51 |   const add = await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: -2 } });
+    > 52 |   expect.soft(add.status(), await add.text()).toBe(400);
+         |                                               ^
+      53 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'ewallet' } });
+      54 |   expect.soft(response.status(), await response.text()).toBe(400);
+      55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:52:47
+
+    Error: {"order":{"id":"ORD-MVZB2BRXO2W05","user_email":"practice10-api-1a26f79d-f2dc-4da2-b525-b0c8787d3f97@test.kz","items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"qty":-2,"img":"/assets/p012.svg"}],"subtotal":-31800,"discount":0,"total":-31800,"address":"г. Алматы, ул. Практика 10, дом 1","phone":"+7 700 000 10 10","payment":"ewallet","promo":null,"status":"processing","created_at":1793626763038,"history":"[{\"status\":\"processing\",\"at\":1793626763038}]"}}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      52 |   expect.soft(add.status(), await add.text()).toBe(400);
+      53 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'ewallet' } });
+    > 54 |   expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                         ^
+      55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+      56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);
+      57 |   const orders = await request.get('/api/orders');
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:54:57
+
+    Error: Rejected input must not add units to inventory
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 11
+    Received: 13
+
+      54 |   expect.soft(response.status(), await response.text()).toBe(400);
+      55 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+    > 56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);
+         |                                                                              ^
+      57 |   const orders = await request.get('/api/orders');
+      58 |   expect((await orders.json()).orders).toEqual([]);
+      59 | });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:56:78
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 30
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "address": "г. Алматы, ул. Практика 10, дом 1",
+    +     "created_at": 1793626763038,
+    +     "discount": 0,
+    +     "history": Array [
+    +       Object {
+    +         "at": 1793626763038,
+    +         "status": "processing",
+    +       },
+    +     ],
+    +     "id": "ORD-MVZB2BRXO2W05",
+    +     "items": Array [
+    +       Object {
+    +         "img": "/assets/p012.svg",
+    +         "name": "Рюкзак городской TrekPack 25L",
+    +         "price": 15900,
+    +         "productId": "p012",
+    +         "qty": -2,
+    +       },
+    +     ],
+    +     "payment": "ewallet",
+    +     "phone": "+7 700 000 10 10",
+    +     "promo": null,
+    +     "status": "processing",
+    +     "subtotal": -31800,
+    +     "total": -31800,
+    +     "user_email": "practice10-api-1a26f79d-f2dc-4da2-b525-b0c8787d3f97@test.kz",
+    +   },
+    + ]
+
+      56 |   expect.soft(after.stock, 'Rejected input must not add units to inventory').toBe(before.stock);
+      57 |   const orders = await request.get('/api/orders');
+    > 58 |   expect((await orders.json()).orders).toEqual([]);
+         |                                        ^
+      59 | });
+      60 |
+      61 | test('API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock', async ({ request }) => {
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:58:40
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-06--293fd-d-cannot-increase-inventory-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock" classname="validation-api.spec.js" time="0.285">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;order&quot;:{&quot;id&quot;:&quot;ORD-MVZB2CTB3PS9S&quot;,&quot;user_email&quot;:&quot;practice10-api-4635b6b1-3401-4acf-9095-c52bfc643c0b@test.kz&quot;,&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;qty&quot;:1,&quot;img&quot;:&quot;/assets/p012.svg&quot;}],&quot;subtotal&quot;:15900,&quot;discount&quot;:0,&quot;total&quot;:15900,&quot;address&quot;:&quot;г. Алматы, ул. Практика 10, дом 1&quot;,&quot;phone&quot;:&quot;+7 700 000 10 10&quot;,&quot;payment&quot;:&quot;unsupported-payment&quot;,&quot;promo&quot;:null,&quot;status&quot;:&quot;processing&quot;,&quot;created_at&quot;:1793626764383,&quot;history&quot;:&quot;[{\&quot;status\&quot;:\&quot;processing\&quot;,\&quot;at\&quot;:1793626764383}]&quot;}}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:61:1 › API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock 
+
+    Error: {"order":{"id":"ORD-MVZB2CTB3PS9S","user_email":"practice10-api-4635b6b1-3401-4acf-9095-c52bfc643c0b@test.kz","items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"qty":1,"img":"/assets/p012.svg"}],"subtotal":15900,"discount":0,"total":15900,"address":"г. Алматы, ул. Практика 10, дом 1","phone":"+7 700 000 10 10","payment":"unsupported-payment","promo":null,"status":"processing","created_at":1793626764383,"history":"[{\"status\":\"processing\",\"at\":1793626764383}]"}}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      63 |   expect((await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } })).status()).toBe(200);
+      64 |   const response = await request.post('/api/orders', { data: { address, phone, payment: 'unsupported-payment' } });
+    > 65 |   expect.soft(response.status(), await response.text()).toBe(400);
+         |                                                         ^
+      66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+      67 |   expect.soft(after.stock).toBe(before.stock);
+      68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:65:57
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 13
+    Received: 12
+
+      65 |   expect.soft(response.status(), await response.text()).toBe(400);
+      66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+    > 67 |   expect.soft(after.stock).toBe(before.stock);
+         |                            ^
+      68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);
+      69 | });
+      70 |
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:67:28
+
+    Error: expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 0
+    Received array:  []
+
+      66 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+      67 |   expect.soft(after.stock).toBe(before.stock);
+    > 68 |   expect((await (await request.get('/api/cart')).json()).items).toHaveLength(1);
+         |                                                                 ^
+      69 | });
+      70 |
+      71 | test('API-VAL-08: API checkout rejects impossible and expired card expiry dates', async ({ request }) => {
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:68:65
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-07--2fdb4--and-retains-cart-and-stock-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-08: API checkout rejects impossible and expired card expiry dates" classname="validation-api.spec.js" time="0.63">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\trace.zip]]
+]]>
+</system-out>
+<failure message="99/99: {&quot;order&quot;:{&quot;id&quot;:&quot;ORD-MVZB2E3J24O9M&quot;,&quot;user_email&quot;:&quot;practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz&quot;,&quot;items&quot;:[{&quot;productId&quot;:&quot;p012&quot;,&quot;name&quot;:&quot;Рюкзак городской TrekPack 25L&quot;,&quot;price&quot;:15900,&quot;qty&quot;:1,&quot;img&quot;:&quot;/assets/p012.svg&quot;}],&quot;subtotal&quot;:15900,&quot;discount&quot;:0,&quot;total&quot;:15900,&quot;address&quot;:&quot;г. Алматы, ул. Практика 10, дом 1&quot;,&quot;phone&quot;:&quot;+7 700 000 10 10&quot;,&quot;payment&quot;:&quot;card&quot;,&quot;promo&quot;:null,&quot;status&quot;:&quot;processing&quot;,&quot;created_at&quot;:1793626766047,&quot;history&quot;:&quot;[{\&quot;status\&quot;:\&quot;processing\&quot;,\&quot;at\&quot;:1793626766047}]&quot;}}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:71:1 › API-VAL-08: API checkout rejects impossible and expired card expiry dates 
+
+    Error: 99/99: {"order":{"id":"ORD-MVZB2E3J24O9M","user_email":"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz","items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"qty":1,"img":"/assets/p012.svg"}],"subtotal":15900,"discount":0,"total":15900,"address":"г. Алматы, ул. Практика 10, дом 1","phone":"+7 700 000 10 10","payment":"card","promo":null,"status":"processing","created_at":1793626766047,"history":"[{\"status\":\"processing\",\"at\":1793626766047}]"}}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      75 |       data: { address, phone, payment: 'card', cardNumber: '4532015112830366', cardExpiry, cardCvv: '123' }
+      76 |     });
+    > 77 |     expect.soft(response.status(), `${cardExpiry}: ${await response.text()}`).toBe(400);
+         |                                                                               ^
+      78 |     // Restore a cart item after the baseline defect accepts the first order,
+      79 |     // allowing both invalid partitions to be observed in one isolated test.
+      80 |     const cart = (await (await request.get('/api/cart')).json()).items;
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:77:79
+
+    Error: 01/20: {"order":{"id":"ORD-MVZB2E60GK8V0","user_email":"practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz","items":[{"productId":"p012","name":"Рюкзак городской TrekPack 25L","price":15900,"qty":1,"img":"/assets/p012.svg"}],"subtotal":15900,"discount":0,"total":15900,"address":"г. Алматы, ул. Практика 10, дом 1","phone":"+7 700 000 10 10","payment":"card","promo":null,"status":"processing","created_at":1793626766136,"history":"[{\"status\":\"processing\",\"at\":1793626766136}]"}}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      75 |       data: { address, phone, payment: 'card', cardNumber: '4532015112830366', cardExpiry, cardCvv: '123' }
+      76 |     });
+    > 77 |     expect.soft(response.status(), `${cardExpiry}: ${await response.text()}`).toBe(400);
+         |                                                                               ^
+      78 |     // Restore a cart item after the baseline defect accepts the first order,
+      79 |     // allowing both invalid partitions to be observed in one isolated test.
+      80 |     const cart = (await (await request.get('/api/cart')).json()).items;
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:77:79
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 58
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "address": "г. Алматы, ул. Практика 10, дом 1",
+    +     "created_at": 1793626766136,
+    +     "discount": 0,
+    +     "history": Array [
+    +       Object {
+    +         "at": 1793626766136,
+    +         "status": "processing",
+    +       },
+    +     ],
+    +     "id": "ORD-MVZB2E60GK8V0",
+    +     "items": Array [
+    +       Object {
+    +         "img": "/assets/p012.svg",
+    +         "name": "Рюкзак городской TrekPack 25L",
+    +         "price": 15900,
+    +         "productId": "p012",
+    +         "qty": 1,
+    +       },
+    +     ],
+    +     "payment": "card",
+    +     "phone": "+7 700 000 10 10",
+    +     "promo": null,
+    +     "status": "processing",
+    +     "subtotal": 15900,
+    +     "total": 15900,
+    +     "user_email": "practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz",
+    +   },
+    +   Object {
+    +     "address": "г. Алматы, ул. Практика 10, дом 1",
+    +     "created_at": 1793626766047,
+    +     "discount": 0,
+    +     "history": Array [
+    +       Object {
+    +         "at": 1793626766047,
+    +         "status": "processing",
+    +       },
+    +     ],
+    +     "id": "ORD-MVZB2E3J24O9M",
+    +     "items": Array [
+    +       Object {
+    +         "img": "/assets/p012.svg",
+    +         "name": "Рюкзак городской TrekPack 25L",
+    +         "price": 15900,
+    +         "productId": "p012",
+    +         "qty": 1,
+    +       },
+    +     ],
+    +     "payment": "card",
+    +     "phone": "+7 700 000 10 10",
+    +     "promo": null,
+    +     "status": "processing",
+    +     "subtotal": 15900,
+    +     "total": 15900,
+    +     "user_email": "practice10-api-2bb1e26e-4d63-4de6-b3e4-8b7654bb2115@test.kz",
+    +   },
+    + ]
+
+      81 |     if (!cart.length) await request.post('/api/cart', { data: { productId: PRODUCT_ID, qty: 1 } });
+      82 |   }
+    > 83 |   expect((await (await request.get('/api/orders')).json()).orders).toEqual([]);
+         |                                                                    ^
+      84 | });
+      85 |
+      86 | test('API-VAL-09: API administrator cannot create a product with negative stock', async ({ request }) => {
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:83:68
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-08--12ee3-d-expired-card-expiry-dates-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-09: API administrator cannot create a product with negative stock" classname="validation-api.spec.js" time="0.375">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\trace.zip]]
+]]>
+</system-out>
+<failure message="{&quot;ok&quot;:true,&quot;id&quot;:&quot;pmvzb2gw211li9&quot;}" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:86:1 › API-VAL-09: API administrator cannot create a product with negative stock 
+
+    Error: {"ok":true,"id":"pmvzb2gw211li9"}
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 200
+
+      91 |   const body = await response.json();
+      92 |   try {
+    > 93 |     expect(response.status(), JSON.stringify(body)).toBe(400);
+         |                                                     ^
+      94 |   } finally {
+      95 |     if (body.id) expect((await request.delete(`/api/admin/products/${body.id}`)).status()).toBe(200);
+      96 |   }
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:93:53
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-09--3b14b-product-with-negative-stock-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="API-VAL-10: API administrator rejects a nonnumeric price and preserves the product" classname="validation-api.spec.js" time="0.512">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\error-context.md]]
+
+[[ATTACHMENT|test-results\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\trace.zip]]
+]]>
+</system-out>
+<failure message="&lt;!DOCTYPE html&gt;" type="expect.toBe">
+<![CDATA[  [api] › validation-api.spec.js:99:1 › API-VAL-10: API administrator rejects a nonnumeric price and preserves the product 
+
+    Error: <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <title>Error</title>
+    </head>
+    <body>
+    <pre>SqliteError: NOT NULL constraint failed: products.price<br> &nbsp; &nbsp;at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\server.js:325:6<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:149:13)<br> &nbsp; &nbsp;at requireAdmin (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\server.js:34:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at next (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:149:13)<br> &nbsp; &nbsp;at Route.dispatch (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\route.js:119:3)<br> &nbsp; &nbsp;at Layer.handle [as handle_request] (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\layer.js:95:5)<br> &nbsp; &nbsp;at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\index.js:284:15<br> &nbsp; &nbsp;at param (C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\node_modules\express\lib\router\index.js:365:14)</pre>
+    </body>
+    </html>
+
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 500
+
+      103 |     data: { name: before.name, category: before.category, price: 'invalid', stock: before.stock, img: before.img, desc: before.desc }
+      104 |   });
+    > 105 |   expect.soft(response.status(), await response.text()).toBe(400);
+          |                                                         ^
+      106 |   const after = (await (await request.get(`/api/products/${PRODUCT_ID}`)).json()).product;
+      107 |   expect(after).toEqual(before);
+      108 | });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\validation-api.spec.js:105:57
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\validation-api-API-VAL-10--34419-e-and-preserves-the-product-api\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:39:16.810Z" hostname="msedge" tests="17" failures="1" skipped="0" time="147.502" errors="1">
+<testcase name="L10-A01: valid login opens the customer session" classname="auth-search.spec.js" time="17.143">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A01-valid-login-opens-the-customer-session-msedge\attachments\login-success-a369ea15f2d7cf73abd54291ba7af1324840f516.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A02: wrong password shows an error without authentication" classname="auth-search.spec.js" time="9.21">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A02-wrong--235c6-rror-without-authentication-msedge\attachments\login-invalid-6f1f93ca8b29c6c2edecfc935d4a4822a46ec356.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A03: registration creates a unique customer and survives reload" classname="auth-search.spec.js" time="13.284">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A03-regist-c235a-ustomer-and-survives-reload-msedge\attachments\registration-success-f7e84df616581c1c316b81861100db637e7fb266.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A04: duplicate registration is rejected" classname="auth-search.spec.js" time="8.125">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A04-duplicate-registration-is-rejected-msedge\attachments\registration-duplicate-a65360d3d2fbbbc215273befefb1aef7f8db0e23.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A05: login required fields block an empty submission" classname="auth-search.spec.js" time="8.653">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A05-login--544ba-s-block-an-empty-submission-msedge\attachments\validation-login-required-c6360763276ff70c20f76a9c2350c3baf5cbdf36.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A06: registration requires name, email and password" classname="auth-search.spec.js" time="9.118">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A06-regist-70359-res-name-email-and-password-msedge\attachments\validation-registration-required-47b765eee1ab7739f1f14c3ca78fc4fbf00acdda.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A07: malformed registration email is rejected by the browser" classname="auth-search.spec.js" time="8.947">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A07-malfor-b6e47--is-rejected-by-the-browser-msedge\attachments\validation-email-format-875c2de91c73889eab9d5bcc38509920533dc972.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A08: whitespace-only name is rejected by the server" classname="auth-search.spec.js" time="5.289">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A08-whites-d4c13-e-is-rejected-by-the-server-msedge\attachments\validation-whitespace-name-e2eed981a0226354c601793e1e7e40be691b7e40.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A09: password below six characters is rejected" classname="auth-search.spec.js" time="2.231">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A09-passwo-57bbb--six-characters-is-rejected-msedge\attachments\validation-short-password-66f696a0ccbc839ffadad3cdcd1570e3c435c5f5.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A10: registration normalizes surrounding spaces and email case" classname="auth-search.spec.js" time="4.348">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A10-regist-9125a-nding-spaces-and-email-case-msedge\attachments\registration-normalized-3eb1cb07ca40134964a34aa0efec1640e3191c55.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-A11: logout removes the session after reload" classname="auth-search.spec.js" time="7.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-A11-logout-removes-the-session-after-reload-msedge\attachments\login-logout-607f5407db8aefa64acd680f56f8513d281739ae.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S01: existing search ignores case and surrounding spaces" classname="auth-search.spec.js" time="2.024">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S01-existi-4eebf-case-and-surrounding-spaces-msedge\attachments\search-existing-b508f33f6c765891c4983d68a4f04965b7b56ac0.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S02: missing search shows a useful empty state" classname="auth-search.spec.js" time="2.743">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S02-missin-acc90--shows-a-useful-empty-state-msedge\attachments\search-missing-51124b29806c831d95650b58863957b139fcb4df.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S03: clearing search restores the catalog" classname="auth-search.spec.js" time="2.508">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S03-clearing-search-restores-the-catalog-msedge\attachments\search-cleared-694a3ee04bb475b4d46348a42900ee668595b178.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-S04: markup in search is rendered as text" classname="auth-search.spec.js" time="1.119">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-S04-markup-in-search-is-rendered-as-text-msedge\attachments\validation-search-escaping-047f76acd51936a7717609d93611ab7c7175fe57.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="30.267">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [msedge] › auth-search.spec.js:178:1 › L10-N01: main, catalog, product, cart and return links work 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('header').getByRole('link', { name: 'ShopKZ', exact: true })
+
+
+      191 |   await page.getByRole('button', { name: 'Перейти в каталог', exact: true }).click();
+      192 |   await expect(catalogCards(page)).toHaveCount(12);
+    > 193 |   await page.locator('header').getByRole('link', { name: 'ShopKZ', exact: true }).click();
+          |                                                                                   ^
+      194 |   await expect(page.getByRole('heading', { name: 'Хорошие вещи. Ваш ритм жизни.' })).toBeVisible();
+      195 |   await evidence(page, testInfo, 'navigation-main');
+      196 | });
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\auth-search.spec.js:193:83
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="15.488">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\error-context.md]]
+
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [msedge] › auth-search.spec.js:198:1 › L10-N02: browser Back and Forward restore product and cart 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /#product\?id=p001$/
+    Received string:  "about:blank"
+    Timeout: 7000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 7000ms
+        17 × locator resolved to <html>…</html>
+           - unexpected value "about:blank"
+
+
+      204 |   await expect(page.getByRole('heading', { name: 'Корзина', exact: true })).toBeVisible();
+      205 |   await page.goBack();
+    > 206 |   await expect(page).toHaveURL(/#product\?id=p001$/);
+          |                      ^
+      207 |   await expect(page.getByRole('heading', { name: PRODUCT_NAME, exact: true })).toBeVisible();
+      208 |   await page.goForward();
+      209 |   await expect(page).toHaveURL(/#cart$/);
+        at C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\tests\e2e\auth-search.spec.js:206:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\lab10\runs\01-before\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\lab10\runs\01-before\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\lab10\runs\01-before\test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.js" timestamp="2026-11-02T13:39:16.810Z" hostname="msedge" tests="2" failures="0" skipped="0" time="19.71" errors="0">
+<testcase name="E2E-01: independent customer completes checkout and finds the saved order" classname="checkout.spec.js" time="9.374">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-01-independen-6cc51-t-and-finds-the-saved-order-msedge\attachments\checkout-success-2c1b1427ec2d9d5b58cf48e47267184d10d0a612.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E2E-02: independent customer sees payment decline without losing the cart" classname="checkout.spec.js" time="10.336">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\checkout-E2E-02-independen-3e062-ine-without-losing-the-cart-msedge\attachments\checkout-declined-6efc030a64725b814684a009b306345843b8a2da.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="storefront.spec.js" timestamp="2026-11-02T13:39:16.810Z" hostname="msedge" tests="7" failures="0" skipped="0" time="76.835" errors="0">
+<testcase name="L10-R360: responsive search, auth forms, cart and filters at 360px" classname="storefront.spec.js" time="14.038">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\attachments\mobile-360-a181455d76a18a5402926ed7c58b6b47bee1fa6c.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R360-respon-67357-s-cart-and-filters-at-360px-msedge\attachments\responsive-registration-360-07f546079ee094fd838c1c53c0348f94bf75802e.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R390: responsive search, auth forms, cart and filters at 390px" classname="storefront.spec.js" time="12.913">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\attachments\mobile-390-10fa9b03172fd255db57a18c507b31f57be70a2d.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R390-respon-78c67-s-cart-and-filters-at-390px-msedge\attachments\responsive-registration-390-67c4cbdcfbc26c82bbdf71ad9241e6e1686b0c03.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R768: responsive search, auth forms, cart and filters at 768px" classname="storefront.spec.js" time="14.829">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\attachments\mobile-768-428017c46960cbe9eb637a613ea2f8ae85b5dc3d.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R768-respon-c9a72-s-cart-and-filters-at-768px-msedge\attachments\responsive-registration-768-272712e5251bf49b24595559fd4d3f37349c2eed.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R1024: responsive search, auth forms, cart and filters at 1024px" classname="storefront.spec.js" time="9.666">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\attachments\desktop-1024-350562fcdb5cc3dc4d0ae8524328231999d62644.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1024-respo-4c2f1--cart-and-filters-at-1024px-msedge\attachments\responsive-registration-1024-fd770db7d6136b137a316a71a009e7f455f21bc9.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-R1440: responsive search, auth forms, cart and filters at 1440px" classname="storefront.spec.js" time="20.614">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\attachments\desktop-1440-14277d9e7dbfcf4d05ecd2508c391299d041176f.png]]
+
+[[ATTACHMENT|test-results\storefront-L10-R1440-respo-b8c96--cart-and-filters-at-1440px-msedge\attachments\responsive-registration-1440-92c334eb71ce3e386a392caaa3fc8bc1517fd850.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="guest theme, wishlist, compare and cart survive reload" classname="storefront.spec.js" time="2.98">
+</testcase>
+<testcase name="L10-F01: reversed price range is rejected and catalog remains intact" classname="storefront.spec.js" time="1.795">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\storefront-L10-F01-reverse-b087d--and-catalog-remains-intact-msedge\attachments\validation-price-range-38a54866081ce45aad5582179702e3ce0c5133f3.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

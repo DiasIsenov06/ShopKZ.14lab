@@ -1,0 +1,127 @@
+npm test -- --json --outputFile=C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\logs\baseline-jest-jest.json
+Started: 2026-11-02T13:39:10.979Z
+
+> shopkz@1.0.0 test
+> jest --runInBand --json --outputFile=C:\Users\Mecht\OneDrive\Рабочий стол\Айткожа агай\ShopKZ_Modern_Complete\ShopKZ_Modern\lab10\logs\baseline-jest-jest.json
+
+jest-haste-map: Haste module naming collision: shopkz
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>\package.json
+    * <rootDir>\lab10\source-before\package.json
+
+PASS tests/integration/api.test.js (6.385 s)
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env
+
+      2 | // Запуск: npm install && npm start   →  http://localhost:3000
+      3 |
+    > 4 | require('dotenv').config(); // подхватывает .env, если он есть (см. .env.example)
+        |                   ^
+      5 |
+      6 | const express = require('express');
+      7 | const session = require('express-session');
+
+      at z (node_modules/dotenv/dist/index.cjs:7:300)
+      at Object.ee [as configDotenv] (node_modules/dotenv/dist/index.cjs:7:1145)
+      at Object.te [as config] (node_modules/dotenv/dist/index.cjs:7:1253)
+      at Object.config (server.js:4:19)
+      at Object.require (tests/integration/api.test.js:16:9)
+
+    console.log
+      [seed] Добавлено товаров: 12
+
+      at Object.log (db.js:99:11)
+
+    console.log
+      [seed] Созданы тестовые пользователи: admin@shopkz.kz / admin123, test@shopkz.kz / test1234
+
+      at Object.log (db.js:107:11)
+
+    console.log
+      [seed] Добавлены промокоды: SALE10, WELCOME15
+
+      at Object.log (db.js:114:11)
+
+PASS tests/acceptance/acceptance.test.js
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env
+
+      2 | // Запуск: npm install && npm start   →  http://localhost:3000
+      3 |
+    > 4 | require('dotenv').config(); // подхватывает .env, если он есть (см. .env.example)
+        |                   ^
+      5 |
+      6 | const express = require('express');
+      7 | const session = require('express-session');
+
+      at z (node_modules/dotenv/dist/index.cjs:7:300)
+      at Object.ee [as configDotenv] (node_modules/dotenv/dist/index.cjs:7:1145)
+      at Object.te [as config] (node_modules/dotenv/dist/index.cjs:7:1253)
+      at Object.config (server.js:4:19)
+      at Object.require (tests/acceptance/acceptance.test.js:16:9)
+
+    console.log
+      [seed] Добавлено товаров: 12
+
+      at Object.log (db.js:99:11)
+
+    console.log
+      [seed] Созданы тестовые пользователи: admin@shopkz.kz / admin123, test@shopkz.kz / test1234
+
+      at Object.log (db.js:107:11)
+
+    console.log
+      [seed] Добавлены промокоды: SALE10, WELCOME15
+
+      at Object.log (db.js:114:11)
+
+PASS tests/unit/utils.test.js
+PASS tests/unit/storefront.test.js
+PASS tests/integration/defects.test.js
+  ● Console
+
+    console.error
+      ◇ injected env (0) from .env
+
+      2 | // Запуск: npm install && npm start   →  http://localhost:3000
+      3 |
+    > 4 | require('dotenv').config(); // подхватывает .env, если он есть (см. .env.example)
+        |                   ^
+      5 |
+      6 | const express = require('express');
+      7 | const session = require('express-session');
+
+      at z (node_modules/dotenv/dist/index.cjs:7:300)
+      at Object.ee [as configDotenv] (node_modules/dotenv/dist/index.cjs:7:1145)
+      at Object.te [as config] (node_modules/dotenv/dist/index.cjs:7:1253)
+      at Object.config (server.js:4:19)
+      at Object.require (tests/integration/defects.test.js:14:9)
+
+    console.log
+      [seed] Добавлено товаров: 12
+
+      at Object.log (db.js:99:11)
+
+    console.log
+      [seed] Созданы тестовые пользователи: admin@shopkz.kz / admin123, test@shopkz.kz / test1234
+
+      at Object.log (db.js:107:11)
+
+    console.log
+      [seed] Добавлены промокоды: SALE10, WELCOME15
+
+      at Object.log (db.js:114:11)
+
+
+Test Suites: 5 passed, 5 total
+Tests:       49 passed, 49 total
+Snapshots:   0 total
+Time:        13.687 s
+Ran all test suites.
+Test results written to: lab10\logs\baseline-jest-jest.json
+
+{"label":"baseline-jest","command":"npm test -- --json --outputFile=C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab10\\logs\\baseline-jest-jest.json","startedAt":"2026-11-02T13:39:10.979Z","finishedAt":"2026-11-02T13:39:31.640Z","durationMs":20658,"exitCode":0,"log":"logs/baseline-jest.txt"}

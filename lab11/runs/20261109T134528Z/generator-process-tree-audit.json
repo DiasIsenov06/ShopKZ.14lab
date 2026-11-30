@@ -1,0 +1,47 @@
+{
+  "kind": "read_only_auxiliary_process_tree_observer",
+  "observer_pid": 9748,
+  "suite_runner_pid": 8724,
+  "started_utc": "2026-11-09T13:47:37.352283+00:00",
+  "interval_seconds": 1,
+  "max_seconds": 1800,
+  "output": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Modern\\lab11\\runs\\20261109T134528Z\\generator-process-tree.jsonl",
+  "processes_signalled": 0,
+  "method": "Sum RSS and psutil non-blocking one-core CPU percent over each live Locust launcher and recursive descendants. Exclude observer. First CPU sample per process is incomplete.",
+  "limitation": "Observation begins after the suite started; earlier launcher-only generator metrics cannot be interpreted as full Locust process CPU/RSS. Server-process metrics are unaffected.",
+  "samples": 676,
+  "runs_observed": {
+    "baseline": {
+      "first_utc": "2026-11-09T13:47:37.446858+00:00",
+      "last_utc": "2026-11-09T13:47:57.274153+00:00",
+      "samples": 20
+    },
+    "load10": {
+      "first_utc": "2026-11-09T13:47:58.328806+00:00",
+      "last_utc": "2026-11-09T13:49:39.570072+00:00",
+      "samples": 98
+    },
+    "load25": {
+      "first_utc": "2026-11-09T13:49:40.662412+00:00",
+      "last_utc": "2026-11-09T13:51:23.008823+00:00",
+      "samples": 99
+    },
+    "load50": {
+      "first_utc": "2026-11-09T13:51:24.065428+00:00",
+      "last_utc": "2026-11-09T13:53:05.718579+00:00",
+      "samples": 98
+    },
+    "load100": {
+      "first_utc": "2026-11-09T13:53:07.857203+00:00",
+      "last_utc": "2026-11-09T13:54:50.094855+00:00",
+      "samples": 98
+    },
+    "stress": {
+      "first_utc": "2026-11-09T13:54:52.206346+00:00",
+      "last_utc": "2026-11-09T13:59:29.351623+00:00",
+      "samples": 263
+    }
+  },
+  "finished_utc": "2026-11-09T13:59:31.360993+00:00",
+  "stop_reason": "suite cleanup recorded"
+}

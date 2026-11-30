@@ -1,0 +1,71 @@
+{
+  "completed_utc": "2026-11-09T14:44:25.754335+00:00",
+  "assignments_documented": 20,
+  "control_questions": 20,
+  "pdf_pages": 35,
+  "tables": 18,
+  "graphs": 8,
+  "screenshots": 5,
+  "word_layout_verified": false,
+  "pdf_visual_review": "report-verification.json",
+  "traceability": "assignment-traceability.csv",
+  "traceability_columns": 5,
+  "unique_evidence_files_verified": 43,
+  "data_integrity": "logs/final-handoff-integrity.json",
+  "files": {
+    "ShopKZ_Lab11_Report_KZ.docx": {
+      "bytes": 1660707,
+      "sha256": "dcadbc50599f574a4f6fcc5f83795fd4c5e14a3507018d746ca191b477916b6d"
+    },
+    "ShopKZ_Lab11_Report_KZ.pdf": {
+      "bytes": 2097026,
+      "sha256": "17560643a99ab4441d22eddd069a899e9464b68eb63d0355a9d2bfd8e5a49682"
+    },
+    "report.html": {
+      "bytes": 102379,
+      "sha256": "75cff8c8aec1c06e1602ebd319c5115081081616b8b1db262c7de68a92ff72b1"
+    },
+    "README_RU.md": {
+      "bytes": 23690,
+      "sha256": "d220ba25ef49e6380ef0d9678f43525cebba3290ecb98cfddb493e3f5f37160a"
+    },
+    "DEFENSE_RU.md": {
+      "bytes": 19590,
+      "sha256": "10e4f9509b9f811212649765c28095dbf73cc8fafb0e4393e169745c3ac419d0"
+    },
+    "assignment-traceability.csv": {
+      "bytes": 8095,
+      "sha256": "4d1d46db067127f8721d0060884d057d001dc7fd2068547b171efa89e37b55f4"
+    },
+    "assignment-traceability.json": {
+      "bytes": 12512,
+      "sha256": "021516b293c893f812abe891f803c8e63bc6500722179ac16fa2ace4b246c921"
+    },
+    "results-overview.csv": {
+      "bytes": 3109,
+      "sha256": "4d70ea8b67fae55b4460a1457a1344a24afbd9f00025acefc3a328f1073c8cc0"
+    },
+    "resource-summary.json": {
+      "bytes": 2854,
+      "sha256": "755b73c00789c5cfe52d103a921783736cbb34abfe14a5dee1eb6d3606be0bf1"
+    },
+    "SAFE_ENVIRONMENT_RU.md": {
+      "bytes": 5448,
+      "sha256": "18d59645b83be174689fac46ef4b5656568446cd72219b6513c068b456c3d4ea"
+    },
+    "prepare_environment.py": {
+      "bytes": 9741,
+      "sha256": "ddc8827479f5ace2a52519ea04ae5eaf805e7078a944dfd8dcc4b5b429ec76e5"
+    },
+    "start-safe-environment.ps1": {
+      "bytes": 368,
+      "sha256": "e17effc8938aafe4a91565606035245bddbb2ab3d8f176cc8965c4b070772110"
+    },
+    "safe-environment.json": {
+      "bytes": 4324,
+      "sha256": "879c44e79e2e2d035a2e050844d45995d8b800ee28612f66fd630045d6fc657c"
+    }
+  },
+  "safe_environment_prepared_utc": "2026-11-09T16:42:57.769617+00:00",
+  "safe_environment_verification": "logs/safe-environment-verification.json"
+}

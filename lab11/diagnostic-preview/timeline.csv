@@ -1,0 +1,3 @@
+﻿run_id,window_start_s,window_end_s,window_completed,target_users,requests,errors,error_rate_pct,mean_ms,median_ms,p90_ms,p95_ms,p99_ms,max_ms,throughput_rps,duration_s,observed_users_min,observed_users_max,observed_users_mean,observed_users_last,setup_requests,business_requests
+smoke,0,5,True,1,8,0,0.0,28.218350009410642,7.500700012315065,175.25390000082552,175.25390000082552,175.25390000082552,175.25390000082552,1.6,5,1,1,1,1,2,6
+smoke,5,7.012724600033835,False,1,2,0,0.0,4.9424999742768705,4.9424999742768705,6.136899930424988,6.136899930424988,6.136899930424988,6.136899930424988,0.993677922934106,2.0127246000338346,1,1,1,1,0,2

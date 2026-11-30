@@ -1,0 +1,87 @@
+[
+  {
+    "id": "p95_vs_users",
+    "path": "charts/p95_vs_users.png",
+    "source": "Completed steady measurement phases; individual raw requests",
+    "users": [
+      1,
+      10,
+      25,
+      50,
+      100
+    ]
+  },
+  {
+    "id": "throughput_vs_users",
+    "path": "charts/throughput_vs_users.png",
+    "source": "Completed steady measurement phases; individual raw requests",
+    "users": [
+      1,
+      10,
+      25,
+      50,
+      100
+    ]
+  },
+  {
+    "id": "error_rate_vs_users",
+    "path": "charts/error_rate_vs_users.png",
+    "source": "Completed steady measurement phases; individual raw requests",
+    "users": [
+      1,
+      10,
+      25,
+      50,
+      100
+    ]
+  },
+  {
+    "id": "stress_timeline",
+    "path": "charts/stress_timeline.png",
+    "source": "Per-request raw JSONL, non-overlapping 5 second windows; setup requests retained"
+  },
+  {
+    "id": "spike_timeline",
+    "path": "charts/spike_timeline.png",
+    "source": "Per-request raw JSONL, non-overlapping 5 second windows; setup requests retained"
+  },
+  {
+    "id": "resource_timeline",
+    "path": "charts/resource_timeline.png",
+    "source": "Valid Node server CPU/RSS and system available RAM samples approximately once per second; CPU is percent of one logical core. Generator columns are excluded; separate runs are not joined across unobserved gaps."
+  },
+  {
+    "id": "ram_preflight",
+    "path": "charts/ram_preflight.png",
+    "source": "Actual logs/ram-preflight.jsonl observations; not load testing",
+    "sample_count": 26,
+    "frozen_stop_mib": 1024,
+    "startup_headroom_mib": 1280,
+    "caption_kz": "Нақты алдын ала RAM бақылауы. 1024 MiB — өзгермеген қауіпсіздік шегі; 1280 MiB — іске қосуға арналған қосымша қор."
+  },
+  {
+    "id": "bottleneck_latency",
+    "path": "charts/bottleneck_latency.png",
+    "source": "bottleneck-analysis.json, task 18; actual saved spike windows and login endpoint; no new load",
+    "caption_kz": "Жаппай кіру аралығындағы кідіріс және баяу сұраныстардың құрамы. Уақыт терезелері мен кіру endpoint p95 көрсеткіштері бөлек есептелген.",
+    "windows_seconds": [
+      [
+        15,
+        45
+      ],
+      [
+        45,
+        55
+      ],
+      [
+        60,
+        100
+      ],
+      [
+        135,
+        165
+      ]
+    ],
+    "source_sha256": "bf53a74705422b695057cd28fb0436dfb25f33c7fade6eb94d21ceb4805f8fda"
+  }
+]

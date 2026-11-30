@@ -1,0 +1,26 @@
+{
+  "status": "final_report_completed_all20_documented_with_limits",
+  "updated_utc": "2026-11-09T14:36:43.348129+00:00",
+  "user_database_unchanged": true,
+  "application_files_changed": false,
+  "completed_runs": [
+    "smoke",
+    "warmup",
+    "baseline",
+    "load10",
+    "load25",
+    "load50",
+    "load100",
+    "spike"
+  ],
+  "partial_runs": [
+    "stress"
+  ],
+  "stress": "RAM safety stop at75VU; fullsteady10/25/50 only",
+  "spike_recovery": "recovered",
+  "endurance": "plan only4h",
+  "selected_total_requests": 41966,
+  "selected_total_errors": 0,
+  "report_verification": "report-verification.json",
+  "final_report": "final-delivery.json"
+}

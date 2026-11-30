@@ -1,0 +1,44 @@
+<testsuites id="" name="" tests="14" failures="0" skipped="0" errors="0" time="23.623146999999996">
+<testsuite name="validation-api.spec.js" timestamp="2026-11-02T13:49:16.426Z" hostname="api" tests="12" failures="0" skipped="0" time="1.804" errors="0">
+<testcase name="API-VAL-01: API cart rejects negative quantity without changing the cart" classname="validation-api.spec.js" time="0.256">
+</testcase>
+<testcase name="API-VAL-02: API cart rejects fractional quantity without changing the cart" classname="validation-api.spec.js" time="0.111">
+</testcase>
+<testcase name="API-VAL-03: API cart rejects nonnumeric quantity without changing the cart" classname="validation-api.spec.js" time="0.107">
+</testcase>
+<testcase name="API-VAL-04: API cart rejects null quantity without changing the cart" classname="validation-api.spec.js" time="0.107">
+</testcase>
+<testcase name="API-VAL-05: API cart update rejects fractional quantity and preserves the original item" classname="validation-api.spec.js" time="0.127">
+</testcase>
+<testcase name="API-VAL-06: API rejects a negative-quantity order and cannot increase inventory" classname="validation-api.spec.js" time="0.129">
+</testcase>
+<testcase name="API-VAL-07: API checkout rejects an unknown payment method and retains cart and stock" classname="validation-api.spec.js" time="0.167">
+</testcase>
+<testcase name="API-VAL-08: API checkout rejects impossible and expired card expiry dates" classname="validation-api.spec.js" time="0.141">
+</testcase>
+<testcase name="API-VAL-09: API administrator cannot create a product with negative stock" classname="validation-api.spec.js" time="0.173">
+</testcase>
+<testcase name="API-VAL-10: API administrator rejects a nonnumeric price and preserves the product" classname="validation-api.spec.js" time="0.171">
+</testcase>
+<testcase name="API-VAL-11: API cart preserves default quantity, inventory clamp and zero-removal behavior" classname="validation-api.spec.js" time="0.115">
+</testcase>
+<testcase name="API-VAL-12: API cart rejects zero additions and missing or negative update quantities" classname="validation-api.spec.js" time="0.2">
+</testcase>
+</testsuite>
+<testsuite name="auth-search.spec.js" timestamp="2026-11-02T13:49:16.426Z" hostname="msedge" tests="2" failures="0" skipped="0" time="15.638" errors="0">
+<testcase name="L10-N01: main, catalog, product, cart and return links work" classname="auth-search.spec.js" time="8.097">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N01-main-c-f085d--cart-and-return-links-work-msedge\attachments\navigation-main-f5f5d28c3c2b3d0f423e48ecde72675035a14c2e.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="L10-N02: browser Back and Forward restore product and cart" classname="auth-search.spec.js" time="7.541">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\auth-search-L10-N02-browse-82b2c-rd-restore-product-and-cart-msedge\attachments\navigation-history-6b667d44e03ced069ab8bb9cc5717719cac648a5.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

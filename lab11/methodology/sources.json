@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-09",
+  "sources": [
+    {
+      "title": "Практикалық жұмыс №11 Performance және Load Testing",
+      "location": "downloadPdfUmkd.pdf, 50–52 беттер",
+      "sha256": "6f8597368403da53cf9f8628241ed2c34dc8193efaabbbe89401ecc713f8dfde",
+      "usage_kz": "20 тапсырма, 20 бақылау сұрағы және жұмыстың мақсаты. Нақты PDF қайта оқылып, мәтіні lab11/methodology ішінде сақталды."
+    },
+    {
+      "title": "Locust Writing a locustfile",
+      "url": "https://docs.locust.io/en/stable/writing-a-locustfile.html",
+      "usage_kz": "HttpUser үшін жеке клиент, салмақталған тапсырмалар және әрекеттер арасындағы күту уақыты. HttpUser браузер емес және бетті экранға салмайды."
+    },
+    {
+      "title": "Locust Configuration",
+      "url": "https://docs.locust.io/en/stable/configuration.html",
+      "usage_kz": "Headless іске қосу, пайдаланушы саны, өсу жылдамдығы, ұзақтық және CSV статистикасының параметрлері."
+    },
+    {
+      "title": "Locust Event hooks",
+      "url": "https://docs.locust.io/en/stable/extending-locust.html",
+      "usage_kz": "Аяқталған сұраныс оқиғасы арқылы шикі уақыттарды және мағыналық тексеру қателерін тіркеу."
+    },
+    {
+      "title": "Locust Distributed load generation",
+      "url": "https://docs.locust.io/en/stable/running-distributed.html",
+      "usage_kz": "Бір процесс мүмкіндігі жүктеме генераторының CPU қуатымен шектеледі. Бір компьютерде генератор мен сервер бірге жұмыс істейтіндіктен, нәтижелер өндірістік сыйымдылыққа тікелей көшірілмейді."
+    }
+  ]
+}

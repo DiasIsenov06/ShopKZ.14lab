@@ -1,0 +1,219 @@
+{
+  "generated_at_utc": "2026-11-09T14:44:19.971618+00:00",
+  "pdf": {
+    "pages": 35,
+    "has_text_on_every_page": true,
+    "no_unicode_replacement_characters": true,
+    "load100_values_visible": true,
+    "actual_word_conversion": false,
+    "generation": "ReportLab from the exact shared report-content.json",
+    "visual_review": {
+      "status": "passed",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "renderer": "Bundled Poppler pdftoppm at 110 dpi",
+      "inspection": "Every final page PNG opened at original resolution; tables, glyphs, figure labels, large screenshots, captions and page breaks checked",
+      "clipping_or_overlap_found": false,
+      "reviewers": {
+        "root": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "report_builder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "methodology": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      }
+    }
+  },
+  "docx": {
+    "zip_integrity": true,
+    "tables": 18,
+    "embedded_images": 13,
+    "black_text_styles": {
+      "Normal": true,
+      "Title": true,
+      "Subtitle": true,
+      "Heading 1": true,
+      "Heading 2": true,
+      "Caption": true
+    },
+    "word_layout_verified": false,
+    "limitation": "Packaged renderer cannot find LibreOffice; fresh Word COM activation fails HRESULT 80070520. DOCX structure checked; PDF independently rendered and inspected.",
+    "logs": [
+      "logs/word-render.log",
+      "logs/word-com-export.log",
+      "word-render-status.json",
+      "logs/word-render-traceability.log"
+    ]
+  },
+  "html": {
+    "language_kazakh": true,
+    "image_references": 13,
+    "missing_images": []
+  },
+  "methodology": {
+    "assignments": 20,
+    "control_questions": 20
+  },
+  "outputs": {
+    "report.html": {
+      "bytes": 102379,
+      "sha256": "75cff8c8aec1c06e1602ebd319c5115081081616b8b1db262c7de68a92ff72b1"
+    },
+    "ShopKZ_Lab11_Report_KZ.docx": {
+      "bytes": 1660707,
+      "sha256": "dcadbc50599f574a4f6fcc5f83795fd4c5e14a3507018d746ca191b477916b6d"
+    },
+    "ShopKZ_Lab11_Report_KZ.pdf": {
+      "bytes": 2097026,
+      "sha256": "17560643a99ab4441d22eddd069a899e9464b68eb63d0355a9d2bfd8e5a49682"
+    },
+    "DEFENSE_RU.md": {
+      "bytes": 19590,
+      "sha256": "10e4f9509b9f811212649765c28095dbf73cc8fafb0e4393e169745c3ac419d0"
+    }
+  },
+  "structural_checks_passed": true,
+  "task_evidence": {
+    "14": {
+      "path": "virtual-users-verification.json",
+      "sha256": "1ca15711bcf0e15085983d4fee92bbdba84d8f5264c21be5b61d9f4d2ce18990",
+      "all_passed": true
+    },
+    "15": {
+      "path": "response-time-verification.json",
+      "sha256": "25ec9849215422677afe0ae8e0adf38c1de369685f0ccfa9ddbe6ebcf240ed2c",
+      "all_passed": true
+    },
+    "16": {
+      "path": "error-rate-verification.json",
+      "sha256": "8ed89a75e9326a8d950f9dbc21cb2e202508fda57b5b8faa751070311e202b59",
+      "all_passed": true
+    },
+    "17": {
+      "path": "throughput-verification.json",
+      "sha256": "df403a9aa5c293a8129dfbd07c60e73d064342ade7c838acb16ba8261923be6d",
+      "all_passed": true
+    },
+    "18": {
+      "path": "bottleneck-analysis.json",
+      "sha256": "bf53a74705422b695057cd28fb0436dfb25f33c7fade6eb94d21ceb4805f8fda",
+      "all_passed": null,
+      "confirmed_slow_operation": "Mass login burst",
+      "root_cause_isolated": false,
+      "application_changed": false
+    },
+    "19": {
+      "path": "performance-charts-verification.json",
+      "sha256": "67cecbb92826e8df07390fa34898a386feb0460df28849e8e4f7a56f9c1958bf",
+      "all_passed": null,
+      "all_six_required_charts_present": true,
+      "chart_count": 8
+    },
+    "20": {
+      "explicit_conclusion": true,
+      "all_assignments_mapped": 20,
+      "control_questions_answered": 20
+    }
+  },
+  "final_report_scope": {
+    "graphs": 8,
+    "screenshots": 5,
+    "embedded_images": 13,
+    "tables": 18,
+    "assignments": 20,
+    "control_questions": 20,
+    "new_load_runs_for_report_updates": false,
+    "measurements_preserved": true
+  },
+  "traceability": {
+    "assignments": 20,
+    "columns": 5,
+    "word_rows_including_header": 21,
+    "unique_concrete_files": 43,
+    "all_files_exist": true,
+    "all_paths_in_word_verified_by": "traceability-word-verification.json",
+    "proof": "assignment-traceability-verification.json",
+    "csv": "assignment-traceability.csv",
+    "pdf_pages": [
+      31,
+      32
+    ]
+  },
+  "resource_results": {
+    "scope": "Whole invocation including ramp/login/teardown; maxima/minima, not steady averages",
+    "rows": 9,
+    "source": "resource-summary.json",
+    "pdf_page": 19
+  },
+  "all_required_structural_and_evidence_checks_passed": true
+}

@@ -1,0 +1,128 @@
+===== PDF page 48 =====
+6. PUT пен PATCH айырмашылығы қандай? 
+7. DELETE не үшін қажет? 
+8. HTTP Status Code дегеніміз не? 
+9. 200, 201, 400, 401, 403, 404, 500 кодтарын түсіндіріңіз. 
+10. JSON дегеніміз не? 
+11. Request Header дегеніміз не? 
+12. Response Header дегеніміз не? 
+13. Authentication дегеніміз не? 
+14. Authorization дегеніміз не? 
+15. API Testing дегеніміз не? 
+16. Postman не үшін қолданылады? 
+17. Assertion дегеніміз не? 
+18. API тестілерін автоматтандыруға бола ма? 
+19. Negative API Testing дегеніміз не? 
+20. API тестілеу не үшін маңызды? 
+Бағалау критерийлері 
+Критерий Балл 
+1–5 20 
+6–10 20 
+11–15 20 
+16–20 20 
+Postman Collection 10 
+Есеп 10 
+Барлығы 100 
+Ұсынылатын әдебиеттер 
+1. ISTQB Foundation Level. 
+2. Postman Learning Center. 
+3. REST API Documentation. 
+4. OpenAPI Specification. 
+5. OWASP API Security Top 10. 
+ПРАКТИКАЛЫҚ ЖҰМЫС №10 
+Тақырып: Web-қосымшаларды тестілеу 
+Мақсаты: РО бойынша: web-қосымшалардың интерфейсін, функционалдығын және 
+пайдаланушы сценарийлерін тестілеу дағдыларын қалыптастыру. 
+Кәсіби құзыреттер бойынша: браузерлік тестілеу, UI автоматтандыру және cross-browser 
+testing дағдыларын игеру. 
+Әдістемелік нұсқаулық 
+1. Web-қосымшаны таңдаңыз. 
+2. UI элементтерін анықтаңыз. 
+3. Пайдаланушы сценарийін жасаңыз. 
+===== PDF page 49 =====
+4. Login функциясын тексеріңіз. 
+5. Registration тексеріңіз. 
+6. Form Validation тексеріңіз. 
+7. Navigation тексеріңіз. 
+8. Search тексеріңіз. 
+9. Responsive Design тексеріңіз. 
+10. Browser Compatibility тексеріңіз. 
+11. Selenium/Playwright орнатыңыз. 
+12. Locator анықтаңыз. 
+13. Автоматтандырылған тест жасаңыз. 
+14. Тестті іске қосыңыз. 
+15. Screenshot сақтаңыз. 
+16. Failed Test талдаңыз. 
+17. Кодты түзетіңіз. 
+18. Retest орындаңыз. 
+19. Regression Test орындаңыз. 
+20. Есепті рәсімдеңіз. 
+Жабдықтау 
+Chrome/Firefox/Edge, Selenium немесе Playwright, Python/JavaScript, VS Code, Git. 
+Тапсырмалар 
+1. Web-қосымшаны таңдаңыз. 
+2. 10 UI элементін анықтаңыз. 
+3. Login тестін жасаңыз. 
+4. Registration тестін жасаңыз. 
+5. Form Validation тестін жасаңыз. 
+6. Search тестін жасаңыз. 
+7. Navigation тестін жасаңыз. 
+8. Logout тестін жасаңыз. 
+9. Invalid Input тестін жасаңыз. 
+10. Responsive тест жасаңыз. 
+11. Selenium/Playwright орнатыңыз. 
+12. Locator жасаңыз. 
+13. Автоматтандырылған Login тестін жазыңыз. 
+14. Автоматтандырылған Search тестін жазыңыз. 
+15. Screenshot сақтаңыз. 
+16. Тест нәтижесін тіркеңіз. 
+17. Failed тестті талдаңыз. 
+18. Қатені түзетіңіз. 
+19. Regression тест орындаңыз. 
+20. Web Testing есебін жасаңыз. 
+Қорытынды 
+Web-қосымша үшін manual және automated UI testing нәтижелерін салыстырыңыз. 
+Бақылау сұрақтары 
+1. Web Testing дегеніміз не? 
+===== PDF page 50 =====
+2. UI Testing дегеніміз не? 
+3. Selenium дегеніміз не? 
+4. Playwright дегеніміз не? 
+5. Locator дегеніміз не? 
+6. XPath дегеніміз не? 
+7. CSS Selector дегеніміз не? 
+8. Cross-browser Testing дегеніміз не? 
+9. Responsive Testing дегеніміз не? 
+10. Form Validation дегеніміз не? 
+11. UI Automation артықшылығы қандай? 
+12. UI Automation кемшілігі қандай? 
+13. Screenshot не үшін сақталады? 
+14. End-to-End Testing дегеніміз не? 
+15. Page Object Model дегеніміз не? 
+16. Browser Compatibility не үшін тексеріледі? 
+17. UI тестілерін CI/CD-де орындауға бола ма? 
+18. Manual және Automated Testing айырмашылығы қандай? 
+19. Flaky Test дегеніміз не? 
+20. Web Testing кезінде қандай ақаулар жиі кездеседі? 
+Бағалау критерийлері 
+Критерий Балл 
+1–5 20 
+6–10 20 
+11–15 20 
+16–20 20 
+Автоматтандыру 10 
+Есеп 10 
+Барлығы 100 
+Ұсынылатын әдебиеттер 
+1. Selenium Documentation. 
+2. Playwright Documentation. 
+3. ISTQB Foundation Level. 
+4. Myers G. The Art of Software Testing. 
+5. Fowler M. Refactoring. 
+ 
+ПРАКТИКАЛЫҚ ЖҰМЫС №11 
+Тақырып: Performance және Load Testing 
+Мақсаты:РО бойынша: бағдарламалық жүйенің өнімділігін, жауап беру уақытын және 
+жүктеме кезіндегі тұрақтылығын бағалау дағдыларын қалыптастыру. 
+Кәсіби құзыреттер бойынша: performance testing құралдарын қолдану, жүктемелік тест 
+нәтижелерін талдау және өнімділік мәселелерін анықтау дағдыларын игеру. 

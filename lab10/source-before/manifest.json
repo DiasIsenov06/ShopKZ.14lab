@@ -1,0 +1,57 @@
+﻿[
+    {
+        "path":  "package.json",
+        "size":  1442,
+        "sha256":  "2054C44E96441452AF9163B609CA08DF0A4C00164DA896371DF03BD6407ACD8B"
+    },
+    {
+        "path":  "package-lock.json",
+        "size":  189608,
+        "sha256":  "195B3809925D9FB2E6C0B10827225CC109FAAF8DDC858C0F6FECDDCC49CF84A9"
+    },
+    {
+        "path":  "playwright.config.js",
+        "size":  755,
+        "sha256":  "6F40AB92847B4B2031FE3035BC5DF03F3A3C920937F90A482BB9F81846544635"
+    },
+    {
+        "path":  "server.js",
+        "size":  20482,
+        "sha256":  "3EB5946AC73F577CE579722D606146BCE510B2DB3E601BC07FBB64524B0D6392"
+    },
+    {
+        "path":  "db.js",
+        "size":  7242,
+        "sha256":  "BAA4D409162DED462A16BE60EFE70CB27FE298E1FA2D7A1BC0A4C152F144C2DB"
+    },
+    {
+        "path":  "utils.js",
+        "size":  2116,
+        "sha256":  "F7D3DA361CF0FF316684182AE1059C24FE83FF8C1C172256E161C5DD290525F6"
+    },
+    {
+        "path":  "public/app.js",
+        "size":  48597,
+        "sha256":  "77D6E4358060662F13C1BD302411DE9A885AE4D9FE12181E807DFB8560457E48"
+    },
+    {
+        "path":  "public/enhancements.js",
+        "size":  18762,
+        "sha256":  "76F616857CED90A4BA517BC0ADE9D01417629B433CF7A7A897BE05E9C299E916"
+    },
+    {
+        "path":  "public/redesign.css",
+        "size":  23931,
+        "sha256":  "F7F430644C88E3EF4A594F2F7CC7AEA9F2DE926E1CEA078AAC9971C0CDCD9349"
+    },
+    {
+        "path":  "tests/e2e/checkout.spec.js",
+        "size":  4409,
+        "sha256":  "BF684D5502D820ABDFD38AEC479B6C44922EAECE59AA5ED1B853E1E3FCE30CE6"
+    },
+    {
+        "path":  "tests/e2e/storefront.spec.js",
+        "size":  2270,
+        "sha256":  "1209EF5A02BF35B41491A3B87DE2D48AE3F327BCCE62E6DC71F4774041C9D982"
+    }
+]

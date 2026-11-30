@@ -1,0 +1,12 @@
+{
+  "validatedAt": "2026-11-09T16:43:07.275499+00:00",
+  "archive": "C:\\Users\\Mecht\\OneDrive\\Рабочий стол\\Айткожа агай\\ShopKZ_Modern_Complete\\ShopKZ_Lab11_Complete.zip",
+  "bytes": 76477943,
+  "sha256": "18ee0b5326a89e66183f7840eefaf5c0e49ff9954a793a4ccda4b1f81f6e1b6a",
+  "fileCount": 1120,
+  "crcCheck": "passed",
+  "forbiddenEntries": [],
+  "lab10Preserved": true,
+  "lab11Preserved": true,
+  "excludesDatabasesDependenciesAndSecrets": true
+}

@@ -1,0 +1,22 @@
+npm run test:e2e -- --grep E2E-02 --repeat-each=2
+Started: 2026-11-02T13:55:24.771Z
+
+> shopkz@1.0.0 test:e2e
+> playwright test --grep E2E-02 --repeat-each=2
+
+[WebServer] ◇ injected env (0) from .env
+[WebServer] (node:26428) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:4148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [msedge] › tests\e2e\checkout.spec.js:35:1 › E2E-02: independent customer sees payment decline without losing the cart (9.7s)
+(node:25848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [msedge] › tests\e2e\checkout.spec.js:35:1 › E2E-02: independent customer sees payment decline without losing the cart (9.5s)
+
+  2 passed (25.7s)
+
+{"label":"independence-e2e","command":"npm run test:e2e -- --grep E2E-02 --repeat-each=2","startedAt":"2026-11-02T13:55:24.771Z","finishedAt":"2026-11-02T13:55:52.344Z","durationMs":27572,"exitCode":0,"log":"logs/independence-e2e.txt"}

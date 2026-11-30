@@ -1,0 +1,63 @@
+{
+  "id": "load100",
+  "kind": "load100",
+  "users": 100,
+  "directory": "runs/20261109T134528Z/load100",
+  "start_utc": "2026-11-09T13:53:06.812555+00:00",
+  "end_utc": "2026-11-09T13:54:51.242785+00:00",
+  "exit_code": 0,
+  "stop_reason": null,
+  "total_requests": 11263,
+  "total_errors": 0,
+  "phases": [
+    {
+      "name": "steady",
+      "users": 100,
+      "start_elapsed_s": 30,
+      "end_elapsed_s": 90,
+      "start_utc": "2026-11-09T13:53:39.045189+00:00",
+      "end_utc": "2026-11-09T13:54:39.045189+00:00",
+      "completed": true,
+      "includes_setup": false,
+      "requests": 7380,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 5.689891462222493,
+      "median_ms": 4.467050021048635,
+      "p90_ms": 8.74129997100681,
+      "p95_ms": 11.438300018198788,
+      "p99_ms": 26.64840000215918,
+      "max_ms": 116.48810002952814,
+      "throughput_rps": 123.0,
+      "duration_s": 60,
+      "observed_users_min": 100,
+      "observed_users_max": 100,
+      "business_only": {
+        "requests": 7380,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "mean_ms": 5.689891462222493,
+        "median_ms": 4.467050021048635,
+        "p90_ms": 8.74129997100681,
+        "p95_ms": 11.438300018198788,
+        "p99_ms": 26.64840000215918,
+        "max_ms": 116.48810002952814,
+        "throughput_rps": 123.0,
+        "duration_s": 60,
+        "observed_users_min": 100,
+        "observed_users_max": 100
+      },
+      "target_users_observed": true,
+      "criteria_pass": true
+    }
+  ],
+  "server_cpu_pct_max": 60.0,
+  "server_rss_mib_max": 189.75,
+  "resources_samples": 103,
+  "lifecycle": {
+    "start_epoch": 1794232389.0453107,
+    "stop_epoch": 1794232490.3129892,
+    "elapsed_s": 101.26767999993172,
+    "event": "test_stop"
+  }
+}
