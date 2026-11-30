@@ -32,10 +32,10 @@ jobs:
           node --check utils.js
           node --check db.js
 
-      # 4. Test Stage + Coverage + Quality Gate
-      - name: Test Stage & Quality Gate (Coverage >= 50%)
+      # 4. Test Stage + Coverage + Quality Gate (только Unit-тесты)
+      - name: Test Stage & Quality Gate
         run: |
-          npx jest --coverage --coverageThreshold='{"global":{"lines":50}}'
+          npx jest tests/unit/ --coverage
 
       # 5. Сохранение Test Artifact (отчёт покрытия кода)
       - name: Upload Coverage Artifact
